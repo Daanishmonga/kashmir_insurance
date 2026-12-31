@@ -1,0 +1,3001 @@
+quote_id,quote_date,district,product,channel,issued,premium_inr,commission_inr
+Q00001,2026-02-07,Kupwara,Term Life,Online,1,10400,2080.0
+Q00002,2026-04-20,Srinagar,Car,Online,0,0,0.0
+Q00003,2026-01-31,Kupwara,Health,Online,1,16800,2520.0
+Q00004,2026-02-01,Budgam,Health,Online,0,0,0.0
+Q00005,2026-05-29,Anantnag,Home,Phone,1,3700,555.0
+Q00006,2026-12-16,Srinagar,Car,Phone,0,0,0.0
+Q00007,2026-12-31,Srinagar,Car,Online,1,17000,2040.0
+Q00008,2026-08-07,Kupwara,Health,Online,0,0,0.0
+Q00009,2026-04-03,Pulwama,Travel,Online,1,2000,240.0
+Q00010,2026-06-25,Pulwama,Car,Online,0,0,0.0
+Q00011,2026-03-26,Kupwara,Home,Online,1,7300,1095.0
+Q00012,2026-02-09,Kupwara,Car,Phone,1,20100,2412.0
+Q00013,2026-06-29,Budgam,Two-Wheeler,Phone,1,3100,310.0
+Q00014,2026-05-19,Baramulla,Car,Phone,0,0,0.0
+Q00015,2026-11-28,Budgam,Health,Phone,0,0,0.0
+Q00016,2026-12-09,Anantnag,Term Life,Agent,0,0,0.0
+Q00017,2026-09-10,Srinagar,Term Life,Phone,0,0,0.0
+Q00018,2026-09-12,Srinagar,Health,Online,1,16000,2400.0
+Q00019,2026-08-09,Kulgam,Car,Online,0,0,0.0
+Q00020,2026-07-14,Shopian,Term Life,Online,0,0,0.0
+Q00021,2026-01-07,Baramulla,Health,Phone,1,11900,1785.0
+Q00022,2026-10-01,Anantnag,Health,Phone,1,16700,2505.0
+Q00023,2026-09-21,Shopian,Home,Phone,0,0,0.0
+Q00024,2026-12-15,Kupwara,Two-Wheeler,Online,1,3600,360.0
+Q00025,2026-02-01,Srinagar,Term Life,Agent,1,28500,5700.0
+Q00026,2026-01-27,Srinagar,Term Life,Phone,1,38700,7740.0
+Q00027,2026-11-11,Srinagar,Car,Agent,0,0,0.0
+Q00028,2026-06-27,Budgam,Car,Online,1,9400,1128.0
+Q00029,2026-08-27,Baramulla,Health,Online,0,0,0.0
+Q00030,2026-05-16,Baramulla,Health,Phone,0,0,0.0
+Q00031,2026-07-05,Srinagar,Car,Phone,1,16500,1980.0
+Q00032,2026-11-26,Kulgam,Health,Phone,0,0,0.0
+Q00033,2026-03-27,Anantnag,Health,Online,0,0,0.0
+Q00034,2026-11-22,Srinagar,Car,Agent,0,0,0.0
+Q00035,2026-05-03,Kupwara,Home,Phone,0,0,0.0
+Q00036,2026-07-02,Pulwama,Health,Agent,0,0,0.0
+Q00037,2026-12-21,Budgam,Two-Wheeler,Online,1,1500,150.0
+Q00038,2026-06-28,Shopian,Two-Wheeler,Online,0,0,0.0
+Q00039,2026-06-22,Srinagar,Health,Phone,1,11000,1650.0
+Q00040,2026-09-03,Bandipora,Two-Wheeler,Online,0,0,0.0
+Q00041,2026-03-03,Bandipora,Car,Phone,0,0,0.0
+Q00042,2026-08-11,Kupwara,Two-Wheeler,Online,1,1400,140.0
+Q00043,2026-07-22,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q00044,2026-01-15,Srinagar,Health,Agent,1,9200,1380.0
+Q00045,2026-11-02,Ganderbal,Two-Wheeler,Phone,1,3500,350.0
+Q00046,2026-03-09,Srinagar,Term Life,Phone,0,0,0.0
+Q00047,2026-03-13,Anantnag,Two-Wheeler,Agent,1,3200,320.0
+Q00048,2026-04-19,Srinagar,Two-Wheeler,Online,1,1700,170.0
+Q00049,2026-03-09,Srinagar,Car,Phone,1,13700,1644.0
+Q00050,2026-09-22,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q00051,2026-09-26,Baramulla,Car,Agent,0,0,0.0
+Q00052,2026-03-18,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00053,2026-06-16,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q00054,2026-10-14,Srinagar,Car,Online,0,0,0.0
+Q00055,2026-10-15,Srinagar,Health,Agent,1,17500,2625.0
+Q00056,2026-11-07,Baramulla,Health,Phone,1,18900,2835.0
+Q00057,2026-09-02,Baramulla,Car,Online,0,0,0.0
+Q00058,2026-05-13,Shopian,Car,Agent,0,0,0.0
+Q00059,2026-08-02,Srinagar,Health,Online,0,0,0.0
+Q00060,2026-04-19,Budgam,Health,Phone,1,7800,1170.0
+Q00061,2026-11-26,Budgam,Two-Wheeler,Online,1,3100,310.0
+Q00062,2026-04-23,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q00063,2026-04-25,Srinagar,Two-Wheeler,Online,1,3000,300.0
+Q00064,2026-07-02,Anantnag,Car,Phone,1,8000,960.0
+Q00065,2026-08-14,Pulwama,Health,Online,0,0,0.0
+Q00066,2026-02-27,Ganderbal,Car,Phone,1,4600,552.0
+Q00067,2026-05-20,Srinagar,Home,Phone,1,5300,795.0
+Q00068,2026-12-13,Kupwara,Health,Online,1,16800,2520.0
+Q00069,2026-10-20,Baramulla,Health,Online,0,0,0.0
+Q00070,2026-04-04,Anantnag,Health,Online,0,0,0.0
+Q00071,2026-05-14,Srinagar,Travel,Agent,0,0,0.0
+Q00072,2026-08-21,Srinagar,Health,Agent,0,0,0.0
+Q00073,2026-11-15,Srinagar,Term Life,Phone,0,0,0.0
+Q00074,2026-05-15,Srinagar,Health,Online,1,10100,1515.0
+Q00075,2026-04-16,Srinagar,Term Life,Phone,0,0,0.0
+Q00076,2026-01-10,Ganderbal,Health,Online,0,0,0.0
+Q00077,2026-04-08,Baramulla,Health,Online,0,0,0.0
+Q00078,2026-11-29,Anantnag,Term Life,Online,0,0,0.0
+Q00079,2026-06-07,Pulwama,Two-Wheeler,Agent,1,2500,250.0
+Q00080,2026-12-28,Pulwama,Term Life,Online,0,0,0.0
+Q00081,2026-03-08,Srinagar,Home,Phone,0,0,0.0
+Q00082,2026-02-13,Budgam,Two-Wheeler,Online,1,1000,100.0
+Q00083,2026-11-03,Srinagar,Car,Online,0,0,0.0
+Q00084,2026-01-02,Srinagar,Car,Agent,1,14400,1728.0
+Q00085,2026-05-06,Srinagar,Home,Agent,0,0,0.0
+Q00086,2026-07-15,Srinagar,Health,Online,1,14500,2175.0
+Q00087,2026-01-03,Srinagar,Car,Agent,1,22800,2736.0
+Q00088,2026-07-21,Srinagar,Health,Online,0,0,0.0
+Q00089,2026-09-28,Kulgam,Health,Online,0,0,0.0
+Q00090,2026-11-02,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00091,2026-11-13,Budgam,Home,Online,1,11200,1680.0
+Q00092,2026-11-18,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00093,2026-09-16,Baramulla,Car,Agent,0,0,0.0
+Q00094,2026-12-31,Pulwama,Health,Phone,0,0,0.0
+Q00095,2026-11-23,Anantnag,Health,Online,1,9400,1410.0
+Q00096,2026-11-18,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00097,2026-02-05,Pulwama,Health,Phone,1,17600,2640.0
+Q00098,2026-02-03,Pulwama,Car,Online,0,0,0.0
+Q00099,2026-05-01,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q00100,2026-09-10,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q00101,2026-11-12,Budgam,Two-Wheeler,Online,1,1000,100.0
+Q00102,2026-12-21,Anantnag,Car,Phone,1,19600,2352.0
+Q00103,2026-12-11,Srinagar,Health,Online,1,12800,1920.0
+Q00104,2026-05-27,Baramulla,Car,Online,0,0,0.0
+Q00105,2026-04-13,Anantnag,Health,Online,0,0,0.0
+Q00106,2026-09-17,Ganderbal,Car,Online,1,4900,588.0
+Q00107,2026-04-18,Srinagar,Health,Online,1,29800,4470.0
+Q00108,2026-03-09,Budgam,Two-Wheeler,Phone,1,2000,200.0
+Q00109,2026-04-29,Baramulla,Health,Agent,1,15300,2295.0
+Q00110,2026-12-15,Baramulla,Term Life,Online,1,33100,6620.0
+Q00111,2026-06-11,Srinagar,Health,Online,0,0,0.0
+Q00112,2026-07-23,Srinagar,Term Life,Agent,0,0,0.0
+Q00113,2026-05-29,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00114,2026-02-09,Anantnag,Term Life,Online,0,0,0.0
+Q00115,2026-01-27,Kulgam,Health,Online,1,8600,1290.0
+Q00116,2026-08-12,Baramulla,Travel,Online,1,2200,264.0
+Q00117,2026-01-15,Kupwara,Term Life,Phone,0,0,0.0
+Q00118,2026-10-09,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00119,2026-11-11,Kupwara,Travel,Phone,0,0,0.0
+Q00120,2026-10-09,Srinagar,Health,Online,1,29700,4455.0
+Q00121,2026-12-01,Srinagar,Term Life,Phone,0,0,0.0
+Q00122,2026-07-21,Srinagar,Term Life,Phone,0,0,0.0
+Q00123,2026-09-12,Baramulla,Health,Online,0,0,0.0
+Q00124,2026-08-07,Srinagar,Term Life,Online,0,0,0.0
+Q00125,2026-02-16,Anantnag,Health,Online,0,0,0.0
+Q00126,2026-07-31,Anantnag,Two-Wheeler,Phone,1,900,90.0
+Q00127,2026-02-01,Baramulla,Health,Phone,1,25200,3780.0
+Q00128,2026-09-28,Budgam,Term Life,Agent,0,0,0.0
+Q00129,2026-07-16,Anantnag,Health,Online,1,12300,1845.0
+Q00130,2026-01-12,Srinagar,Home,Online,0,0,0.0
+Q00131,2026-10-28,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q00132,2026-09-28,Kulgam,Travel,Agent,0,0,0.0
+Q00133,2026-03-19,Baramulla,Health,Phone,1,9900,1485.0
+Q00134,2026-11-28,Kulgam,Travel,Agent,0,0,0.0
+Q00135,2026-01-01,Kupwara,Health,Online,0,0,0.0
+Q00136,2026-06-05,Ganderbal,Two-Wheeler,Phone,0,0,0.0
+Q00137,2026-02-27,Srinagar,Car,Online,1,22500,2700.0
+Q00138,2026-04-25,Kupwara,Travel,Online,1,2100,252.0
+Q00139,2026-05-23,Shopian,Car,Phone,0,0,0.0
+Q00140,2026-10-08,Srinagar,Two-Wheeler,Agent,1,1600,160.0
+Q00141,2026-04-10,Baramulla,Two-Wheeler,Phone,1,900,90.0
+Q00142,2026-12-08,Anantnag,Term Life,Online,0,0,0.0
+Q00143,2026-08-04,Anantnag,Car,Online,0,0,0.0
+Q00144,2026-09-16,Srinagar,Health,Online,1,27600,4140.0
+Q00145,2026-04-10,Srinagar,Health,Online,0,0,0.0
+Q00146,2026-11-16,Baramulla,Two-Wheeler,Online,1,3900,390.0
+Q00147,2026-12-07,Srinagar,Health,Phone,0,0,0.0
+Q00148,2026-11-02,Srinagar,Travel,Online,1,600,72.0
+Q00149,2026-12-31,Bandipora,Health,Phone,0,0,0.0
+Q00150,2026-06-18,Srinagar,Home,Phone,0,0,0.0
+Q00151,2026-06-09,Budgam,Car,Online,0,0,0.0
+Q00152,2026-03-28,Srinagar,Term Life,Online,0,0,0.0
+Q00153,2026-03-05,Baramulla,Health,Phone,0,0,0.0
+Q00154,2026-06-08,Kupwara,Term Life,Online,0,0,0.0
+Q00155,2026-07-10,Baramulla,Health,Online,0,0,0.0
+Q00156,2026-08-31,Srinagar,Term Life,Online,0,0,0.0
+Q00157,2026-01-21,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00158,2026-02-02,Bandipora,Two-Wheeler,Online,1,1500,150.0
+Q00159,2026-11-12,Srinagar,Health,Phone,0,0,0.0
+Q00160,2026-06-02,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00161,2026-02-03,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00162,2026-07-17,Kupwara,Car,Agent,0,0,0.0
+Q00163,2026-04-04,Srinagar,Two-Wheeler,Agent,1,2400,240.0
+Q00164,2026-03-19,Budgam,Term Life,Online,0,0,0.0
+Q00165,2026-11-02,Srinagar,Term Life,Online,0,0,0.0
+Q00166,2026-11-29,Srinagar,Two-Wheeler,Phone,1,1100,110.0
+Q00167,2026-02-23,Ganderbal,Term Life,Online,0,0,0.0
+Q00168,2026-12-30,Ganderbal,Health,Online,1,18700,2805.0
+Q00169,2026-12-12,Srinagar,Health,Phone,0,0,0.0
+Q00170,2026-05-31,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00171,2026-04-12,Anantnag,Term Life,Online,0,0,0.0
+Q00172,2026-10-24,Srinagar,Health,Online,1,29200,4380.0
+Q00173,2026-04-29,Budgam,Health,Online,1,19400,2910.0
+Q00174,2026-09-01,Bandipora,Car,Online,1,3100,372.0
+Q00175,2026-05-31,Srinagar,Term Life,Online,0,0,0.0
+Q00176,2026-04-10,Shopian,Car,Online,0,0,0.0
+Q00177,2026-12-07,Shopian,Two-Wheeler,Online,1,1700,170.0
+Q00178,2026-04-22,Srinagar,Car,Online,0,0,0.0
+Q00179,2026-01-20,Budgam,Health,Phone,0,0,0.0
+Q00180,2026-07-29,Pulwama,Health,Online,1,14300,2145.0
+Q00181,2026-10-08,Baramulla,Term Life,Online,1,33300,6660.0
+Q00182,2026-03-21,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00183,2026-07-29,Ganderbal,Health,Phone,0,0,0.0
+Q00184,2026-07-02,Anantnag,Term Life,Online,1,37000,7400.0
+Q00185,2026-11-26,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00186,2026-03-22,Anantnag,Health,Agent,1,29000,4350.0
+Q00187,2026-08-24,Kupwara,Term Life,Online,0,0,0.0
+Q00188,2026-07-23,Srinagar,Health,Phone,1,26600,3990.0
+Q00189,2026-03-16,Anantnag,Term Life,Online,0,0,0.0
+Q00190,2026-09-09,Kupwara,Health,Phone,1,15800,2370.0
+Q00191,2026-01-23,Ganderbal,Two-Wheeler,Online,1,3500,350.0
+Q00192,2026-07-18,Srinagar,Health,Phone,0,0,0.0
+Q00193,2026-11-24,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00194,2026-08-31,Srinagar,Term Life,Online,0,0,0.0
+Q00195,2026-07-16,Anantnag,Term Life,Online,0,0,0.0
+Q00196,2026-04-09,Srinagar,Home,Phone,0,0,0.0
+Q00197,2026-06-15,Srinagar,Two-Wheeler,Phone,1,3500,350.0
+Q00198,2026-06-06,Budgam,Car,Online,0,0,0.0
+Q00199,2026-07-08,Baramulla,Health,Online,0,0,0.0
+Q00200,2026-09-08,Baramulla,Health,Online,0,0,0.0
+Q00201,2026-04-02,Kupwara,Car,Online,0,0,0.0
+Q00202,2026-07-07,Srinagar,Health,Online,0,0,0.0
+Q00203,2026-03-08,Srinagar,Car,Phone,1,19200,2304.0
+Q00204,2026-09-16,Bandipora,Two-Wheeler,Phone,1,1000,100.0
+Q00205,2026-11-11,Pulwama,Two-Wheeler,Agent,1,1100,110.0
+Q00206,2026-09-09,Srinagar,Health,Agent,0,0,0.0
+Q00207,2026-04-24,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00208,2026-11-11,Srinagar,Two-Wheeler,Agent,1,3700,370.0
+Q00209,2026-09-03,Srinagar,Health,Online,0,0,0.0
+Q00210,2026-04-12,Srinagar,Car,Online,1,3900,468.0
+Q00211,2026-07-12,Srinagar,Travel,Phone,0,0,0.0
+Q00212,2026-11-22,Kulgam,Health,Agent,0,0,0.0
+Q00213,2026-12-19,Bandipora,Car,Online,0,0,0.0
+Q00214,2026-07-21,Pulwama,Home,Online,0,0,0.0
+Q00215,2026-03-16,Anantnag,Term Life,Phone,0,0,0.0
+Q00216,2026-06-01,Kupwara,Term Life,Online,1,10400,2080.0
+Q00217,2026-10-27,Shopian,Car,Agent,0,0,0.0
+Q00218,2026-04-24,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00219,2026-01-25,Srinagar,Term Life,Online,0,0,0.0
+Q00220,2026-10-18,Anantnag,Car,Online,1,3000,360.0
+Q00221,2026-10-26,Anantnag,Term Life,Online,0,0,0.0
+Q00222,2026-03-23,Srinagar,Term Life,Agent,0,0,0.0
+Q00223,2026-02-02,Budgam,Health,Agent,1,8400,1260.0
+Q00224,2026-01-06,Srinagar,Two-Wheeler,Agent,1,1700,170.0
+Q00225,2026-10-24,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q00226,2026-01-01,Srinagar,Two-Wheeler,Phone,1,3700,370.0
+Q00227,2026-01-30,Bandipora,Term Life,Online,0,0,0.0
+Q00228,2026-04-11,Srinagar,Car,Online,0,0,0.0
+Q00229,2026-11-25,Anantnag,Car,Phone,0,0,0.0
+Q00230,2026-01-25,Ganderbal,Car,Phone,1,19000,2280.0
+Q00231,2026-07-12,Kulgam,Car,Phone,0,0,0.0
+Q00232,2026-08-20,Srinagar,Car,Agent,0,0,0.0
+Q00233,2026-03-05,Anantnag,Health,Phone,0,0,0.0
+Q00234,2026-12-31,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00235,2026-09-25,Ganderbal,Two-Wheeler,Online,0,0,0.0
+Q00236,2026-02-13,Bandipora,Travel,Online,0,0,0.0
+Q00237,2026-04-14,Shopian,Health,Phone,1,25000,3750.0
+Q00238,2026-06-18,Budgam,Term Life,Online,0,0,0.0
+Q00239,2026-12-07,Kulgam,Two-Wheeler,Phone,0,0,0.0
+Q00240,2026-01-04,Kulgam,Car,Online,0,0,0.0
+Q00241,2026-06-07,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00242,2026-03-29,Srinagar,Car,Online,0,0,0.0
+Q00243,2026-06-26,Ganderbal,Health,Phone,0,0,0.0
+Q00244,2026-11-21,Srinagar,Health,Online,1,22400,3360.0
+Q00245,2026-07-06,Srinagar,Health,Agent,0,0,0.0
+Q00246,2026-12-31,Shopian,Car,Online,0,0,0.0
+Q00247,2026-11-21,Srinagar,Health,Phone,1,6800,1020.0
+Q00248,2026-03-09,Srinagar,Car,Phone,0,0,0.0
+Q00249,2026-05-14,Srinagar,Health,Online,1,16800,2520.0
+Q00250,2026-07-08,Bandipora,Health,Phone,0,0,0.0
+Q00251,2026-05-28,Budgam,Car,Online,0,0,0.0
+Q00252,2026-02-20,Anantnag,Term Life,Phone,0,0,0.0
+Q00253,2026-02-16,Budgam,Car,Online,1,24100,2892.0
+Q00254,2026-05-28,Kupwara,Term Life,Agent,0,0,0.0
+Q00255,2026-09-09,Pulwama,Health,Agent,0,0,0.0
+Q00256,2026-09-21,Srinagar,Home,Agent,0,0,0.0
+Q00257,2026-04-29,Baramulla,Health,Online,1,23900,3585.0
+Q00258,2026-12-23,Baramulla,Car,Online,1,23100,2772.0
+Q00259,2026-02-14,Anantnag,Term Life,Phone,1,28200,5640.0
+Q00260,2026-08-08,Bandipora,Term Life,Phone,0,0,0.0
+Q00261,2026-04-30,Shopian,Term Life,Online,0,0,0.0
+Q00262,2026-11-06,Budgam,Car,Online,0,0,0.0
+Q00263,2026-12-05,Baramulla,Term Life,Online,1,31000,6200.0
+Q00264,2026-05-12,Budgam,Car,Online,0,0,0.0
+Q00265,2026-05-02,Baramulla,Car,Online,0,0,0.0
+Q00266,2026-11-13,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00267,2026-06-28,Srinagar,Health,Online,1,19300,2895.0
+Q00268,2026-02-22,Srinagar,Health,Phone,0,0,0.0
+Q00269,2026-06-04,Pulwama,Health,Online,1,9700,1455.0
+Q00270,2026-02-24,Srinagar,Health,Agent,0,0,0.0
+Q00271,2026-08-12,Pulwama,Car,Phone,1,24800,2976.0
+Q00272,2026-03-14,Srinagar,Car,Phone,0,0,0.0
+Q00273,2026-08-09,Pulwama,Health,Phone,1,27800,4170.0
+Q00274,2026-12-08,Pulwama,Car,Agent,0,0,0.0
+Q00275,2026-04-28,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q00276,2026-12-25,Srinagar,Car,Online,1,19000,2280.0
+Q00277,2026-11-19,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q00278,2026-07-29,Baramulla,Car,Phone,1,24900,2988.0
+Q00279,2026-06-17,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00280,2026-01-20,Srinagar,Car,Online,0,0,0.0
+Q00281,2026-04-13,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q00282,2026-09-01,Baramulla,Car,Phone,0,0,0.0
+Q00283,2026-08-22,Srinagar,Two-Wheeler,Phone,1,2200,220.0
+Q00284,2026-03-04,Pulwama,Term Life,Phone,0,0,0.0
+Q00285,2026-07-24,Srinagar,Car,Online,1,12700,1524.0
+Q00286,2026-12-12,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00287,2026-09-27,Ganderbal,Health,Agent,0,0,0.0
+Q00288,2026-03-26,Srinagar,Home,Phone,0,0,0.0
+Q00289,2026-08-29,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q00290,2026-11-24,Kulgam,Two-Wheeler,Phone,1,3000,300.0
+Q00291,2026-10-08,Budgam,Term Life,Phone,0,0,0.0
+Q00292,2026-04-28,Srinagar,Car,Online,0,0,0.0
+Q00293,2026-04-06,Baramulla,Health,Agent,0,0,0.0
+Q00294,2026-06-04,Anantnag,Two-Wheeler,Online,1,2900,290.0
+Q00295,2026-03-20,Shopian,Car,Agent,1,12200,1464.0
+Q00296,2026-06-16,Kupwara,Health,Online,0,0,0.0
+Q00297,2026-01-08,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00298,2026-02-21,Budgam,Health,Agent,1,21500,3225.0
+Q00299,2026-03-20,Srinagar,Health,Online,0,0,0.0
+Q00300,2026-12-19,Budgam,Car,Phone,0,0,0.0
+Q00301,2026-11-22,Kulgam,Car,Online,0,0,0.0
+Q00302,2026-08-13,Pulwama,Two-Wheeler,Online,1,3200,320.0
+Q00303,2026-03-13,Baramulla,Health,Phone,0,0,0.0
+Q00304,2026-12-25,Baramulla,Car,Online,0,0,0.0
+Q00305,2026-01-04,Srinagar,Car,Online,0,0,0.0
+Q00306,2026-08-27,Anantnag,Two-Wheeler,Online,1,1800,180.0
+Q00307,2026-07-04,Budgam,Home,Online,1,10100,1515.0
+Q00308,2026-06-19,Kupwara,Car,Online,0,0,0.0
+Q00309,2026-03-15,Srinagar,Car,Phone,0,0,0.0
+Q00310,2026-07-07,Anantnag,Car,Phone,1,19800,2376.0
+Q00311,2026-05-26,Anantnag,Car,Online,0,0,0.0
+Q00312,2026-05-30,Anantnag,Car,Online,0,0,0.0
+Q00313,2026-09-17,Anantnag,Term Life,Online,0,0,0.0
+Q00314,2026-06-12,Pulwama,Car,Online,1,7900,948.0
+Q00315,2026-07-24,Pulwama,Home,Agent,1,2500,375.0
+Q00316,2026-02-25,Srinagar,Car,Online,1,10600,1272.0
+Q00317,2026-12-03,Srinagar,Travel,Phone,0,0,0.0
+Q00318,2026-11-17,Pulwama,Car,Phone,1,6700,804.0
+Q00319,2026-12-08,Budgam,Two-Wheeler,Phone,1,1000,100.0
+Q00320,2026-01-19,Anantnag,Health,Online,0,0,0.0
+Q00321,2026-06-08,Baramulla,Travel,Online,1,1300,156.0
+Q00322,2026-06-13,Srinagar,Term Life,Phone,0,0,0.0
+Q00323,2026-09-12,Baramulla,Car,Online,0,0,0.0
+Q00324,2026-10-22,Pulwama,Health,Online,0,0,0.0
+Q00325,2026-11-01,Budgam,Health,Agent,0,0,0.0
+Q00326,2026-07-31,Baramulla,Home,Online,0,0,0.0
+Q00327,2026-11-17,Srinagar,Car,Online,0,0,0.0
+Q00328,2026-02-15,Srinagar,Two-Wheeler,Online,1,3900,390.0
+Q00329,2026-05-05,Baramulla,Car,Phone,1,17500,2100.0
+Q00330,2026-03-16,Pulwama,Travel,Online,1,4900,588.0
+Q00331,2026-08-24,Budgam,Car,Agent,0,0,0.0
+Q00332,2026-01-06,Srinagar,Two-Wheeler,Agent,1,1000,100.0
+Q00333,2026-07-19,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00334,2026-09-07,Budgam,Health,Online,0,0,0.0
+Q00335,2026-08-29,Pulwama,Travel,Online,0,0,0.0
+Q00336,2026-03-25,Budgam,Two-Wheeler,Online,1,2900,290.0
+Q00337,2026-05-20,Kupwara,Term Life,Phone,0,0,0.0
+Q00338,2026-12-27,Kupwara,Health,Phone,1,22600,3390.0
+Q00339,2026-01-08,Kulgam,Two-Wheeler,Phone,0,0,0.0
+Q00340,2026-05-07,Anantnag,Term Life,Phone,0,0,0.0
+Q00341,2026-08-20,Srinagar,Car,Online,0,0,0.0
+Q00342,2026-10-28,Shopian,Health,Phone,0,0,0.0
+Q00343,2026-10-20,Srinagar,Two-Wheeler,Agent,1,1300,130.0
+Q00344,2026-09-13,Anantnag,Two-Wheeler,Online,1,3300,330.0
+Q00345,2026-04-13,Kupwara,Car,Phone,0,0,0.0
+Q00346,2026-01-30,Pulwama,Home,Online,0,0,0.0
+Q00347,2026-01-05,Kupwara,Health,Online,1,25200,3780.0
+Q00348,2026-02-02,Srinagar,Health,Phone,0,0,0.0
+Q00349,2026-09-25,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00350,2026-04-03,Kupwara,Health,Online,1,8300,1245.0
+Q00351,2026-09-22,Kulgam,Car,Online,1,22900,2748.0
+Q00352,2026-02-24,Anantnag,Travel,Online,0,0,0.0
+Q00353,2026-06-26,Srinagar,Health,Phone,1,6700,1005.0
+Q00354,2026-10-17,Baramulla,Health,Phone,1,28200,4230.0
+Q00355,2026-08-07,Srinagar,Health,Online,0,0,0.0
+Q00356,2026-03-09,Srinagar,Car,Online,0,0,0.0
+Q00357,2026-01-15,Srinagar,Health,Phone,1,8100,1215.0
+Q00358,2026-02-02,Kulgam,Two-Wheeler,Phone,1,3900,390.0
+Q00359,2026-02-16,Srinagar,Travel,Phone,0,0,0.0
+Q00360,2026-12-09,Baramulla,Car,Online,0,0,0.0
+Q00361,2026-04-24,Srinagar,Two-Wheeler,Agent,1,1600,160.0
+Q00362,2026-01-15,Kulgam,Travel,Online,1,4000,480.0
+Q00363,2026-11-28,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00364,2026-04-12,Pulwama,Health,Online,1,6100,915.0
+Q00365,2026-02-23,Baramulla,Car,Online,0,0,0.0
+Q00366,2026-07-14,Srinagar,Term Life,Online,0,0,0.0
+Q00367,2026-01-07,Baramulla,Health,Agent,0,0,0.0
+Q00368,2026-04-23,Srinagar,Two-Wheeler,Phone,1,3500,350.0
+Q00369,2026-08-17,Shopian,Term Life,Agent,0,0,0.0
+Q00370,2026-08-20,Ganderbal,Term Life,Online,1,11800,2360.0
+Q00371,2026-03-15,Anantnag,Health,Phone,1,15300,2295.0
+Q00372,2026-03-16,Anantnag,Health,Online,0,0,0.0
+Q00373,2026-01-14,Srinagar,Term Life,Agent,0,0,0.0
+Q00374,2026-02-25,Anantnag,Term Life,Agent,1,33100,6620.0
+Q00375,2026-01-30,Budgam,Health,Phone,0,0,0.0
+Q00376,2026-05-27,Srinagar,Travel,Phone,0,0,0.0
+Q00377,2026-05-14,Ganderbal,Home,Agent,0,0,0.0
+Q00378,2026-03-25,Srinagar,Health,Phone,1,28900,4335.0
+Q00379,2026-01-09,Baramulla,Health,Phone,0,0,0.0
+Q00380,2026-09-27,Srinagar,Car,Online,1,23200,2784.0
+Q00381,2026-05-22,Budgam,Health,Online,0,0,0.0
+Q00382,2026-12-31,Srinagar,Health,Phone,0,0,0.0
+Q00383,2026-09-11,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00384,2026-11-18,Kupwara,Health,Phone,0,0,0.0
+Q00385,2026-09-24,Anantnag,Health,Phone,1,24700,3705.0
+Q00386,2026-06-21,Srinagar,Health,Phone,0,0,0.0
+Q00387,2026-09-02,Srinagar,Travel,Phone,1,3100,372.0
+Q00388,2026-07-07,Srinagar,Health,Phone,0,0,0.0
+Q00389,2026-07-02,Baramulla,Car,Online,0,0,0.0
+Q00390,2026-05-06,Kupwara,Car,Agent,1,21200,2544.0
+Q00391,2026-07-15,Budgam,Term Life,Agent,0,0,0.0
+Q00392,2026-09-11,Baramulla,Health,Online,1,24700,3705.0
+Q00393,2026-02-15,Srinagar,Two-Wheeler,Online,1,1600,160.0
+Q00394,2026-01-16,Srinagar,Health,Agent,1,26900,4035.0
+Q00395,2026-11-03,Budgam,Two-Wheeler,Online,1,3500,350.0
+Q00396,2026-06-29,Kulgam,Health,Phone,0,0,0.0
+Q00397,2026-10-27,Baramulla,Health,Online,1,18600,2790.0
+Q00398,2026-03-12,Baramulla,Health,Online,0,0,0.0
+Q00399,2026-08-25,Pulwama,Health,Online,0,0,0.0
+Q00400,2026-07-19,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q00401,2026-07-05,Anantnag,Car,Online,1,4300,516.0
+Q00402,2026-10-16,Kupwara,Term Life,Agent,0,0,0.0
+Q00403,2026-01-28,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00404,2026-08-05,Budgam,Two-Wheeler,Online,1,3600,360.0
+Q00405,2026-08-10,Srinagar,Health,Phone,1,14300,2145.0
+Q00406,2026-07-23,Kupwara,Health,Agent,0,0,0.0
+Q00407,2026-01-21,Srinagar,Car,Phone,0,0,0.0
+Q00408,2026-05-20,Budgam,Health,Agent,0,0,0.0
+Q00409,2026-09-24,Srinagar,Health,Online,1,9100,1365.0
+Q00410,2026-11-28,Srinagar,Health,Online,1,14800,2220.0
+Q00411,2026-05-18,Srinagar,Home,Phone,0,0,0.0
+Q00412,2026-09-19,Srinagar,Travel,Online,0,0,0.0
+Q00413,2026-05-05,Pulwama,Term Life,Phone,0,0,0.0
+Q00414,2026-12-22,Budgam,Health,Phone,0,0,0.0
+Q00415,2026-08-24,Bandipora,Health,Online,0,0,0.0
+Q00416,2026-01-16,Srinagar,Car,Online,0,0,0.0
+Q00417,2026-07-22,Srinagar,Car,Online,1,17900,2148.0
+Q00418,2026-06-16,Baramulla,Two-Wheeler,Online,1,2600,260.0
+Q00419,2026-01-12,Srinagar,Home,Online,0,0,0.0
+Q00420,2026-09-22,Anantnag,Two-Wheeler,Online,1,1000,100.0
+Q00421,2026-12-13,Pulwama,Two-Wheeler,Online,1,1600,160.0
+Q00422,2026-12-12,Srinagar,Term Life,Phone,0,0,0.0
+Q00423,2026-02-18,Pulwama,Health,Phone,0,0,0.0
+Q00424,2026-11-19,Pulwama,Two-Wheeler,Agent,1,3400,340.0
+Q00425,2026-01-03,Anantnag,Health,Phone,0,0,0.0
+Q00426,2026-10-20,Srinagar,Health,Agent,0,0,0.0
+Q00427,2026-02-26,Anantnag,Health,Online,0,0,0.0
+Q00428,2026-05-30,Anantnag,Car,Phone,0,0,0.0
+Q00429,2026-01-04,Kupwara,Car,Agent,0,0,0.0
+Q00430,2026-10-02,Anantnag,Car,Online,1,7700,924.0
+Q00431,2026-02-15,Kupwara,Car,Online,0,0,0.0
+Q00432,2026-05-05,Shopian,Home,Online,0,0,0.0
+Q00433,2026-01-06,Srinagar,Term Life,Online,0,0,0.0
+Q00434,2026-06-09,Baramulla,Two-Wheeler,Agent,1,2600,260.0
+Q00435,2026-12-17,Anantnag,Car,Online,0,0,0.0
+Q00436,2026-08-20,Shopian,Health,Phone,0,0,0.0
+Q00437,2026-09-14,Anantnag,Car,Phone,1,12500,1500.0
+Q00438,2026-08-04,Baramulla,Car,Online,0,0,0.0
+Q00439,2026-06-25,Pulwama,Car,Phone,0,0,0.0
+Q00440,2026-07-07,Ganderbal,Health,Agent,0,0,0.0
+Q00441,2026-12-20,Anantnag,Car,Agent,1,10500,1260.0
+Q00442,2026-11-20,Srinagar,Car,Online,0,0,0.0
+Q00443,2026-04-07,Anantnag,Car,Online,0,0,0.0
+Q00444,2026-11-20,Budgam,Car,Online,1,17500,2100.0
+Q00445,2026-06-07,Pulwama,Term Life,Phone,0,0,0.0
+Q00446,2026-10-28,Srinagar,Two-Wheeler,Online,1,1200,120.0
+Q00447,2026-10-18,Srinagar,Health,Phone,0,0,0.0
+Q00448,2026-10-22,Srinagar,Car,Phone,0,0,0.0
+Q00449,2026-09-18,Srinagar,Health,Online,0,0,0.0
+Q00450,2026-08-28,Budgam,Health,Agent,0,0,0.0
+Q00451,2026-10-24,Anantnag,Health,Phone,1,25700,3855.0
+Q00452,2026-11-18,Srinagar,Term Life,Agent,1,21600,4320.0
+Q00453,2026-11-16,Anantnag,Car,Online,1,14500,1740.0
+Q00454,2026-01-23,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00455,2026-10-28,Kulgam,Health,Online,1,29800,4470.0
+Q00456,2026-06-05,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00457,2026-02-04,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00458,2026-07-24,Kulgam,Two-Wheeler,Online,1,1800,180.0
+Q00459,2026-03-29,Anantnag,Two-Wheeler,Online,1,1400,140.0
+Q00460,2026-10-15,Anantnag,Home,Online,0,0,0.0
+Q00461,2026-02-03,Ganderbal,Two-Wheeler,Online,1,2900,290.0
+Q00462,2026-07-18,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00463,2026-01-13,Anantnag,Health,Online,1,23000,3450.0
+Q00464,2026-10-06,Kulgam,Two-Wheeler,Online,1,1700,170.0
+Q00465,2026-05-03,Srinagar,Term Life,Online,0,0,0.0
+Q00466,2026-10-25,Srinagar,Two-Wheeler,Agent,1,3900,390.0
+Q00467,2026-12-12,Srinagar,Car,Phone,1,14500,1740.0
+Q00468,2026-10-28,Ganderbal,Health,Phone,0,0,0.0
+Q00469,2026-03-06,Kulgam,Term Life,Online,0,0,0.0
+Q00470,2026-05-19,Pulwama,Car,Phone,0,0,0.0
+Q00471,2026-03-16,Anantnag,Health,Online,0,0,0.0
+Q00472,2026-04-29,Anantnag,Health,Phone,1,27700,4155.0
+Q00473,2026-07-05,Kupwara,Health,Phone,0,0,0.0
+Q00474,2026-02-15,Srinagar,Health,Online,0,0,0.0
+Q00475,2026-08-26,Kupwara,Two-Wheeler,Agent,1,2100,210.0
+Q00476,2026-04-01,Srinagar,Two-Wheeler,Phone,1,1700,170.0
+Q00477,2026-01-13,Budgam,Car,Phone,1,13500,1620.0
+Q00478,2026-06-30,Bandipora,Health,Online,0,0,0.0
+Q00479,2026-04-23,Pulwama,Health,Online,1,21500,3225.0
+Q00480,2026-06-05,Srinagar,Health,Phone,1,11000,1650.0
+Q00481,2026-04-02,Baramulla,Car,Online,0,0,0.0
+Q00482,2026-08-11,Pulwama,Car,Phone,0,0,0.0
+Q00483,2026-05-27,Bandipora,Travel,Agent,1,4600,552.0
+Q00484,2026-05-06,Pulwama,Car,Online,0,0,0.0
+Q00485,2026-06-26,Pulwama,Term Life,Online,0,0,0.0
+Q00486,2026-11-12,Kupwara,Two-Wheeler,Online,1,3200,320.0
+Q00487,2026-08-06,Baramulla,Health,Online,0,0,0.0
+Q00488,2026-11-18,Budgam,Car,Phone,0,0,0.0
+Q00489,2026-09-20,Kulgam,Two-Wheeler,Phone,1,3000,300.0
+Q00490,2026-10-14,Srinagar,Car,Phone,1,20900,2508.0
+Q00491,2026-10-06,Srinagar,Home,Agent,0,0,0.0
+Q00492,2026-02-17,Srinagar,Health,Online,0,0,0.0
+Q00493,2026-12-10,Baramulla,Health,Phone,0,0,0.0
+Q00494,2026-03-10,Shopian,Health,Online,0,0,0.0
+Q00495,2026-03-14,Budgam,Health,Online,0,0,0.0
+Q00496,2026-03-28,Pulwama,Car,Online,1,13800,1656.0
+Q00497,2026-07-27,Kulgam,Home,Online,0,0,0.0
+Q00498,2026-04-16,Srinagar,Health,Agent,0,0,0.0
+Q00499,2026-08-18,Ganderbal,Term Life,Online,1,23800,4760.0
+Q00500,2026-05-29,Srinagar,Term Life,Online,0,0,0.0
+Q00501,2026-09-06,Srinagar,Health,Phone,0,0,0.0
+Q00502,2026-02-25,Budgam,Home,Agent,0,0,0.0
+Q00503,2026-06-14,Srinagar,Car,Agent,0,0,0.0
+Q00504,2026-12-01,Pulwama,Car,Phone,0,0,0.0
+Q00505,2026-01-13,Kupwara,Health,Agent,0,0,0.0
+Q00506,2026-09-27,Kulgam,Health,Agent,1,22300,3345.0
+Q00507,2026-06-08,Pulwama,Health,Online,0,0,0.0
+Q00508,2026-06-13,Srinagar,Health,Online,0,0,0.0
+Q00509,2026-05-10,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00510,2026-12-28,Anantnag,Car,Online,0,0,0.0
+Q00511,2026-03-22,Ganderbal,Health,Phone,0,0,0.0
+Q00512,2026-03-25,Srinagar,Car,Phone,1,8800,1056.0
+Q00513,2026-08-14,Baramulla,Term Life,Online,0,0,0.0
+Q00514,2026-09-19,Anantnag,Term Life,Online,1,39200,7840.0
+Q00515,2026-08-04,Bandipora,Car,Online,0,0,0.0
+Q00516,2026-04-01,Bandipora,Health,Online,0,0,0.0
+Q00517,2026-10-16,Pulwama,Health,Phone,0,0,0.0
+Q00518,2026-09-22,Baramulla,Car,Agent,0,0,0.0
+Q00519,2026-07-25,Ganderbal,Two-Wheeler,Phone,0,0,0.0
+Q00520,2026-06-19,Budgam,Two-Wheeler,Online,1,3000,300.0
+Q00521,2026-09-04,Budgam,Car,Online,0,0,0.0
+Q00522,2026-01-15,Kulgam,Two-Wheeler,Online,1,2900,290.0
+Q00523,2026-03-17,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00524,2026-05-04,Baramulla,Car,Online,1,16500,1980.0
+Q00525,2026-04-14,Baramulla,Health,Online,1,28700,4305.0
+Q00526,2026-04-07,Baramulla,Two-Wheeler,Online,1,1200,120.0
+Q00527,2026-04-26,Baramulla,Car,Phone,0,0,0.0
+Q00528,2026-10-18,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00529,2026-09-15,Baramulla,Health,Phone,0,0,0.0
+Q00530,2026-09-21,Srinagar,Two-Wheeler,Agent,1,3900,390.0
+Q00531,2026-10-16,Baramulla,Term Life,Online,1,17800,3560.0
+Q00532,2026-07-27,Srinagar,Term Life,Online,0,0,0.0
+Q00533,2026-04-20,Baramulla,Health,Online,0,0,0.0
+Q00534,2026-02-14,Budgam,Health,Agent,0,0,0.0
+Q00535,2026-07-01,Srinagar,Car,Phone,0,0,0.0
+Q00536,2026-12-15,Srinagar,Term Life,Online,0,0,0.0
+Q00537,2026-09-26,Shopian,Health,Phone,0,0,0.0
+Q00538,2026-02-21,Anantnag,Health,Online,0,0,0.0
+Q00539,2026-05-05,Srinagar,Car,Online,1,20200,2424.0
+Q00540,2026-10-25,Anantnag,Term Life,Phone,0,0,0.0
+Q00541,2026-04-05,Srinagar,Car,Agent,1,9600,1152.0
+Q00542,2026-03-15,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00543,2026-05-18,Shopian,Home,Online,0,0,0.0
+Q00544,2026-09-05,Kulgam,Term Life,Agent,1,33600,6720.0
+Q00545,2026-11-27,Pulwama,Health,Online,1,26900,4035.0
+Q00546,2026-08-18,Anantnag,Car,Agent,1,24600,2952.0
+Q00547,2026-09-28,Srinagar,Car,Agent,1,11400,1368.0
+Q00548,2026-07-04,Pulwama,Car,Online,1,7300,876.0
+Q00549,2026-06-10,Srinagar,Car,Phone,0,0,0.0
+Q00550,2026-11-08,Srinagar,Term Life,Online,1,31500,6300.0
+Q00551,2026-02-02,Baramulla,Two-Wheeler,Online,1,1700,170.0
+Q00552,2026-03-13,Ganderbal,Car,Online,0,0,0.0
+Q00553,2026-04-13,Kupwara,Car,Phone,0,0,0.0
+Q00554,2026-05-02,Kulgam,Car,Agent,1,10200,1224.0
+Q00555,2026-06-24,Pulwama,Two-Wheeler,Phone,1,3300,330.0
+Q00556,2026-07-27,Anantnag,Car,Phone,1,17000,2040.0
+Q00557,2026-09-04,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q00558,2026-03-19,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00559,2026-07-22,Baramulla,Two-Wheeler,Online,1,2300,230.0
+Q00560,2026-06-07,Srinagar,Health,Phone,1,13700,2055.0
+Q00561,2026-02-07,Shopian,Car,Phone,0,0,0.0
+Q00562,2026-06-30,Ganderbal,Health,Online,1,20800,3120.0
+Q00563,2026-02-04,Kulgam,Two-Wheeler,Online,1,3600,360.0
+Q00564,2026-10-07,Srinagar,Health,Online,0,0,0.0
+Q00565,2026-04-22,Srinagar,Health,Online,0,0,0.0
+Q00566,2026-11-28,Srinagar,Two-Wheeler,Online,1,2500,250.0
+Q00567,2026-02-10,Srinagar,Health,Agent,1,7200,1080.0
+Q00568,2026-01-03,Srinagar,Car,Phone,0,0,0.0
+Q00569,2026-01-15,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00570,2026-07-27,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q00571,2026-01-24,Srinagar,Health,Phone,0,0,0.0
+Q00572,2026-07-24,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00573,2026-10-16,Budgam,Health,Online,0,0,0.0
+Q00574,2026-06-18,Srinagar,Term Life,Online,0,0,0.0
+Q00575,2026-02-16,Anantnag,Health,Online,0,0,0.0
+Q00576,2026-10-12,Srinagar,Term Life,Agent,0,0,0.0
+Q00577,2026-05-13,Kupwara,Car,Online,1,18800,2256.0
+Q00578,2026-11-30,Kupwara,Health,Agent,0,0,0.0
+Q00579,2026-09-29,Shopian,Car,Online,1,16300,1956.0
+Q00580,2026-12-02,Kupwara,Health,Agent,0,0,0.0
+Q00581,2026-07-25,Kupwara,Health,Online,0,0,0.0
+Q00582,2026-10-06,Baramulla,Health,Phone,1,7500,1125.0
+Q00583,2026-07-07,Pulwama,Health,Agent,0,0,0.0
+Q00584,2026-03-24,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q00585,2026-09-13,Srinagar,Two-Wheeler,Agent,1,3600,360.0
+Q00586,2026-06-15,Kupwara,Two-Wheeler,Online,1,1500,150.0
+Q00587,2026-11-27,Bandipora,Car,Phone,1,23600,2832.0
+Q00588,2026-07-12,Anantnag,Term Life,Agent,0,0,0.0
+Q00589,2026-04-25,Srinagar,Travel,Online,0,0,0.0
+Q00590,2026-04-15,Anantnag,Two-Wheeler,Online,1,2000,200.0
+Q00591,2026-09-13,Srinagar,Health,Phone,0,0,0.0
+Q00592,2026-05-17,Shopian,Health,Online,0,0,0.0
+Q00593,2026-09-06,Kulgam,Term Life,Online,1,8200,1640.0
+Q00594,2026-08-20,Srinagar,Term Life,Online,0,0,0.0
+Q00595,2026-07-04,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00596,2026-03-13,Ganderbal,Term Life,Online,0,0,0.0
+Q00597,2026-01-05,Srinagar,Health,Online,1,29300,4395.0
+Q00598,2026-03-28,Baramulla,Car,Online,1,22200,2664.0
+Q00599,2026-12-07,Pulwama,Term Life,Agent,0,0,0.0
+Q00600,2026-04-14,Kupwara,Home,Phone,1,5000,750.0
+Q00601,2026-04-29,Budgam,Health,Phone,0,0,0.0
+Q00602,2026-06-12,Srinagar,Two-Wheeler,Online,1,3700,370.0
+Q00603,2026-09-27,Anantnag,Home,Online,0,0,0.0
+Q00604,2026-10-07,Baramulla,Two-Wheeler,Online,1,3200,320.0
+Q00605,2026-02-09,Anantnag,Term Life,Online,0,0,0.0
+Q00606,2026-02-07,Srinagar,Home,Online,0,0,0.0
+Q00607,2026-04-11,Baramulla,Health,Online,1,7100,1065.0
+Q00608,2026-06-16,Pulwama,Car,Phone,1,3200,384.0
+Q00609,2026-12-20,Anantnag,Car,Agent,0,0,0.0
+Q00610,2026-06-12,Baramulla,Two-Wheeler,Online,1,2200,220.0
+Q00611,2026-07-29,Kupwara,Health,Agent,0,0,0.0
+Q00612,2026-05-11,Pulwama,Car,Phone,1,15800,1896.0
+Q00613,2026-12-06,Srinagar,Home,Agent,0,0,0.0
+Q00614,2026-01-26,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00615,2026-06-11,Baramulla,Two-Wheeler,Phone,1,3000,300.0
+Q00616,2026-08-29,Baramulla,Car,Phone,0,0,0.0
+Q00617,2026-07-13,Anantnag,Home,Online,1,10000,1500.0
+Q00618,2026-12-04,Pulwama,Home,Online,0,0,0.0
+Q00619,2026-04-25,Shopian,Car,Phone,0,0,0.0
+Q00620,2026-06-28,Baramulla,Health,Online,0,0,0.0
+Q00621,2026-09-28,Anantnag,Health,Online,1,29700,4455.0
+Q00622,2026-12-11,Srinagar,Health,Agent,0,0,0.0
+Q00623,2026-11-30,Kulgam,Car,Online,0,0,0.0
+Q00624,2026-08-08,Srinagar,Term Life,Online,0,0,0.0
+Q00625,2026-12-06,Kupwara,Health,Phone,1,15100,2265.0
+Q00626,2026-05-29,Ganderbal,Car,Phone,1,13100,1572.0
+Q00627,2026-03-31,Kupwara,Term Life,Online,0,0,0.0
+Q00628,2026-12-05,Srinagar,Two-Wheeler,Online,1,2500,250.0
+Q00629,2026-01-10,Baramulla,Term Life,Online,0,0,0.0
+Q00630,2026-06-06,Pulwama,Health,Online,0,0,0.0
+Q00631,2026-08-13,Srinagar,Term Life,Phone,0,0,0.0
+Q00632,2026-05-29,Budgam,Two-Wheeler,Online,1,2200,220.0
+Q00633,2026-07-07,Srinagar,Health,Phone,0,0,0.0
+Q00634,2026-11-08,Kupwara,Home,Online,0,0,0.0
+Q00635,2026-11-13,Srinagar,Term Life,Agent,0,0,0.0
+Q00636,2026-04-15,Anantnag,Two-Wheeler,Online,1,3000,300.0
+Q00637,2026-08-01,Baramulla,Two-Wheeler,Agent,1,2500,250.0
+Q00638,2026-10-16,Baramulla,Two-Wheeler,Online,1,2700,270.0
+Q00639,2026-04-01,Bandipora,Two-Wheeler,Online,1,2400,240.0
+Q00640,2026-01-05,Pulwama,Car,Phone,0,0,0.0
+Q00641,2026-10-11,Anantnag,Term Life,Online,1,23000,4600.0
+Q00642,2026-02-09,Budgam,Car,Online,1,24700,2964.0
+Q00643,2026-04-21,Baramulla,Car,Online,0,0,0.0
+Q00644,2026-09-05,Kulgam,Two-Wheeler,Phone,0,0,0.0
+Q00645,2026-03-13,Ganderbal,Two-Wheeler,Agent,0,0,0.0
+Q00646,2026-04-08,Baramulla,Two-Wheeler,Online,1,1900,190.0
+Q00647,2026-05-15,Srinagar,Home,Online,0,0,0.0
+Q00648,2026-09-19,Bandipora,Car,Phone,1,13100,1572.0
+Q00649,2026-07-14,Kupwara,Term Life,Agent,0,0,0.0
+Q00650,2026-04-17,Baramulla,Health,Online,1,7300,1095.0
+Q00651,2026-10-26,Srinagar,Car,Agent,0,0,0.0
+Q00652,2026-12-28,Baramulla,Term Life,Online,0,0,0.0
+Q00653,2026-07-29,Shopian,Term Life,Agent,0,0,0.0
+Q00654,2026-05-30,Srinagar,Health,Online,1,17200,2580.0
+Q00655,2026-07-27,Shopian,Home,Online,0,0,0.0
+Q00656,2026-11-24,Srinagar,Two-Wheeler,Online,1,2200,220.0
+Q00657,2026-09-12,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q00658,2026-09-13,Srinagar,Car,Phone,0,0,0.0
+Q00659,2026-10-01,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q00660,2026-08-27,Srinagar,Two-Wheeler,Phone,1,1200,120.0
+Q00661,2026-12-04,Kulgam,Home,Phone,0,0,0.0
+Q00662,2026-01-30,Shopian,Term Life,Online,0,0,0.0
+Q00663,2026-04-30,Kulgam,Health,Phone,0,0,0.0
+Q00664,2026-06-08,Bandipora,Two-Wheeler,Online,0,0,0.0
+Q00665,2026-12-07,Ganderbal,Two-Wheeler,Online,1,3400,340.0
+Q00666,2026-11-25,Srinagar,Health,Phone,0,0,0.0
+Q00667,2026-04-05,Anantnag,Two-Wheeler,Phone,1,1300,130.0
+Q00668,2026-03-04,Budgam,Health,Online,0,0,0.0
+Q00669,2026-02-07,Srinagar,Car,Online,0,0,0.0
+Q00670,2026-02-17,Srinagar,Two-Wheeler,Online,1,3800,380.0
+Q00671,2026-02-15,Srinagar,Term Life,Online,0,0,0.0
+Q00672,2026-04-27,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00673,2026-06-26,Srinagar,Car,Online,1,3000,360.0
+Q00674,2026-08-19,Baramulla,Term Life,Online,1,25900,5180.0
+Q00675,2026-02-05,Pulwama,Term Life,Online,1,23200,4640.0
+Q00676,2026-11-01,Anantnag,Two-Wheeler,Online,1,1400,140.0
+Q00677,2026-07-31,Budgam,Health,Online,0,0,0.0
+Q00678,2026-12-06,Pulwama,Car,Online,1,12500,1500.0
+Q00679,2026-11-27,Kulgam,Car,Online,1,3100,372.0
+Q00680,2026-05-03,Srinagar,Health,Online,1,28500,4275.0
+Q00681,2026-05-06,Srinagar,Car,Phone,1,14900,1788.0
+Q00682,2026-05-26,Anantnag,Car,Online,1,8000,960.0
+Q00683,2026-10-01,Baramulla,Health,Agent,1,28300,4245.0
+Q00684,2026-09-08,Kupwara,Health,Phone,0,0,0.0
+Q00685,2026-02-14,Kupwara,Health,Online,0,0,0.0
+Q00686,2026-11-16,Baramulla,Health,Online,1,16000,2400.0
+Q00687,2026-04-22,Srinagar,Two-Wheeler,Phone,1,2700,270.0
+Q00688,2026-02-01,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q00689,2026-11-13,Kupwara,Term Life,Online,1,19000,3800.0
+Q00690,2026-10-31,Shopian,Term Life,Online,1,31600,6320.0
+Q00691,2026-07-28,Srinagar,Travel,Phone,0,0,0.0
+Q00692,2026-03-27,Srinagar,Health,Online,0,0,0.0
+Q00693,2026-12-18,Anantnag,Health,Agent,1,11600,1740.0
+Q00694,2026-09-03,Srinagar,Home,Phone,0,0,0.0
+Q00695,2026-11-22,Srinagar,Term Life,Agent,1,38800,7760.0
+Q00696,2026-07-30,Srinagar,Health,Phone,0,0,0.0
+Q00697,2026-12-11,Kupwara,Term Life,Online,1,33200,6640.0
+Q00698,2026-06-05,Bandipora,Health,Phone,0,0,0.0
+Q00699,2026-10-30,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00700,2026-09-20,Srinagar,Car,Agent,0,0,0.0
+Q00701,2026-03-01,Srinagar,Car,Phone,0,0,0.0
+Q00702,2026-04-29,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00703,2026-10-22,Bandipora,Car,Phone,0,0,0.0
+Q00704,2026-07-22,Kupwara,Two-Wheeler,Phone,1,3400,340.0
+Q00705,2026-07-27,Shopian,Travel,Online,0,0,0.0
+Q00706,2026-12-06,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q00707,2026-11-06,Srinagar,Two-Wheeler,Online,1,2400,240.0
+Q00708,2026-06-03,Baramulla,Two-Wheeler,Online,1,2800,280.0
+Q00709,2026-08-27,Budgam,Health,Online,0,0,0.0
+Q00710,2026-08-15,Anantnag,Health,Phone,1,23900,3585.0
+Q00711,2026-01-22,Anantnag,Health,Agent,1,22000,3300.0
+Q00712,2026-03-19,Anantnag,Term Life,Online,0,0,0.0
+Q00713,2026-07-21,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00714,2026-11-07,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q00715,2026-01-01,Kulgam,Health,Online,0,0,0.0
+Q00716,2026-12-03,Srinagar,Health,Online,0,0,0.0
+Q00717,2026-09-21,Budgam,Health,Online,0,0,0.0
+Q00718,2026-02-08,Baramulla,Two-Wheeler,Online,1,2200,220.0
+Q00719,2026-12-05,Pulwama,Health,Phone,1,13800,2070.0
+Q00720,2026-01-31,Bandipora,Travel,Online,0,0,0.0
+Q00721,2026-01-30,Kulgam,Term Life,Agent,0,0,0.0
+Q00722,2026-06-09,Kupwara,Health,Agent,0,0,0.0
+Q00723,2026-01-18,Shopian,Two-Wheeler,Online,0,0,0.0
+Q00724,2026-05-19,Srinagar,Health,Phone,0,0,0.0
+Q00725,2026-03-30,Pulwama,Car,Phone,1,13000,1560.0
+Q00726,2026-05-30,Kupwara,Health,Online,0,0,0.0
+Q00727,2026-12-13,Budgam,Car,Online,1,5100,612.0
+Q00728,2026-05-23,Anantnag,Home,Agent,0,0,0.0
+Q00729,2026-06-27,Bandipora,Car,Online,1,16600,1992.0
+Q00730,2026-09-24,Srinagar,Two-Wheeler,Online,1,1800,180.0
+Q00731,2026-07-04,Ganderbal,Health,Online,1,15800,2370.0
+Q00732,2026-04-12,Budgam,Term Life,Agent,0,0,0.0
+Q00733,2026-07-05,Anantnag,Term Life,Online,0,0,0.0
+Q00734,2026-04-15,Shopian,Home,Phone,0,0,0.0
+Q00735,2026-06-11,Srinagar,Car,Online,1,7000,840.0
+Q00736,2026-12-10,Anantnag,Car,Online,0,0,0.0
+Q00737,2026-07-22,Baramulla,Term Life,Online,0,0,0.0
+Q00738,2026-01-07,Srinagar,Car,Agent,1,22700,2724.0
+Q00739,2026-05-16,Ganderbal,Car,Agent,1,12200,1464.0
+Q00740,2026-12-14,Kupwara,Two-Wheeler,Agent,1,2800,280.0
+Q00741,2026-03-26,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q00742,2026-07-26,Anantnag,Car,Agent,0,0,0.0
+Q00743,2026-09-13,Kupwara,Two-Wheeler,Online,1,2100,210.0
+Q00744,2026-09-30,Pulwama,Health,Online,0,0,0.0
+Q00745,2026-06-23,Pulwama,Travel,Agent,1,1800,216.0
+Q00746,2026-12-08,Srinagar,Health,Online,1,20600,3090.0
+Q00747,2026-12-14,Kupwara,Health,Agent,0,0,0.0
+Q00748,2026-05-03,Baramulla,Health,Agent,0,0,0.0
+Q00749,2026-11-29,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00750,2026-07-16,Budgam,Car,Online,0,0,0.0
+Q00751,2026-09-18,Srinagar,Health,Online,0,0,0.0
+Q00752,2026-10-19,Ganderbal,Health,Agent,1,23300,3495.0
+Q00753,2026-02-06,Srinagar,Term Life,Agent,0,0,0.0
+Q00754,2026-03-13,Baramulla,Health,Phone,0,0,0.0
+Q00755,2026-11-01,Kupwara,Home,Online,0,0,0.0
+Q00756,2026-05-31,Budgam,Two-Wheeler,Online,1,1600,160.0
+Q00757,2026-04-22,Baramulla,Term Life,Agent,0,0,0.0
+Q00758,2026-10-23,Baramulla,Health,Online,0,0,0.0
+Q00759,2026-05-18,Anantnag,Two-Wheeler,Online,1,2500,250.0
+Q00760,2026-10-27,Srinagar,Car,Online,0,0,0.0
+Q00761,2026-12-08,Kulgam,Home,Agent,0,0,0.0
+Q00762,2026-06-18,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00763,2026-08-09,Baramulla,Car,Phone,0,0,0.0
+Q00764,2026-11-12,Srinagar,Two-Wheeler,Online,1,1900,190.0
+Q00765,2026-09-22,Srinagar,Health,Phone,1,24800,3720.0
+Q00766,2026-05-16,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00767,2026-01-12,Bandipora,Two-Wheeler,Phone,1,3400,340.0
+Q00768,2026-08-02,Srinagar,Two-Wheeler,Agent,1,1500,150.0
+Q00769,2026-05-16,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q00770,2026-06-06,Srinagar,Car,Phone,1,12000,1440.0
+Q00771,2026-08-21,Kupwara,Two-Wheeler,Online,1,900,90.0
+Q00772,2026-08-30,Baramulla,Two-Wheeler,Online,1,3700,370.0
+Q00773,2026-03-07,Kulgam,Term Life,Phone,0,0,0.0
+Q00774,2026-07-01,Srinagar,Health,Online,0,0,0.0
+Q00775,2026-09-23,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q00776,2026-08-12,Srinagar,Term Life,Online,0,0,0.0
+Q00777,2026-07-14,Srinagar,Health,Agent,0,0,0.0
+Q00778,2026-01-23,Srinagar,Home,Phone,1,11900,1785.0
+Q00779,2026-06-23,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q00780,2026-04-16,Srinagar,Car,Online,0,0,0.0
+Q00781,2026-02-20,Budgam,Term Life,Online,0,0,0.0
+Q00782,2026-10-27,Shopian,Health,Phone,0,0,0.0
+Q00783,2026-10-19,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q00784,2026-05-03,Pulwama,Car,Online,1,20200,2424.0
+Q00785,2026-03-02,Bandipora,Two-Wheeler,Phone,0,0,0.0
+Q00786,2026-04-28,Srinagar,Health,Phone,1,28700,4305.0
+Q00787,2026-11-28,Srinagar,Two-Wheeler,Online,1,3200,320.0
+Q00788,2026-01-20,Baramulla,Home,Online,0,0,0.0
+Q00789,2026-12-11,Srinagar,Travel,Phone,0,0,0.0
+Q00790,2026-03-20,Baramulla,Car,Online,1,4000,480.0
+Q00791,2026-12-30,Srinagar,Home,Online,0,0,0.0
+Q00792,2026-06-15,Srinagar,Car,Phone,0,0,0.0
+Q00793,2026-01-02,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00794,2026-11-14,Budgam,Car,Phone,1,17300,2076.0
+Q00795,2026-12-05,Baramulla,Car,Online,0,0,0.0
+Q00796,2026-01-13,Srinagar,Term Life,Phone,1,18600,3720.0
+Q00797,2026-11-29,Pulwama,Two-Wheeler,Phone,1,3100,310.0
+Q00798,2026-02-14,Baramulla,Home,Online,0,0,0.0
+Q00799,2026-02-21,Srinagar,Health,Online,0,0,0.0
+Q00800,2026-09-10,Budgam,Term Life,Agent,0,0,0.0
+Q00801,2026-01-23,Srinagar,Two-Wheeler,Phone,1,1100,110.0
+Q00802,2026-08-22,Ganderbal,Car,Agent,0,0,0.0
+Q00803,2026-02-10,Bandipora,Car,Agent,1,22400,2688.0
+Q00804,2026-03-11,Kulgam,Two-Wheeler,Online,1,3000,300.0
+Q00805,2026-05-31,Baramulla,Two-Wheeler,Phone,1,3900,390.0
+Q00806,2026-01-15,Anantnag,Health,Online,1,14900,2235.0
+Q00807,2026-12-01,Budgam,Term Life,Online,0,0,0.0
+Q00808,2026-06-16,Srinagar,Car,Online,0,0,0.0
+Q00809,2026-10-06,Bandipora,Term Life,Agent,1,19800,3960.0
+Q00810,2026-05-03,Bandipora,Term Life,Phone,0,0,0.0
+Q00811,2026-06-10,Anantnag,Car,Online,1,24100,2892.0
+Q00812,2026-03-24,Srinagar,Health,Online,1,17700,2655.0
+Q00813,2026-09-23,Pulwama,Car,Agent,1,13400,1608.0
+Q00814,2026-01-07,Pulwama,Health,Online,1,13300,1995.0
+Q00815,2026-11-09,Anantnag,Health,Phone,0,0,0.0
+Q00816,2026-07-20,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00817,2026-04-18,Budgam,Health,Phone,0,0,0.0
+Q00818,2026-03-14,Budgam,Car,Phone,0,0,0.0
+Q00819,2026-02-04,Baramulla,Two-Wheeler,Online,1,1100,110.0
+Q00820,2026-09-10,Budgam,Health,Phone,0,0,0.0
+Q00821,2026-08-19,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00822,2026-12-20,Srinagar,Term Life,Agent,0,0,0.0
+Q00823,2026-08-24,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q00824,2026-04-26,Srinagar,Health,Online,0,0,0.0
+Q00825,2026-11-16,Srinagar,Term Life,Online,0,0,0.0
+Q00826,2026-12-05,Budgam,Two-Wheeler,Phone,1,3000,300.0
+Q00827,2026-01-30,Anantnag,Health,Phone,1,8400,1260.0
+Q00828,2026-06-01,Srinagar,Car,Agent,1,4600,552.0
+Q00829,2026-07-06,Baramulla,Health,Online,0,0,0.0
+Q00830,2026-07-09,Anantnag,Term Life,Phone,0,0,0.0
+Q00831,2026-03-26,Srinagar,Health,Online,1,26300,3945.0
+Q00832,2026-04-23,Kupwara,Two-Wheeler,Agent,1,1500,150.0
+Q00833,2026-05-15,Kulgam,Health,Online,0,0,0.0
+Q00834,2026-05-01,Srinagar,Car,Online,0,0,0.0
+Q00835,2026-12-31,Baramulla,Car,Online,1,17200,2064.0
+Q00836,2026-04-29,Anantnag,Car,Online,0,0,0.0
+Q00837,2026-08-29,Srinagar,Health,Online,1,17300,2595.0
+Q00838,2026-09-05,Pulwama,Health,Phone,0,0,0.0
+Q00839,2026-07-12,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q00840,2026-09-19,Kulgam,Car,Online,1,7300,876.0
+Q00841,2026-08-24,Kupwara,Health,Online,1,29600,4440.0
+Q00842,2026-02-20,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00843,2026-09-04,Srinagar,Term Life,Phone,1,32300,6460.0
+Q00844,2026-01-13,Budgam,Car,Phone,0,0,0.0
+Q00845,2026-09-13,Budgam,Health,Online,0,0,0.0
+Q00846,2026-06-14,Pulwama,Term Life,Agent,0,0,0.0
+Q00847,2026-04-04,Pulwama,Term Life,Online,0,0,0.0
+Q00848,2026-08-19,Srinagar,Car,Online,0,0,0.0
+Q00849,2026-06-05,Pulwama,Term Life,Phone,1,17800,3560.0
+Q00850,2026-12-14,Srinagar,Travel,Online,0,0,0.0
+Q00851,2026-09-19,Kulgam,Car,Phone,1,12500,1500.0
+Q00852,2026-04-21,Srinagar,Two-Wheeler,Online,1,3700,370.0
+Q00853,2026-05-19,Srinagar,Term Life,Agent,0,0,0.0
+Q00854,2026-06-25,Anantnag,Term Life,Phone,0,0,0.0
+Q00855,2026-05-03,Kupwara,Car,Online,0,0,0.0
+Q00856,2026-09-01,Baramulla,Car,Phone,1,14600,1752.0
+Q00857,2026-05-21,Ganderbal,Health,Online,1,9000,1350.0
+Q00858,2026-10-25,Anantnag,Health,Phone,0,0,0.0
+Q00859,2026-02-11,Budgam,Health,Online,0,0,0.0
+Q00860,2026-12-05,Srinagar,Term Life,Online,0,0,0.0
+Q00861,2026-12-31,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00862,2026-05-29,Srinagar,Two-Wheeler,Phone,1,900,90.0
+Q00863,2026-09-29,Anantnag,Health,Online,1,7800,1170.0
+Q00864,2026-10-26,Srinagar,Car,Online,0,0,0.0
+Q00865,2026-07-09,Bandipora,Car,Agent,0,0,0.0
+Q00866,2026-05-10,Budgam,Health,Online,1,28900,4335.0
+Q00867,2026-07-30,Anantnag,Two-Wheeler,Phone,1,1600,160.0
+Q00868,2026-01-30,Budgam,Two-Wheeler,Online,1,3200,320.0
+Q00869,2026-01-05,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q00870,2026-04-03,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q00871,2026-02-15,Shopian,Home,Online,0,0,0.0
+Q00872,2026-04-30,Anantnag,Term Life,Phone,0,0,0.0
+Q00873,2026-07-06,Srinagar,Term Life,Online,0,0,0.0
+Q00874,2026-09-19,Srinagar,Health,Online,1,6900,1035.0
+Q00875,2026-08-21,Shopian,Term Life,Phone,1,37800,7560.0
+Q00876,2026-08-12,Anantnag,Term Life,Agent,0,0,0.0
+Q00877,2026-03-24,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00878,2026-11-25,Srinagar,Car,Online,1,17000,2040.0
+Q00879,2026-07-09,Kupwara,Car,Online,0,0,0.0
+Q00880,2026-11-04,Baramulla,Health,Phone,0,0,0.0
+Q00881,2026-01-08,Budgam,Two-Wheeler,Online,1,3700,370.0
+Q00882,2026-01-03,Kulgam,Car,Online,1,23400,2808.0
+Q00883,2026-05-16,Bandipora,Health,Phone,1,10400,1560.0
+Q00884,2026-02-15,Ganderbal,Health,Online,1,8100,1215.0
+Q00885,2026-06-13,Srinagar,Term Life,Phone,0,0,0.0
+Q00886,2026-02-12,Srinagar,Two-Wheeler,Online,1,3800,380.0
+Q00887,2026-03-09,Kupwara,Health,Phone,1,12700,1905.0
+Q00888,2026-04-07,Budgam,Term Life,Agent,0,0,0.0
+Q00889,2026-12-21,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q00890,2026-08-30,Srinagar,Health,Phone,1,7800,1170.0
+Q00891,2026-08-28,Kupwara,Health,Online,0,0,0.0
+Q00892,2026-10-17,Anantnag,Health,Online,0,0,0.0
+Q00893,2026-08-23,Srinagar,Travel,Online,1,4500,540.0
+Q00894,2026-01-30,Srinagar,Term Life,Phone,0,0,0.0
+Q00895,2026-12-20,Baramulla,Health,Online,1,22300,3345.0
+Q00896,2026-12-06,Bandipora,Health,Online,0,0,0.0
+Q00897,2026-06-23,Kupwara,Health,Phone,0,0,0.0
+Q00898,2026-06-08,Anantnag,Home,Phone,0,0,0.0
+Q00899,2026-06-11,Srinagar,Term Life,Online,0,0,0.0
+Q00900,2026-05-06,Baramulla,Car,Online,1,19100,2292.0
+Q00901,2026-09-24,Kulgam,Health,Phone,0,0,0.0
+Q00902,2026-02-24,Budgam,Car,Phone,1,4900,588.0
+Q00903,2026-04-24,Baramulla,Term Life,Agent,1,34200,6840.0
+Q00904,2026-12-28,Anantnag,Travel,Online,0,0,0.0
+Q00905,2026-11-13,Srinagar,Travel,Phone,0,0,0.0
+Q00906,2026-03-10,Srinagar,Health,Agent,0,0,0.0
+Q00907,2026-12-17,Budgam,Two-Wheeler,Online,1,2300,230.0
+Q00908,2026-06-24,Anantnag,Health,Online,0,0,0.0
+Q00909,2026-01-17,Srinagar,Term Life,Phone,1,10600,2120.0
+Q00910,2026-06-11,Srinagar,Health,Phone,1,7800,1170.0
+Q00911,2026-07-18,Kupwara,Two-Wheeler,Online,1,1400,140.0
+Q00912,2026-08-23,Ganderbal,Term Life,Online,1,20400,4080.0
+Q00913,2026-07-17,Baramulla,Health,Agent,0,0,0.0
+Q00914,2026-07-21,Pulwama,Car,Phone,1,14900,1788.0
+Q00915,2026-02-24,Kulgam,Health,Phone,1,18500,2775.0
+Q00916,2026-08-29,Kupwara,Two-Wheeler,Phone,1,2500,250.0
+Q00917,2026-06-10,Srinagar,Home,Phone,0,0,0.0
+Q00918,2026-01-29,Kupwara,Term Life,Agent,1,29400,5880.0
+Q00919,2026-05-11,Budgam,Car,Agent,1,22500,2700.0
+Q00920,2026-06-12,Kupwara,Home,Online,0,0,0.0
+Q00921,2026-06-30,Anantnag,Term Life,Online,0,0,0.0
+Q00922,2026-07-30,Kupwara,Travel,Phone,1,4800,576.0
+Q00923,2026-11-26,Kupwara,Car,Agent,0,0,0.0
+Q00924,2026-06-07,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00925,2026-03-10,Srinagar,Term Life,Phone,0,0,0.0
+Q00926,2026-03-30,Kulgam,Two-Wheeler,Agent,1,3700,370.0
+Q00927,2026-12-13,Baramulla,Health,Agent,0,0,0.0
+Q00928,2026-08-22,Shopian,Two-Wheeler,Online,0,0,0.0
+Q00929,2026-04-20,Pulwama,Car,Online,0,0,0.0
+Q00930,2026-01-14,Bandipora,Health,Online,1,28600,4290.0
+Q00931,2026-09-12,Pulwama,Term Life,Online,0,0,0.0
+Q00932,2026-09-02,Shopian,Car,Online,1,23500,2820.0
+Q00933,2026-08-29,Anantnag,Car,Online,0,0,0.0
+Q00934,2026-06-30,Budgam,Two-Wheeler,Online,0,0,0.0
+Q00935,2026-09-23,Srinagar,Car,Online,0,0,0.0
+Q00936,2026-04-27,Srinagar,Health,Online,0,0,0.0
+Q00937,2026-12-23,Kulgam,Term Life,Phone,0,0,0.0
+Q00938,2026-10-19,Anantnag,Car,Phone,0,0,0.0
+Q00939,2026-05-29,Kupwara,Term Life,Phone,1,34800,6960.0
+Q00940,2026-11-06,Kupwara,Term Life,Online,0,0,0.0
+Q00941,2026-08-10,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q00942,2026-06-17,Anantnag,Health,Online,0,0,0.0
+Q00943,2026-09-14,Srinagar,Two-Wheeler,Agent,1,2600,260.0
+Q00944,2026-10-15,Bandipora,Car,Online,1,24200,2904.0
+Q00945,2026-02-27,Kulgam,Health,Online,0,0,0.0
+Q00946,2026-09-15,Kulgam,Travel,Phone,1,600,72.0
+Q00947,2026-03-21,Baramulla,Two-Wheeler,Online,1,2300,230.0
+Q00948,2026-08-06,Srinagar,Car,Phone,0,0,0.0
+Q00949,2026-09-20,Budgam,Car,Online,1,8500,1020.0
+Q00950,2026-03-26,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q00951,2026-03-31,Srinagar,Health,Online,0,0,0.0
+Q00952,2026-02-26,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q00953,2026-08-06,Shopian,Two-Wheeler,Online,1,3500,350.0
+Q00954,2026-02-14,Kulgam,Travel,Agent,0,0,0.0
+Q00955,2026-08-24,Srinagar,Car,Online,1,11100,1332.0
+Q00956,2026-05-06,Ganderbal,Car,Online,1,21400,2568.0
+Q00957,2026-06-05,Anantnag,Two-Wheeler,Phone,1,2200,220.0
+Q00958,2026-06-11,Srinagar,Term Life,Online,1,38100,7620.0
+Q00959,2026-10-31,Baramulla,Term Life,Agent,0,0,0.0
+Q00960,2026-09-18,Srinagar,Car,Online,1,18100,2172.0
+Q00961,2026-02-05,Anantnag,Health,Online,0,0,0.0
+Q00962,2026-12-20,Kulgam,Term Life,Phone,0,0,0.0
+Q00963,2026-10-08,Srinagar,Car,Agent,0,0,0.0
+Q00964,2026-12-31,Shopian,Two-Wheeler,Online,1,2900,290.0
+Q00965,2026-10-11,Budgam,Term Life,Phone,0,0,0.0
+Q00966,2026-11-17,Anantnag,Health,Agent,0,0,0.0
+Q00967,2026-12-13,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q00968,2026-11-30,Srinagar,Health,Online,0,0,0.0
+Q00969,2026-01-14,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q00970,2026-09-24,Bandipora,Term Life,Online,0,0,0.0
+Q00971,2026-11-24,Shopian,Car,Online,0,0,0.0
+Q00972,2026-10-17,Kupwara,Health,Online,0,0,0.0
+Q00973,2026-07-05,Kupwara,Term Life,Phone,0,0,0.0
+Q00974,2026-05-28,Kupwara,Health,Online,0,0,0.0
+Q00975,2026-04-18,Srinagar,Two-Wheeler,Agent,1,1500,150.0
+Q00976,2026-08-12,Srinagar,Health,Phone,1,7400,1110.0
+Q00977,2026-03-15,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q00978,2026-08-11,Kulgam,Health,Online,0,0,0.0
+Q00979,2026-08-05,Srinagar,Car,Agent,0,0,0.0
+Q00980,2026-06-04,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q00981,2026-12-22,Budgam,Health,Online,1,24100,3615.0
+Q00982,2026-07-03,Pulwama,Health,Agent,1,21500,3225.0
+Q00983,2026-08-11,Anantnag,Term Life,Online,0,0,0.0
+Q00984,2026-01-13,Ganderbal,Term Life,Phone,0,0,0.0
+Q00985,2026-06-29,Budgam,Health,Phone,1,9800,1470.0
+Q00986,2026-01-18,Kupwara,Term Life,Phone,0,0,0.0
+Q00987,2026-01-12,Budgam,Two-Wheeler,Online,1,2300,230.0
+Q00988,2026-01-25,Bandipora,Term Life,Phone,0,0,0.0
+Q00989,2026-03-22,Pulwama,Health,Online,1,15800,2370.0
+Q00990,2026-09-21,Shopian,Two-Wheeler,Agent,0,0,0.0
+Q00991,2026-04-07,Baramulla,Term Life,Phone,0,0,0.0
+Q00992,2026-10-24,Shopian,Term Life,Phone,0,0,0.0
+Q00993,2026-05-18,Ganderbal,Term Life,Online,0,0,0.0
+Q00994,2026-01-03,Ganderbal,Car,Phone,0,0,0.0
+Q00995,2026-05-15,Kupwara,Term Life,Online,0,0,0.0
+Q00996,2026-05-21,Kulgam,Car,Agent,0,0,0.0
+Q00997,2026-01-24,Srinagar,Car,Phone,0,0,0.0
+Q00998,2026-10-28,Baramulla,Car,Phone,0,0,0.0
+Q00999,2026-03-10,Srinagar,Health,Online,0,0,0.0
+Q01000,2026-08-15,Bandipora,Health,Agent,0,0,0.0
+Q01001,2026-07-08,Srinagar,Health,Online,0,0,0.0
+Q01002,2026-05-13,Srinagar,Two-Wheeler,Online,1,2900,290.0
+Q01003,2026-09-27,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01004,2026-08-22,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01005,2026-03-02,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01006,2026-10-04,Pulwama,Two-Wheeler,Agent,1,2800,280.0
+Q01007,2026-05-08,Srinagar,Term Life,Phone,0,0,0.0
+Q01008,2026-01-18,Srinagar,Term Life,Phone,1,12100,2420.0
+Q01009,2026-06-25,Kulgam,Two-Wheeler,Phone,1,1800,180.0
+Q01010,2026-03-03,Budgam,Home,Agent,0,0,0.0
+Q01011,2026-04-25,Baramulla,Health,Phone,1,29200,4380.0
+Q01012,2026-04-24,Srinagar,Health,Agent,0,0,0.0
+Q01013,2026-02-02,Budgam,Term Life,Phone,0,0,0.0
+Q01014,2026-08-02,Bandipora,Two-Wheeler,Agent,1,1200,120.0
+Q01015,2026-04-29,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01016,2026-03-24,Baramulla,Car,Online,1,9600,1152.0
+Q01017,2026-03-12,Bandipora,Term Life,Online,0,0,0.0
+Q01018,2026-02-20,Baramulla,Travel,Phone,0,0,0.0
+Q01019,2026-07-08,Anantnag,Car,Online,1,5400,648.0
+Q01020,2026-05-25,Ganderbal,Home,Online,0,0,0.0
+Q01021,2026-06-12,Srinagar,Car,Online,1,3700,444.0
+Q01022,2026-10-16,Kupwara,Health,Agent,0,0,0.0
+Q01023,2026-11-21,Srinagar,Two-Wheeler,Agent,1,3800,380.0
+Q01024,2026-11-06,Srinagar,Car,Online,1,7800,936.0
+Q01025,2026-10-28,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01026,2026-12-06,Srinagar,Car,Agent,1,15900,1908.0
+Q01027,2026-02-21,Ganderbal,Car,Phone,0,0,0.0
+Q01028,2026-08-07,Srinagar,Two-Wheeler,Online,1,1000,100.0
+Q01029,2026-09-21,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q01030,2026-01-07,Budgam,Car,Agent,0,0,0.0
+Q01031,2026-03-04,Srinagar,Two-Wheeler,Agent,1,1500,150.0
+Q01032,2026-07-27,Ganderbal,Car,Online,1,12800,1536.0
+Q01033,2026-08-06,Srinagar,Car,Phone,0,0,0.0
+Q01034,2026-12-05,Srinagar,Health,Online,1,15300,2295.0
+Q01035,2026-09-30,Budgam,Health,Online,0,0,0.0
+Q01036,2026-07-03,Bandipora,Two-Wheeler,Online,0,0,0.0
+Q01037,2026-03-18,Srinagar,Car,Phone,1,6800,816.0
+Q01038,2026-10-22,Srinagar,Health,Online,1,20500,3075.0
+Q01039,2026-01-30,Srinagar,Car,Online,0,0,0.0
+Q01040,2026-05-04,Kupwara,Travel,Agent,1,2700,324.0
+Q01041,2026-01-22,Srinagar,Car,Phone,1,15100,1812.0
+Q01042,2026-05-03,Shopian,Two-Wheeler,Phone,1,2500,250.0
+Q01043,2026-06-19,Kupwara,Health,Online,1,8100,1215.0
+Q01044,2026-02-07,Baramulla,Health,Agent,0,0,0.0
+Q01045,2026-08-10,Anantnag,Health,Agent,1,13800,2070.0
+Q01046,2026-10-28,Srinagar,Two-Wheeler,Online,1,1400,140.0
+Q01047,2026-03-22,Kupwara,Two-Wheeler,Phone,0,0,0.0
+Q01048,2026-02-22,Baramulla,Health,Phone,1,7200,1080.0
+Q01049,2026-04-28,Budgam,Health,Online,0,0,0.0
+Q01050,2026-01-02,Pulwama,Car,Phone,1,14900,1788.0
+Q01051,2026-10-02,Pulwama,Health,Agent,0,0,0.0
+Q01052,2026-12-10,Anantnag,Term Life,Online,0,0,0.0
+Q01053,2026-02-05,Srinagar,Term Life,Online,0,0,0.0
+Q01054,2026-11-18,Srinagar,Car,Phone,0,0,0.0
+Q01055,2026-09-11,Baramulla,Car,Online,1,20100,2412.0
+Q01056,2026-08-31,Srinagar,Health,Online,0,0,0.0
+Q01057,2026-01-13,Pulwama,Term Life,Phone,0,0,0.0
+Q01058,2026-02-08,Srinagar,Home,Online,1,11100,1665.0
+Q01059,2026-05-18,Anantnag,Health,Phone,0,0,0.0
+Q01060,2026-05-22,Srinagar,Term Life,Online,0,0,0.0
+Q01061,2026-08-09,Kulgam,Health,Phone,1,19900,2985.0
+Q01062,2026-03-01,Srinagar,Health,Online,0,0,0.0
+Q01063,2026-07-01,Srinagar,Two-Wheeler,Online,1,1000,100.0
+Q01064,2026-10-14,Kulgam,Car,Phone,0,0,0.0
+Q01065,2026-10-17,Baramulla,Home,Online,0,0,0.0
+Q01066,2026-03-06,Anantnag,Health,Phone,0,0,0.0
+Q01067,2026-12-04,Baramulla,Car,Phone,1,10100,1212.0
+Q01068,2026-04-05,Srinagar,Term Life,Online,0,0,0.0
+Q01069,2026-08-17,Kupwara,Health,Phone,0,0,0.0
+Q01070,2026-09-19,Baramulla,Health,Phone,0,0,0.0
+Q01071,2026-01-17,Kupwara,Health,Online,0,0,0.0
+Q01072,2026-07-03,Pulwama,Two-Wheeler,Online,1,2300,230.0
+Q01073,2026-12-01,Srinagar,Health,Online,0,0,0.0
+Q01074,2026-12-13,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01075,2026-06-24,Anantnag,Health,Online,0,0,0.0
+Q01076,2026-12-10,Kulgam,Home,Online,0,0,0.0
+Q01077,2026-02-25,Pulwama,Two-Wheeler,Phone,1,2400,240.0
+Q01078,2026-05-19,Bandipora,Health,Online,1,11000,1650.0
+Q01079,2026-08-13,Srinagar,Health,Online,1,16700,2505.0
+Q01080,2026-12-31,Srinagar,Health,Online,0,0,0.0
+Q01081,2026-06-19,Srinagar,Travel,Online,0,0,0.0
+Q01082,2026-03-19,Kupwara,Health,Online,0,0,0.0
+Q01083,2026-08-14,Baramulla,Health,Agent,0,0,0.0
+Q01084,2026-07-20,Anantnag,Home,Online,0,0,0.0
+Q01085,2026-06-14,Anantnag,Health,Phone,0,0,0.0
+Q01086,2026-10-24,Pulwama,Car,Phone,1,3500,420.0
+Q01087,2026-05-04,Srinagar,Health,Phone,1,27800,4170.0
+Q01088,2026-10-20,Anantnag,Car,Phone,1,3900,468.0
+Q01089,2026-03-04,Srinagar,Car,Online,0,0,0.0
+Q01090,2026-01-08,Bandipora,Home,Online,0,0,0.0
+Q01091,2026-05-05,Anantnag,Home,Online,1,7400,1110.0
+Q01092,2026-10-09,Kupwara,Car,Online,0,0,0.0
+Q01093,2026-01-28,Budgam,Two-Wheeler,Online,1,900,90.0
+Q01094,2026-08-29,Baramulla,Car,Online,1,18300,2196.0
+Q01095,2026-08-14,Shopian,Two-Wheeler,Agent,1,1700,170.0
+Q01096,2026-12-21,Srinagar,Term Life,Online,0,0,0.0
+Q01097,2026-08-10,Anantnag,Health,Online,0,0,0.0
+Q01098,2026-03-28,Srinagar,Two-Wheeler,Phone,1,2000,200.0
+Q01099,2026-04-18,Srinagar,Health,Online,1,19800,2970.0
+Q01100,2026-10-14,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01101,2026-07-09,Kulgam,Health,Online,0,0,0.0
+Q01102,2026-03-12,Anantnag,Home,Agent,0,0,0.0
+Q01103,2026-07-04,Srinagar,Term Life,Online,0,0,0.0
+Q01104,2026-08-17,Anantnag,Home,Online,1,8800,1320.0
+Q01105,2026-03-26,Kulgam,Health,Online,0,0,0.0
+Q01106,2026-06-14,Pulwama,Two-Wheeler,Phone,1,1600,160.0
+Q01107,2026-04-12,Baramulla,Car,Online,0,0,0.0
+Q01108,2026-11-27,Baramulla,Health,Phone,1,26700,4005.0
+Q01109,2026-06-10,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01110,2026-02-26,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01111,2026-10-20,Kulgam,Two-Wheeler,Phone,1,2800,280.0
+Q01112,2026-07-06,Baramulla,Two-Wheeler,Phone,1,1300,130.0
+Q01113,2026-02-24,Srinagar,Health,Phone,1,29900,4485.0
+Q01114,2026-09-20,Pulwama,Car,Online,0,0,0.0
+Q01115,2026-09-24,Srinagar,Two-Wheeler,Phone,1,3500,350.0
+Q01116,2026-12-19,Baramulla,Health,Online,1,27100,4065.0
+Q01117,2026-06-23,Budgam,Health,Online,1,22200,3330.0
+Q01118,2026-01-12,Budgam,Term Life,Online,0,0,0.0
+Q01119,2026-06-03,Shopian,Health,Agent,1,13100,1965.0
+Q01120,2026-08-14,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q01121,2026-05-27,Srinagar,Car,Online,1,4500,540.0
+Q01122,2026-11-10,Budgam,Travel,Agent,0,0,0.0
+Q01123,2026-07-12,Kupwara,Term Life,Online,0,0,0.0
+Q01124,2026-05-24,Srinagar,Health,Agent,0,0,0.0
+Q01125,2026-07-22,Srinagar,Car,Online,1,10800,1296.0
+Q01126,2026-08-25,Baramulla,Term Life,Phone,0,0,0.0
+Q01127,2026-12-29,Anantnag,Health,Online,0,0,0.0
+Q01128,2026-12-03,Shopian,Term Life,Online,0,0,0.0
+Q01129,2026-08-30,Ganderbal,Two-Wheeler,Online,1,1400,140.0
+Q01130,2026-05-08,Anantnag,Travel,Agent,0,0,0.0
+Q01131,2026-03-04,Baramulla,Health,Online,1,22200,3330.0
+Q01132,2026-01-01,Kulgam,Car,Online,1,14100,1692.0
+Q01133,2026-11-04,Baramulla,Two-Wheeler,Agent,1,2600,260.0
+Q01134,2026-02-18,Kupwara,Two-Wheeler,Phone,1,3000,300.0
+Q01135,2026-08-12,Srinagar,Two-Wheeler,Online,1,3000,300.0
+Q01136,2026-03-18,Anantnag,Term Life,Phone,0,0,0.0
+Q01137,2026-02-21,Srinagar,Term Life,Phone,0,0,0.0
+Q01138,2026-10-03,Srinagar,Health,Phone,0,0,0.0
+Q01139,2026-08-16,Srinagar,Car,Phone,1,8100,972.0
+Q01140,2026-04-22,Kulgam,Car,Agent,0,0,0.0
+Q01141,2026-10-21,Srinagar,Car,Online,0,0,0.0
+Q01142,2026-11-26,Srinagar,Health,Online,0,0,0.0
+Q01143,2026-02-21,Srinagar,Health,Phone,0,0,0.0
+Q01144,2026-02-13,Srinagar,Two-Wheeler,Agent,1,1500,150.0
+Q01145,2026-06-03,Bandipora,Health,Online,1,6000,900.0
+Q01146,2026-07-31,Srinagar,Health,Online,0,0,0.0
+Q01147,2026-08-20,Pulwama,Health,Phone,1,8700,1305.0
+Q01148,2026-06-10,Kupwara,Home,Online,1,2400,360.0
+Q01149,2026-08-02,Srinagar,Travel,Agent,1,2400,288.0
+Q01150,2026-10-27,Kupwara,Car,Agent,1,14100,1692.0
+Q01151,2026-07-28,Srinagar,Car,Online,1,13400,1608.0
+Q01152,2026-05-06,Ganderbal,Health,Phone,0,0,0.0
+Q01153,2026-08-09,Ganderbal,Health,Online,0,0,0.0
+Q01154,2026-04-09,Baramulla,Car,Online,0,0,0.0
+Q01155,2026-04-15,Srinagar,Term Life,Online,0,0,0.0
+Q01156,2026-08-15,Pulwama,Health,Phone,1,15700,2355.0
+Q01157,2026-12-10,Srinagar,Health,Online,1,7200,1080.0
+Q01158,2026-12-19,Kupwara,Health,Online,0,0,0.0
+Q01159,2026-06-03,Srinagar,Two-Wheeler,Phone,1,3800,380.0
+Q01160,2026-11-22,Baramulla,Term Life,Online,1,28200,5640.0
+Q01161,2026-06-03,Baramulla,Health,Online,0,0,0.0
+Q01162,2026-07-14,Ganderbal,Health,Online,0,0,0.0
+Q01163,2026-07-21,Baramulla,Car,Phone,0,0,0.0
+Q01164,2026-11-30,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q01165,2026-11-09,Srinagar,Health,Online,0,0,0.0
+Q01166,2026-05-02,Srinagar,Car,Online,1,9900,1188.0
+Q01167,2026-12-06,Bandipora,Health,Online,0,0,0.0
+Q01168,2026-02-02,Srinagar,Car,Agent,0,0,0.0
+Q01169,2026-01-10,Kupwara,Term Life,Online,0,0,0.0
+Q01170,2026-03-19,Baramulla,Two-Wheeler,Phone,1,900,90.0
+Q01171,2026-11-06,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01172,2026-10-28,Srinagar,Two-Wheeler,Agent,1,1700,170.0
+Q01173,2026-02-19,Baramulla,Health,Phone,0,0,0.0
+Q01174,2026-02-21,Anantnag,Term Life,Phone,1,13700,2740.0
+Q01175,2026-05-23,Pulwama,Health,Online,0,0,0.0
+Q01176,2026-10-27,Anantnag,Car,Phone,1,14600,1752.0
+Q01177,2026-02-18,Kupwara,Car,Online,0,0,0.0
+Q01178,2026-09-15,Srinagar,Health,Online,1,19000,2850.0
+Q01179,2026-09-20,Srinagar,Health,Agent,0,0,0.0
+Q01180,2026-08-27,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01181,2026-11-28,Srinagar,Car,Agent,1,17000,2040.0
+Q01182,2026-03-31,Anantnag,Health,Phone,1,24000,3600.0
+Q01183,2026-11-30,Srinagar,Travel,Phone,1,1600,192.0
+Q01184,2026-11-29,Baramulla,Health,Online,0,0,0.0
+Q01185,2026-07-20,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01186,2026-11-29,Srinagar,Term Life,Phone,0,0,0.0
+Q01187,2026-07-19,Shopian,Term Life,Agent,0,0,0.0
+Q01188,2026-08-27,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01189,2026-03-30,Kulgam,Two-Wheeler,Agent,1,2600,260.0
+Q01190,2026-09-01,Anantnag,Health,Phone,0,0,0.0
+Q01191,2026-04-05,Kulgam,Home,Phone,0,0,0.0
+Q01192,2026-09-29,Srinagar,Health,Online,1,20500,3075.0
+Q01193,2026-10-10,Srinagar,Health,Agent,1,24300,3645.0
+Q01194,2026-06-04,Srinagar,Term Life,Online,0,0,0.0
+Q01195,2026-04-23,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01196,2026-02-18,Ganderbal,Two-Wheeler,Online,1,900,90.0
+Q01197,2026-08-25,Pulwama,Health,Phone,1,8500,1275.0
+Q01198,2026-04-20,Ganderbal,Car,Online,1,10300,1236.0
+Q01199,2026-03-05,Kupwara,Home,Phone,0,0,0.0
+Q01200,2026-12-23,Baramulla,Car,Online,0,0,0.0
+Q01201,2026-08-25,Srinagar,Term Life,Online,0,0,0.0
+Q01202,2026-10-21,Kupwara,Health,Phone,0,0,0.0
+Q01203,2026-04-10,Kupwara,Term Life,Phone,0,0,0.0
+Q01204,2026-07-10,Baramulla,Term Life,Online,0,0,0.0
+Q01205,2026-11-27,Srinagar,Health,Online,0,0,0.0
+Q01206,2026-08-19,Baramulla,Term Life,Phone,0,0,0.0
+Q01207,2026-03-31,Kupwara,Term Life,Online,1,39700,7940.0
+Q01208,2026-03-07,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01209,2026-08-17,Baramulla,Car,Online,1,11500,1380.0
+Q01210,2026-01-30,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01211,2026-07-30,Baramulla,Car,Online,1,15300,1836.0
+Q01212,2026-10-28,Anantnag,Health,Online,1,7200,1080.0
+Q01213,2026-11-27,Bandipora,Car,Online,1,4400,528.0
+Q01214,2026-08-09,Srinagar,Health,Online,0,0,0.0
+Q01215,2026-08-05,Kulgam,Health,Online,1,7400,1110.0
+Q01216,2026-10-27,Anantnag,Car,Online,1,5500,660.0
+Q01217,2026-07-29,Budgam,Home,Online,0,0,0.0
+Q01218,2026-02-20,Anantnag,Car,Online,1,15500,1860.0
+Q01219,2026-11-03,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01220,2026-06-05,Srinagar,Car,Agent,0,0,0.0
+Q01221,2026-08-31,Bandipora,Car,Online,1,3000,360.0
+Q01222,2026-11-18,Kupwara,Car,Phone,1,10500,1260.0
+Q01223,2026-10-18,Anantnag,Term Life,Agent,0,0,0.0
+Q01224,2026-08-09,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q01225,2026-11-16,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q01226,2026-12-08,Srinagar,Two-Wheeler,Online,1,1800,180.0
+Q01227,2026-05-06,Srinagar,Two-Wheeler,Phone,1,3400,340.0
+Q01228,2026-04-26,Pulwama,Two-Wheeler,Phone,1,2100,210.0
+Q01229,2026-11-11,Budgam,Home,Agent,0,0,0.0
+Q01230,2026-05-07,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q01231,2026-03-31,Kulgam,Home,Agent,1,7700,1155.0
+Q01232,2026-09-28,Srinagar,Health,Online,0,0,0.0
+Q01233,2026-07-23,Kulgam,Travel,Phone,1,500,60.0
+Q01234,2026-03-21,Anantnag,Two-Wheeler,Agent,1,1100,110.0
+Q01235,2026-08-24,Baramulla,Car,Online,1,6100,732.0
+Q01236,2026-04-21,Bandipora,Two-Wheeler,Online,0,0,0.0
+Q01237,2026-01-28,Kulgam,Term Life,Agent,0,0,0.0
+Q01238,2026-08-13,Budgam,Health,Agent,0,0,0.0
+Q01239,2026-03-08,Shopian,Home,Online,0,0,0.0
+Q01240,2026-12-13,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01241,2026-03-11,Budgam,Health,Online,0,0,0.0
+Q01242,2026-01-11,Pulwama,Health,Online,0,0,0.0
+Q01243,2026-06-06,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01244,2026-10-04,Srinagar,Travel,Online,0,0,0.0
+Q01245,2026-03-24,Srinagar,Term Life,Agent,0,0,0.0
+Q01246,2026-07-25,Srinagar,Health,Online,0,0,0.0
+Q01247,2026-07-29,Budgam,Car,Online,0,0,0.0
+Q01248,2026-08-12,Pulwama,Term Life,Phone,1,38000,7600.0
+Q01249,2026-03-07,Kulgam,Car,Online,0,0,0.0
+Q01250,2026-03-02,Srinagar,Term Life,Online,0,0,0.0
+Q01251,2026-11-23,Kupwara,Health,Online,0,0,0.0
+Q01252,2026-08-19,Srinagar,Car,Online,1,6000,720.0
+Q01253,2026-07-22,Srinagar,Term Life,Phone,0,0,0.0
+Q01254,2026-04-08,Ganderbal,Two-Wheeler,Online,1,2200,220.0
+Q01255,2026-06-25,Anantnag,Term Life,Online,0,0,0.0
+Q01256,2026-07-20,Budgam,Car,Online,0,0,0.0
+Q01257,2026-08-28,Srinagar,Car,Agent,1,14400,1728.0
+Q01258,2026-11-10,Ganderbal,Two-Wheeler,Online,0,0,0.0
+Q01259,2026-01-09,Anantnag,Travel,Agent,0,0,0.0
+Q01260,2026-09-12,Anantnag,Health,Agent,0,0,0.0
+Q01261,2026-08-28,Ganderbal,Health,Phone,0,0,0.0
+Q01262,2026-02-17,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01263,2026-08-01,Anantnag,Health,Phone,0,0,0.0
+Q01264,2026-07-07,Anantnag,Two-Wheeler,Online,1,2200,220.0
+Q01265,2026-07-31,Budgam,Term Life,Phone,1,30800,6160.0
+Q01266,2026-10-30,Baramulla,Car,Agent,1,19000,2280.0
+Q01267,2026-09-10,Pulwama,Term Life,Online,0,0,0.0
+Q01268,2026-12-05,Srinagar,Car,Online,0,0,0.0
+Q01269,2026-04-21,Srinagar,Term Life,Phone,0,0,0.0
+Q01270,2026-09-30,Srinagar,Term Life,Phone,0,0,0.0
+Q01271,2026-07-14,Srinagar,Health,Phone,1,8300,1245.0
+Q01272,2026-10-11,Anantnag,Two-Wheeler,Online,1,1300,130.0
+Q01273,2026-01-18,Kulgam,Health,Online,1,14300,2145.0
+Q01274,2026-05-17,Srinagar,Two-Wheeler,Online,1,1600,160.0
+Q01275,2026-06-27,Kupwara,Two-Wheeler,Online,1,3100,310.0
+Q01276,2026-10-15,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01277,2026-05-01,Budgam,Term Life,Online,0,0,0.0
+Q01278,2026-06-13,Srinagar,Term Life,Online,0,0,0.0
+Q01279,2026-07-10,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01280,2026-11-21,Anantnag,Two-Wheeler,Phone,1,3200,320.0
+Q01281,2026-07-13,Srinagar,Car,Agent,0,0,0.0
+Q01282,2026-10-29,Baramulla,Car,Online,0,0,0.0
+Q01283,2026-08-11,Kupwara,Two-Wheeler,Phone,1,1500,150.0
+Q01284,2026-08-29,Kupwara,Two-Wheeler,Online,1,1000,100.0
+Q01285,2026-05-30,Budgam,Car,Phone,1,9600,1152.0
+Q01286,2026-11-16,Budgam,Car,Online,1,21700,2604.0
+Q01287,2026-04-12,Ganderbal,Car,Online,0,0,0.0
+Q01288,2026-04-09,Budgam,Health,Online,1,29400,4410.0
+Q01289,2026-10-29,Srinagar,Two-Wheeler,Online,1,3300,330.0
+Q01290,2026-05-19,Budgam,Health,Online,0,0,0.0
+Q01291,2026-12-14,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q01292,2026-01-07,Srinagar,Health,Online,0,0,0.0
+Q01293,2026-05-15,Bandipora,Two-Wheeler,Online,0,0,0.0
+Q01294,2026-09-20,Bandipora,Two-Wheeler,Online,1,900,90.0
+Q01295,2026-06-25,Srinagar,Health,Online,1,15400,2310.0
+Q01296,2026-08-17,Baramulla,Health,Online,0,0,0.0
+Q01297,2026-01-22,Anantnag,Car,Agent,0,0,0.0
+Q01298,2026-09-01,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q01299,2026-02-20,Srinagar,Health,Online,1,23600,3540.0
+Q01300,2026-05-02,Srinagar,Health,Phone,1,19400,2910.0
+Q01301,2026-07-11,Budgam,Car,Online,0,0,0.0
+Q01302,2026-04-07,Srinagar,Car,Online,1,15100,1812.0
+Q01303,2026-09-06,Srinagar,Health,Phone,0,0,0.0
+Q01304,2026-02-19,Baramulla,Health,Online,0,0,0.0
+Q01305,2026-10-26,Kupwara,Term Life,Online,0,0,0.0
+Q01306,2026-04-17,Shopian,Travel,Online,1,3000,360.0
+Q01307,2026-04-13,Srinagar,Home,Phone,0,0,0.0
+Q01308,2026-08-24,Kupwara,Home,Phone,0,0,0.0
+Q01309,2026-02-22,Srinagar,Car,Phone,1,6800,816.0
+Q01310,2026-07-30,Srinagar,Car,Phone,1,5000,600.0
+Q01311,2026-08-25,Baramulla,Health,Agent,0,0,0.0
+Q01312,2026-01-13,Srinagar,Term Life,Online,0,0,0.0
+Q01313,2026-10-25,Anantnag,Health,Agent,0,0,0.0
+Q01314,2026-02-12,Baramulla,Travel,Agent,0,0,0.0
+Q01315,2026-09-07,Anantnag,Health,Phone,1,19400,2910.0
+Q01316,2026-07-30,Shopian,Two-Wheeler,Online,1,900,90.0
+Q01317,2026-04-18,Srinagar,Health,Online,1,11300,1695.0
+Q01318,2026-05-19,Srinagar,Car,Online,0,0,0.0
+Q01319,2026-12-24,Srinagar,Travel,Agent,1,3100,372.0
+Q01320,2026-01-22,Anantnag,Health,Online,0,0,0.0
+Q01321,2026-09-20,Anantnag,Two-Wheeler,Agent,1,3300,330.0
+Q01322,2026-05-23,Srinagar,Car,Online,0,0,0.0
+Q01323,2026-10-19,Srinagar,Car,Agent,0,0,0.0
+Q01324,2026-04-21,Srinagar,Car,Online,1,16200,1944.0
+Q01325,2026-08-03,Srinagar,Health,Online,1,7200,1080.0
+Q01326,2026-12-03,Pulwama,Car,Phone,0,0,0.0
+Q01327,2026-11-21,Srinagar,Two-Wheeler,Phone,1,3200,320.0
+Q01328,2026-03-27,Srinagar,Car,Phone,0,0,0.0
+Q01329,2026-03-02,Pulwama,Health,Online,1,29100,4365.0
+Q01330,2026-06-21,Budgam,Health,Phone,0,0,0.0
+Q01331,2026-12-17,Budgam,Car,Phone,0,0,0.0
+Q01332,2026-08-04,Budgam,Car,Online,0,0,0.0
+Q01333,2026-08-10,Srinagar,Term Life,Phone,0,0,0.0
+Q01334,2026-07-10,Srinagar,Car,Phone,1,9600,1152.0
+Q01335,2026-02-28,Anantnag,Term Life,Online,0,0,0.0
+Q01336,2026-10-17,Srinagar,Car,Agent,1,9100,1092.0
+Q01337,2026-12-11,Anantnag,Travel,Online,1,3400,408.0
+Q01338,2026-05-04,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q01339,2026-08-16,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01340,2026-07-07,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01341,2026-08-24,Bandipora,Home,Agent,0,0,0.0
+Q01342,2026-12-07,Budgam,Term Life,Phone,1,30700,6140.0
+Q01343,2026-03-08,Srinagar,Travel,Phone,0,0,0.0
+Q01344,2026-03-04,Budgam,Term Life,Online,0,0,0.0
+Q01345,2026-02-16,Anantnag,Health,Agent,0,0,0.0
+Q01346,2026-06-19,Ganderbal,Health,Phone,0,0,0.0
+Q01347,2026-01-10,Srinagar,Health,Online,0,0,0.0
+Q01348,2026-06-25,Kulgam,Car,Online,0,0,0.0
+Q01349,2026-10-02,Budgam,Term Life,Agent,1,23600,4720.0
+Q01350,2026-12-17,Srinagar,Car,Phone,1,17900,2148.0
+Q01351,2026-04-19,Bandipora,Health,Online,1,17200,2580.0
+Q01352,2026-06-20,Srinagar,Health,Agent,1,11400,1710.0
+Q01353,2026-07-22,Srinagar,Term Life,Online,0,0,0.0
+Q01354,2026-11-27,Srinagar,Health,Agent,0,0,0.0
+Q01355,2026-07-15,Ganderbal,Car,Agent,0,0,0.0
+Q01356,2026-12-24,Kupwara,Health,Phone,0,0,0.0
+Q01357,2026-06-22,Ganderbal,Car,Phone,1,19400,2328.0
+Q01358,2026-08-10,Srinagar,Health,Agent,0,0,0.0
+Q01359,2026-10-09,Baramulla,Health,Phone,1,13500,2025.0
+Q01360,2026-06-27,Pulwama,Home,Phone,0,0,0.0
+Q01361,2026-10-17,Budgam,Health,Online,0,0,0.0
+Q01362,2026-09-28,Srinagar,Health,Phone,1,12600,1890.0
+Q01363,2026-10-06,Kupwara,Two-Wheeler,Online,1,2400,240.0
+Q01364,2026-05-12,Ganderbal,Health,Phone,0,0,0.0
+Q01365,2026-10-11,Srinagar,Term Life,Online,0,0,0.0
+Q01366,2026-11-06,Budgam,Health,Phone,0,0,0.0
+Q01367,2026-04-30,Ganderbal,Health,Online,1,8200,1230.0
+Q01368,2026-12-01,Anantnag,Car,Agent,1,7700,924.0
+Q01369,2026-12-03,Baramulla,Health,Online,1,22100,3315.0
+Q01370,2026-10-11,Srinagar,Car,Online,0,0,0.0
+Q01371,2026-10-11,Shopian,Car,Online,0,0,0.0
+Q01372,2026-02-14,Srinagar,Car,Online,1,12500,1500.0
+Q01373,2026-04-05,Srinagar,Health,Online,0,0,0.0
+Q01374,2026-02-25,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01375,2026-10-05,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01376,2026-04-03,Srinagar,Health,Online,1,16300,2445.0
+Q01377,2026-07-26,Anantnag,Car,Phone,0,0,0.0
+Q01378,2026-08-22,Kulgam,Car,Agent,0,0,0.0
+Q01379,2026-11-18,Budgam,Two-Wheeler,Online,1,3400,340.0
+Q01380,2026-06-18,Anantnag,Health,Online,1,28400,4260.0
+Q01381,2026-08-04,Kupwara,Car,Agent,1,21000,2520.0
+Q01382,2026-12-21,Srinagar,Term Life,Online,1,22000,4400.0
+Q01383,2026-08-22,Baramulla,Car,Agent,0,0,0.0
+Q01384,2026-09-20,Srinagar,Term Life,Online,0,0,0.0
+Q01385,2026-09-29,Anantnag,Health,Agent,0,0,0.0
+Q01386,2026-07-05,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01387,2026-11-18,Srinagar,Health,Online,0,0,0.0
+Q01388,2026-05-25,Baramulla,Home,Phone,1,8700,1305.0
+Q01389,2026-02-16,Srinagar,Term Life,Online,0,0,0.0
+Q01390,2026-08-15,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q01391,2026-01-27,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01392,2026-07-13,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q01393,2026-10-22,Anantnag,Health,Online,0,0,0.0
+Q01394,2026-04-29,Pulwama,Health,Online,0,0,0.0
+Q01395,2026-01-18,Anantnag,Two-Wheeler,Agent,1,3400,340.0
+Q01396,2026-11-03,Kupwara,Two-Wheeler,Phone,1,2700,270.0
+Q01397,2026-12-28,Baramulla,Home,Agent,1,11100,1665.0
+Q01398,2026-07-23,Anantnag,Health,Agent,1,24200,3630.0
+Q01399,2026-08-29,Srinagar,Car,Phone,1,6100,732.0
+Q01400,2026-08-18,Budgam,Term Life,Online,0,0,0.0
+Q01401,2026-08-16,Budgam,Car,Phone,0,0,0.0
+Q01402,2026-04-22,Kupwara,Car,Online,0,0,0.0
+Q01403,2026-03-06,Baramulla,Health,Agent,0,0,0.0
+Q01404,2026-04-24,Srinagar,Car,Online,1,9100,1092.0
+Q01405,2026-01-08,Baramulla,Term Life,Online,0,0,0.0
+Q01406,2026-11-02,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q01407,2026-03-28,Baramulla,Car,Online,0,0,0.0
+Q01408,2026-11-12,Anantnag,Health,Phone,1,17900,2685.0
+Q01409,2026-09-08,Kulgam,Car,Online,1,21400,2568.0
+Q01410,2026-11-05,Srinagar,Term Life,Online,0,0,0.0
+Q01411,2026-11-03,Kupwara,Term Life,Agent,0,0,0.0
+Q01412,2026-06-18,Kupwara,Two-Wheeler,Online,1,3100,310.0
+Q01413,2026-02-02,Baramulla,Two-Wheeler,Agent,1,3600,360.0
+Q01414,2026-02-23,Srinagar,Term Life,Online,1,33600,6720.0
+Q01415,2026-06-19,Srinagar,Term Life,Online,0,0,0.0
+Q01416,2026-11-25,Anantnag,Travel,Phone,1,4000,480.0
+Q01417,2026-10-22,Srinagar,Travel,Agent,0,0,0.0
+Q01418,2026-06-01,Srinagar,Health,Online,0,0,0.0
+Q01419,2026-09-28,Budgam,Car,Online,1,21100,2532.0
+Q01420,2026-05-11,Anantnag,Travel,Online,1,4900,588.0
+Q01421,2026-08-23,Baramulla,Health,Online,0,0,0.0
+Q01422,2026-05-21,Shopian,Health,Online,0,0,0.0
+Q01423,2026-05-09,Anantnag,Two-Wheeler,Phone,1,3300,330.0
+Q01424,2026-01-13,Baramulla,Two-Wheeler,Agent,1,3600,360.0
+Q01425,2026-08-13,Anantnag,Health,Online,0,0,0.0
+Q01426,2026-01-02,Pulwama,Two-Wheeler,Agent,1,1500,150.0
+Q01427,2026-10-31,Kulgam,Car,Agent,1,14300,1716.0
+Q01428,2026-01-14,Budgam,Health,Online,1,25300,3795.0
+Q01429,2026-05-02,Srinagar,Health,Online,0,0,0.0
+Q01430,2026-11-24,Pulwama,Car,Online,0,0,0.0
+Q01431,2026-02-27,Anantnag,Health,Online,0,0,0.0
+Q01432,2026-08-30,Pulwama,Car,Online,1,13200,1584.0
+Q01433,2026-12-14,Budgam,Two-Wheeler,Online,1,1200,120.0
+Q01434,2026-05-04,Budgam,Two-Wheeler,Online,1,3200,320.0
+Q01435,2026-07-31,Baramulla,Health,Online,0,0,0.0
+Q01436,2026-08-05,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q01437,2026-10-13,Srinagar,Health,Online,1,21300,3195.0
+Q01438,2026-05-02,Srinagar,Car,Phone,0,0,0.0
+Q01439,2026-09-11,Anantnag,Home,Phone,0,0,0.0
+Q01440,2026-06-19,Srinagar,Two-Wheeler,Online,1,2000,200.0
+Q01441,2026-11-19,Ganderbal,Car,Agent,0,0,0.0
+Q01442,2026-01-19,Baramulla,Car,Online,1,17800,2136.0
+Q01443,2026-03-06,Srinagar,Home,Agent,0,0,0.0
+Q01444,2026-07-03,Budgam,Term Life,Online,0,0,0.0
+Q01445,2026-05-08,Shopian,Travel,Phone,1,500,60.0
+Q01446,2026-06-03,Srinagar,Two-Wheeler,Phone,1,3000,300.0
+Q01447,2026-09-26,Kulgam,Home,Phone,1,6900,1035.0
+Q01448,2026-01-09,Bandipora,Term Life,Phone,0,0,0.0
+Q01449,2026-03-22,Kulgam,Two-Wheeler,Phone,1,1000,100.0
+Q01450,2026-09-30,Baramulla,Car,Online,1,9800,1176.0
+Q01451,2026-02-07,Bandipora,Two-Wheeler,Agent,1,3300,330.0
+Q01452,2026-02-27,Kupwara,Health,Online,0,0,0.0
+Q01453,2026-03-03,Srinagar,Two-Wheeler,Online,1,3700,370.0
+Q01454,2026-09-22,Shopian,Two-Wheeler,Online,1,2900,290.0
+Q01455,2026-11-08,Srinagar,Health,Agent,0,0,0.0
+Q01456,2026-10-18,Budgam,Term Life,Agent,0,0,0.0
+Q01457,2026-01-05,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01458,2026-07-20,Ganderbal,Health,Online,1,14700,2205.0
+Q01459,2026-04-12,Pulwama,Term Life,Phone,1,33400,6680.0
+Q01460,2026-04-16,Pulwama,Two-Wheeler,Phone,1,2200,220.0
+Q01461,2026-06-23,Pulwama,Two-Wheeler,Phone,1,3600,360.0
+Q01462,2026-02-09,Srinagar,Term Life,Online,0,0,0.0
+Q01463,2026-02-14,Pulwama,Car,Phone,0,0,0.0
+Q01464,2026-11-14,Baramulla,Health,Phone,0,0,0.0
+Q01465,2026-06-26,Srinagar,Term Life,Agent,0,0,0.0
+Q01466,2026-03-30,Baramulla,Car,Agent,0,0,0.0
+Q01467,2026-04-22,Baramulla,Car,Online,0,0,0.0
+Q01468,2026-11-23,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q01469,2026-10-05,Kupwara,Car,Online,0,0,0.0
+Q01470,2026-11-24,Srinagar,Health,Online,1,22800,3420.0
+Q01471,2026-07-07,Anantnag,Car,Online,1,9600,1152.0
+Q01472,2026-06-16,Srinagar,Health,Online,1,12200,1830.0
+Q01473,2026-06-08,Pulwama,Term Life,Online,1,33800,6760.0
+Q01474,2026-08-30,Baramulla,Health,Online,1,29000,4350.0
+Q01475,2026-03-04,Shopian,Two-Wheeler,Online,0,0,0.0
+Q01476,2026-11-13,Baramulla,Home,Online,1,4300,645.0
+Q01477,2026-09-29,Srinagar,Car,Online,0,0,0.0
+Q01478,2026-06-02,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01479,2026-04-13,Baramulla,Health,Agent,0,0,0.0
+Q01480,2026-05-23,Shopian,Travel,Online,0,0,0.0
+Q01481,2026-04-30,Srinagar,Car,Online,0,0,0.0
+Q01482,2026-03-25,Srinagar,Term Life,Online,0,0,0.0
+Q01483,2026-09-26,Kupwara,Car,Phone,0,0,0.0
+Q01484,2026-03-28,Srinagar,Home,Online,0,0,0.0
+Q01485,2026-12-22,Bandipora,Term Life,Phone,0,0,0.0
+Q01486,2026-09-29,Srinagar,Health,Phone,1,21100,3165.0
+Q01487,2026-02-11,Srinagar,Car,Online,0,0,0.0
+Q01488,2026-06-24,Anantnag,Travel,Phone,0,0,0.0
+Q01489,2026-12-21,Ganderbal,Car,Phone,0,0,0.0
+Q01490,2026-11-23,Shopian,Car,Online,0,0,0.0
+Q01491,2026-10-19,Anantnag,Health,Agent,1,10200,1530.0
+Q01492,2026-12-30,Srinagar,Term Life,Phone,0,0,0.0
+Q01493,2026-06-04,Ganderbal,Term Life,Agent,0,0,0.0
+Q01494,2026-09-11,Pulwama,Two-Wheeler,Online,1,3000,300.0
+Q01495,2026-12-01,Baramulla,Car,Phone,0,0,0.0
+Q01496,2026-02-08,Srinagar,Term Life,Online,1,32700,6540.0
+Q01497,2026-09-14,Srinagar,Term Life,Online,0,0,0.0
+Q01498,2026-11-17,Baramulla,Car,Agent,0,0,0.0
+Q01499,2026-06-13,Anantnag,Health,Online,0,0,0.0
+Q01500,2026-03-18,Srinagar,Car,Online,0,0,0.0
+Q01501,2026-07-17,Srinagar,Term Life,Phone,0,0,0.0
+Q01502,2026-01-21,Budgam,Car,Phone,0,0,0.0
+Q01503,2026-03-15,Baramulla,Two-Wheeler,Phone,1,1000,100.0
+Q01504,2026-07-11,Anantnag,Health,Online,0,0,0.0
+Q01505,2026-04-14,Srinagar,Term Life,Agent,0,0,0.0
+Q01506,2026-10-08,Srinagar,Health,Online,1,18400,2760.0
+Q01507,2026-09-16,Kupwara,Two-Wheeler,Phone,1,2200,220.0
+Q01508,2026-02-21,Anantnag,Two-Wheeler,Agent,1,3700,370.0
+Q01509,2026-09-02,Anantnag,Car,Agent,0,0,0.0
+Q01510,2026-03-25,Pulwama,Two-Wheeler,Online,1,3500,350.0
+Q01511,2026-04-25,Baramulla,Car,Online,0,0,0.0
+Q01512,2026-05-01,Baramulla,Health,Phone,1,29500,4425.0
+Q01513,2026-11-01,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q01514,2026-11-26,Srinagar,Car,Phone,0,0,0.0
+Q01515,2026-08-29,Srinagar,Car,Online,0,0,0.0
+Q01516,2026-01-27,Shopian,Two-Wheeler,Agent,1,1800,180.0
+Q01517,2026-08-19,Srinagar,Health,Phone,0,0,0.0
+Q01518,2026-09-17,Ganderbal,Two-Wheeler,Online,1,1600,160.0
+Q01519,2026-08-22,Anantnag,Two-Wheeler,Online,1,1900,190.0
+Q01520,2026-01-07,Kupwara,Health,Online,1,16300,2445.0
+Q01521,2026-03-24,Srinagar,Health,Agent,1,29600,4440.0
+Q01522,2026-12-01,Srinagar,Health,Online,1,8200,1230.0
+Q01523,2026-12-24,Srinagar,Home,Phone,0,0,0.0
+Q01524,2026-08-17,Kulgam,Car,Online,1,17800,2136.0
+Q01525,2026-02-24,Anantnag,Term Life,Online,1,28400,5680.0
+Q01526,2026-01-25,Ganderbal,Car,Agent,0,0,0.0
+Q01527,2026-08-31,Shopian,Health,Online,0,0,0.0
+Q01528,2026-03-08,Srinagar,Car,Online,1,20700,2484.0
+Q01529,2026-01-06,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01530,2026-02-18,Kupwara,Car,Agent,1,5800,696.0
+Q01531,2026-01-04,Srinagar,Car,Online,0,0,0.0
+Q01532,2026-01-19,Srinagar,Term Life,Online,0,0,0.0
+Q01533,2026-05-28,Srinagar,Car,Phone,1,5700,684.0
+Q01534,2026-10-25,Bandipora,Car,Online,1,3800,456.0
+Q01535,2026-08-11,Baramulla,Car,Online,1,20300,2436.0
+Q01536,2026-10-26,Kulgam,Car,Phone,1,4300,516.0
+Q01537,2026-09-17,Srinagar,Health,Phone,1,28200,4230.0
+Q01538,2026-11-19,Srinagar,Car,Online,0,0,0.0
+Q01539,2026-04-25,Anantnag,Health,Agent,1,28100,4215.0
+Q01540,2026-06-04,Bandipora,Health,Agent,1,9400,1410.0
+Q01541,2026-11-15,Srinagar,Health,Agent,1,22100,3315.0
+Q01542,2026-05-15,Pulwama,Two-Wheeler,Online,1,2300,230.0
+Q01543,2026-12-15,Baramulla,Term Life,Phone,0,0,0.0
+Q01544,2026-01-17,Anantnag,Health,Phone,0,0,0.0
+Q01545,2026-12-26,Bandipora,Car,Online,0,0,0.0
+Q01546,2026-01-28,Shopian,Car,Online,1,14800,1776.0
+Q01547,2026-04-12,Srinagar,Health,Online,0,0,0.0
+Q01548,2026-03-24,Srinagar,Car,Online,1,9300,1116.0
+Q01549,2026-12-01,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01550,2026-01-10,Budgam,Term Life,Online,0,0,0.0
+Q01551,2026-10-07,Kupwara,Health,Online,0,0,0.0
+Q01552,2026-11-27,Ganderbal,Two-Wheeler,Agent,0,0,0.0
+Q01553,2026-07-30,Anantnag,Health,Online,0,0,0.0
+Q01554,2026-01-04,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01555,2026-08-14,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q01556,2026-03-18,Bandipora,Car,Phone,1,11400,1368.0
+Q01557,2026-04-21,Bandipora,Two-Wheeler,Phone,0,0,0.0
+Q01558,2026-10-05,Anantnag,Health,Online,0,0,0.0
+Q01559,2026-03-30,Kupwara,Home,Agent,0,0,0.0
+Q01560,2026-06-17,Srinagar,Two-Wheeler,Online,1,2600,260.0
+Q01561,2026-08-04,Anantnag,Health,Phone,0,0,0.0
+Q01562,2026-12-03,Anantnag,Health,Phone,1,15300,2295.0
+Q01563,2026-11-22,Anantnag,Car,Online,1,22700,2724.0
+Q01564,2026-06-14,Srinagar,Car,Phone,0,0,0.0
+Q01565,2026-12-07,Srinagar,Car,Phone,0,0,0.0
+Q01566,2026-12-06,Anantnag,Health,Agent,0,0,0.0
+Q01567,2026-12-30,Baramulla,Car,Online,0,0,0.0
+Q01568,2026-12-12,Anantnag,Travel,Online,0,0,0.0
+Q01569,2026-12-01,Anantnag,Home,Online,0,0,0.0
+Q01570,2026-02-28,Budgam,Health,Phone,0,0,0.0
+Q01571,2026-10-05,Kulgam,Two-Wheeler,Agent,1,3500,350.0
+Q01572,2026-07-05,Baramulla,Health,Phone,1,15400,2310.0
+Q01573,2026-10-07,Baramulla,Car,Online,1,14100,1692.0
+Q01574,2026-10-01,Srinagar,Health,Phone,1,9700,1455.0
+Q01575,2026-02-01,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q01576,2026-05-22,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01577,2026-09-14,Srinagar,Health,Online,1,19800,2970.0
+Q01578,2026-01-27,Pulwama,Health,Phone,0,0,0.0
+Q01579,2026-12-21,Budgam,Health,Online,0,0,0.0
+Q01580,2026-09-27,Kupwara,Term Life,Online,0,0,0.0
+Q01581,2026-10-13,Budgam,Car,Phone,1,23100,2772.0
+Q01582,2026-07-06,Baramulla,Health,Agent,1,29000,4350.0
+Q01583,2026-04-17,Srinagar,Health,Phone,0,0,0.0
+Q01584,2026-07-09,Kupwara,Two-Wheeler,Phone,1,3300,330.0
+Q01585,2026-10-08,Baramulla,Travel,Agent,0,0,0.0
+Q01586,2026-10-13,Srinagar,Home,Online,0,0,0.0
+Q01587,2026-04-13,Srinagar,Term Life,Agent,0,0,0.0
+Q01588,2026-02-09,Budgam,Health,Online,1,14300,2145.0
+Q01589,2026-02-05,Baramulla,Home,Phone,0,0,0.0
+Q01590,2026-10-11,Srinagar,Term Life,Phone,0,0,0.0
+Q01591,2026-09-29,Baramulla,Car,Phone,1,6700,804.0
+Q01592,2026-12-27,Srinagar,Term Life,Phone,1,15000,3000.0
+Q01593,2026-02-25,Kupwara,Health,Online,1,16700,2505.0
+Q01594,2026-09-24,Kulgam,Term Life,Online,0,0,0.0
+Q01595,2026-10-08,Shopian,Car,Online,0,0,0.0
+Q01596,2026-07-06,Srinagar,Term Life,Agent,0,0,0.0
+Q01597,2026-10-01,Srinagar,Two-Wheeler,Agent,1,2600,260.0
+Q01598,2026-06-19,Srinagar,Car,Online,0,0,0.0
+Q01599,2026-12-01,Ganderbal,Car,Online,0,0,0.0
+Q01600,2026-06-28,Srinagar,Health,Online,0,0,0.0
+Q01601,2026-04-30,Kupwara,Car,Agent,1,24500,2940.0
+Q01602,2026-10-24,Kupwara,Car,Online,0,0,0.0
+Q01603,2026-11-08,Kupwara,Health,Phone,0,0,0.0
+Q01604,2026-09-01,Shopian,Two-Wheeler,Online,0,0,0.0
+Q01605,2026-02-02,Kulgam,Car,Online,1,22800,2736.0
+Q01606,2026-05-10,Srinagar,Term Life,Agent,0,0,0.0
+Q01607,2026-05-02,Shopian,Health,Agent,0,0,0.0
+Q01608,2026-08-10,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01609,2026-11-12,Srinagar,Home,Online,0,0,0.0
+Q01610,2026-12-08,Baramulla,Health,Online,0,0,0.0
+Q01611,2026-10-22,Budgam,Health,Phone,0,0,0.0
+Q01612,2026-01-22,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q01613,2026-06-16,Srinagar,Car,Online,0,0,0.0
+Q01614,2026-11-30,Srinagar,Travel,Online,0,0,0.0
+Q01615,2026-04-29,Srinagar,Term Life,Online,0,0,0.0
+Q01616,2026-10-05,Baramulla,Car,Online,0,0,0.0
+Q01617,2026-07-20,Pulwama,Car,Online,0,0,0.0
+Q01618,2026-07-17,Bandipora,Two-Wheeler,Phone,0,0,0.0
+Q01619,2026-04-06,Kupwara,Term Life,Phone,0,0,0.0
+Q01620,2026-01-28,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01621,2026-03-25,Ganderbal,Health,Phone,0,0,0.0
+Q01622,2026-04-24,Budgam,Term Life,Phone,0,0,0.0
+Q01623,2026-09-25,Srinagar,Home,Online,0,0,0.0
+Q01624,2026-01-22,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01625,2026-02-08,Budgam,Health,Online,1,26300,3945.0
+Q01626,2026-07-19,Pulwama,Health,Phone,0,0,0.0
+Q01627,2026-06-01,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01628,2026-10-28,Kupwara,Term Life,Phone,0,0,0.0
+Q01629,2026-03-02,Shopian,Health,Online,0,0,0.0
+Q01630,2026-11-15,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01631,2026-12-02,Kulgam,Term Life,Phone,0,0,0.0
+Q01632,2026-05-04,Baramulla,Health,Online,0,0,0.0
+Q01633,2026-10-30,Srinagar,Two-Wheeler,Online,1,3700,370.0
+Q01634,2026-07-30,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01635,2026-02-26,Baramulla,Term Life,Online,0,0,0.0
+Q01636,2026-02-27,Kupwara,Term Life,Online,0,0,0.0
+Q01637,2026-06-30,Anantnag,Car,Phone,1,15300,1836.0
+Q01638,2026-12-21,Kulgam,Car,Online,0,0,0.0
+Q01639,2026-09-03,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01640,2026-05-04,Baramulla,Health,Online,0,0,0.0
+Q01641,2026-07-24,Srinagar,Two-Wheeler,Online,1,2200,220.0
+Q01642,2026-09-10,Kupwara,Two-Wheeler,Online,1,3000,300.0
+Q01643,2026-05-28,Shopian,Term Life,Online,0,0,0.0
+Q01644,2026-02-16,Baramulla,Health,Online,1,9900,1485.0
+Q01645,2026-03-31,Budgam,Health,Online,0,0,0.0
+Q01646,2026-11-02,Srinagar,Home,Phone,0,0,0.0
+Q01647,2026-10-08,Baramulla,Health,Phone,0,0,0.0
+Q01648,2026-11-07,Baramulla,Two-Wheeler,Online,1,3300,330.0
+Q01649,2026-03-19,Srinagar,Health,Online,0,0,0.0
+Q01650,2026-09-19,Baramulla,Health,Phone,0,0,0.0
+Q01651,2026-07-12,Srinagar,Two-Wheeler,Online,1,2800,280.0
+Q01652,2026-03-24,Srinagar,Two-Wheeler,Phone,1,2400,240.0
+Q01653,2026-10-14,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01654,2026-01-29,Srinagar,Health,Phone,1,25500,3825.0
+Q01655,2026-06-10,Srinagar,Health,Online,1,15100,2265.0
+Q01656,2026-09-10,Kupwara,Term Life,Phone,0,0,0.0
+Q01657,2026-02-03,Bandipora,Health,Phone,0,0,0.0
+Q01658,2026-03-05,Srinagar,Car,Online,1,11200,1344.0
+Q01659,2026-07-08,Budgam,Car,Agent,1,22600,2712.0
+Q01660,2026-09-17,Anantnag,Health,Agent,0,0,0.0
+Q01661,2026-10-31,Pulwama,Travel,Phone,0,0,0.0
+Q01662,2026-01-09,Srinagar,Health,Agent,1,25200,3780.0
+Q01663,2026-09-02,Baramulla,Health,Phone,1,6100,915.0
+Q01664,2026-03-21,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01665,2026-08-27,Bandipora,Health,Online,1,11900,1785.0
+Q01666,2026-05-18,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01667,2026-02-27,Pulwama,Home,Agent,0,0,0.0
+Q01668,2026-09-18,Bandipora,Car,Phone,0,0,0.0
+Q01669,2026-03-08,Anantnag,Health,Phone,0,0,0.0
+Q01670,2026-02-06,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01671,2026-04-10,Baramulla,Health,Agent,0,0,0.0
+Q01672,2026-06-15,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q01673,2026-09-23,Baramulla,Two-Wheeler,Online,1,2400,240.0
+Q01674,2026-06-23,Pulwama,Health,Phone,0,0,0.0
+Q01675,2026-12-08,Baramulla,Car,Agent,0,0,0.0
+Q01676,2026-06-29,Baramulla,Health,Online,0,0,0.0
+Q01677,2026-01-17,Srinagar,Health,Phone,0,0,0.0
+Q01678,2026-08-11,Anantnag,Term Life,Online,1,34300,6860.0
+Q01679,2026-12-15,Srinagar,Home,Online,0,0,0.0
+Q01680,2026-05-08,Baramulla,Two-Wheeler,Phone,1,1100,110.0
+Q01681,2026-12-31,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01682,2026-02-13,Budgam,Health,Phone,0,0,0.0
+Q01683,2026-08-13,Baramulla,Term Life,Online,1,24600,4920.0
+Q01684,2026-01-08,Baramulla,Health,Online,0,0,0.0
+Q01685,2026-03-07,Anantnag,Car,Phone,1,22100,2652.0
+Q01686,2026-10-22,Ganderbal,Two-Wheeler,Phone,0,0,0.0
+Q01687,2026-05-13,Srinagar,Term Life,Agent,0,0,0.0
+Q01688,2026-11-30,Bandipora,Car,Phone,0,0,0.0
+Q01689,2026-10-29,Baramulla,Health,Agent,0,0,0.0
+Q01690,2026-07-02,Pulwama,Health,Online,0,0,0.0
+Q01691,2026-07-23,Anantnag,Car,Online,1,18500,2220.0
+Q01692,2026-08-16,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01693,2026-01-15,Bandipora,Health,Online,1,27700,4155.0
+Q01694,2026-10-02,Ganderbal,Term Life,Agent,0,0,0.0
+Q01695,2026-04-22,Baramulla,Term Life,Online,1,20700,4140.0
+Q01696,2026-12-16,Kupwara,Health,Agent,0,0,0.0
+Q01697,2026-03-12,Srinagar,Car,Online,0,0,0.0
+Q01698,2026-01-22,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01699,2026-02-26,Kupwara,Health,Online,0,0,0.0
+Q01700,2026-04-24,Srinagar,Health,Agent,0,0,0.0
+Q01701,2026-08-06,Budgam,Two-Wheeler,Online,0,0,0.0
+Q01702,2026-04-29,Anantnag,Car,Agent,0,0,0.0
+Q01703,2026-12-01,Pulwama,Term Life,Phone,0,0,0.0
+Q01704,2026-09-21,Srinagar,Health,Phone,0,0,0.0
+Q01705,2026-05-16,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01706,2026-12-06,Kulgam,Health,Phone,1,19300,2895.0
+Q01707,2026-10-26,Pulwama,Health,Online,0,0,0.0
+Q01708,2026-08-23,Bandipora,Two-Wheeler,Phone,0,0,0.0
+Q01709,2026-03-03,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q01710,2026-08-26,Ganderbal,Health,Phone,1,13500,2025.0
+Q01711,2026-06-12,Srinagar,Term Life,Phone,0,0,0.0
+Q01712,2026-02-26,Kupwara,Home,Online,0,0,0.0
+Q01713,2026-08-01,Anantnag,Health,Online,0,0,0.0
+Q01714,2026-09-15,Kupwara,Two-Wheeler,Online,1,2100,210.0
+Q01715,2026-06-12,Anantnag,Term Life,Online,1,18200,3640.0
+Q01716,2026-12-03,Anantnag,Car,Online,1,19700,2364.0
+Q01717,2026-04-18,Kupwara,Two-Wheeler,Agent,1,900,90.0
+Q01718,2026-07-27,Srinagar,Health,Agent,1,23800,3570.0
+Q01719,2026-01-27,Srinagar,Car,Agent,0,0,0.0
+Q01720,2026-11-13,Budgam,Car,Online,0,0,0.0
+Q01721,2026-03-22,Srinagar,Home,Online,0,0,0.0
+Q01722,2026-02-11,Srinagar,Health,Agent,0,0,0.0
+Q01723,2026-02-14,Srinagar,Health,Agent,0,0,0.0
+Q01724,2026-11-15,Kupwara,Health,Online,1,15700,2355.0
+Q01725,2026-06-22,Pulwama,Two-Wheeler,Online,1,3400,340.0
+Q01726,2026-04-12,Anantnag,Car,Phone,1,21800,2616.0
+Q01727,2026-02-28,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01728,2026-05-12,Srinagar,Health,Phone,0,0,0.0
+Q01729,2026-01-22,Baramulla,Travel,Online,1,2100,252.0
+Q01730,2026-10-17,Anantnag,Car,Phone,1,23400,2808.0
+Q01731,2026-11-29,Pulwama,Car,Online,0,0,0.0
+Q01732,2026-04-07,Baramulla,Home,Online,0,0,0.0
+Q01733,2026-04-24,Kulgam,Term Life,Phone,0,0,0.0
+Q01734,2026-04-25,Kulgam,Health,Online,0,0,0.0
+Q01735,2026-07-18,Baramulla,Car,Agent,0,0,0.0
+Q01736,2026-06-27,Kulgam,Two-Wheeler,Online,1,1100,110.0
+Q01737,2026-06-05,Budgam,Health,Phone,0,0,0.0
+Q01738,2026-03-10,Kupwara,Car,Online,0,0,0.0
+Q01739,2026-05-16,Pulwama,Car,Phone,1,5300,636.0
+Q01740,2026-06-05,Budgam,Car,Agent,1,15400,1848.0
+Q01741,2026-01-07,Shopian,Health,Online,0,0,0.0
+Q01742,2026-12-09,Srinagar,Two-Wheeler,Agent,1,3200,320.0
+Q01743,2026-03-01,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q01744,2026-03-16,Srinagar,Car,Agent,0,0,0.0
+Q01745,2026-10-13,Srinagar,Health,Online,0,0,0.0
+Q01746,2026-02-10,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01747,2026-02-28,Ganderbal,Health,Phone,0,0,0.0
+Q01748,2026-09-24,Srinagar,Term Life,Phone,0,0,0.0
+Q01749,2026-07-10,Kupwara,Term Life,Phone,1,32500,6500.0
+Q01750,2026-10-10,Baramulla,Car,Online,1,18000,2160.0
+Q01751,2026-09-21,Anantnag,Term Life,Agent,0,0,0.0
+Q01752,2026-05-12,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q01753,2026-02-16,Kupwara,Car,Online,1,13000,1560.0
+Q01754,2026-10-22,Kupwara,Health,Agent,0,0,0.0
+Q01755,2026-04-13,Srinagar,Two-Wheeler,Online,1,3100,310.0
+Q01756,2026-06-08,Anantnag,Car,Phone,0,0,0.0
+Q01757,2026-02-16,Srinagar,Health,Online,0,0,0.0
+Q01758,2026-02-04,Shopian,Home,Online,0,0,0.0
+Q01759,2026-11-30,Budgam,Two-Wheeler,Phone,1,3300,330.0
+Q01760,2026-07-22,Budgam,Health,Phone,1,19300,2895.0
+Q01761,2026-04-21,Srinagar,Health,Agent,0,0,0.0
+Q01762,2026-08-14,Shopian,Home,Agent,0,0,0.0
+Q01763,2026-05-24,Kupwara,Car,Agent,1,17500,2100.0
+Q01764,2026-09-05,Baramulla,Car,Agent,0,0,0.0
+Q01765,2026-08-18,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01766,2026-01-22,Anantnag,Two-Wheeler,Agent,1,3600,360.0
+Q01767,2026-03-17,Ganderbal,Health,Agent,0,0,0.0
+Q01768,2026-03-16,Baramulla,Term Life,Phone,0,0,0.0
+Q01769,2026-09-06,Anantnag,Health,Phone,0,0,0.0
+Q01770,2026-01-19,Baramulla,Term Life,Online,0,0,0.0
+Q01771,2026-07-14,Pulwama,Car,Agent,1,7600,912.0
+Q01772,2026-05-12,Srinagar,Term Life,Online,0,0,0.0
+Q01773,2026-01-07,Baramulla,Car,Agent,0,0,0.0
+Q01774,2026-06-20,Srinagar,Health,Online,0,0,0.0
+Q01775,2026-12-21,Kulgam,Car,Agent,1,11700,1404.0
+Q01776,2026-03-02,Anantnag,Two-Wheeler,Agent,1,2400,240.0
+Q01777,2026-11-03,Shopian,Two-Wheeler,Online,1,2900,290.0
+Q01778,2026-07-02,Baramulla,Car,Online,1,22200,2664.0
+Q01779,2026-05-20,Baramulla,Two-Wheeler,Agent,1,1500,150.0
+Q01780,2026-06-11,Anantnag,Health,Agent,1,26200,3930.0
+Q01781,2026-12-14,Kulgam,Health,Online,1,13900,2085.0
+Q01782,2026-05-07,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01783,2026-08-16,Srinagar,Car,Phone,1,6100,732.0
+Q01784,2026-03-10,Srinagar,Car,Agent,1,10300,1236.0
+Q01785,2026-03-19,Ganderbal,Two-Wheeler,Online,1,3900,390.0
+Q01786,2026-08-27,Budgam,Health,Phone,1,22000,3300.0
+Q01787,2026-12-09,Shopian,Two-Wheeler,Online,1,1900,190.0
+Q01788,2026-04-01,Anantnag,Two-Wheeler,Agent,1,2800,280.0
+Q01789,2026-10-24,Shopian,Car,Online,0,0,0.0
+Q01790,2026-06-26,Srinagar,Home,Agent,0,0,0.0
+Q01791,2026-01-31,Budgam,Health,Agent,0,0,0.0
+Q01792,2026-11-02,Anantnag,Car,Online,0,0,0.0
+Q01793,2026-03-05,Srinagar,Car,Online,1,15000,1800.0
+Q01794,2026-11-13,Pulwama,Car,Phone,1,12100,1452.0
+Q01795,2026-08-10,Srinagar,Car,Online,1,21100,2532.0
+Q01796,2026-12-31,Budgam,Health,Online,0,0,0.0
+Q01797,2026-06-18,Baramulla,Health,Online,1,9900,1485.0
+Q01798,2026-03-13,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01799,2026-12-03,Baramulla,Home,Phone,0,0,0.0
+Q01800,2026-10-13,Pulwama,Health,Phone,1,22100,3315.0
+Q01801,2026-01-09,Srinagar,Term Life,Agent,0,0,0.0
+Q01802,2026-04-27,Ganderbal,Health,Online,1,10300,1545.0
+Q01803,2026-11-08,Bandipora,Car,Online,0,0,0.0
+Q01804,2026-10-03,Srinagar,Car,Phone,0,0,0.0
+Q01805,2026-08-10,Srinagar,Two-Wheeler,Agent,1,3400,340.0
+Q01806,2026-12-23,Kupwara,Term Life,Online,0,0,0.0
+Q01807,2026-01-30,Anantnag,Car,Phone,0,0,0.0
+Q01808,2026-10-20,Budgam,Health,Phone,0,0,0.0
+Q01809,2026-01-08,Anantnag,Term Life,Phone,0,0,0.0
+Q01810,2026-05-19,Kupwara,Car,Online,0,0,0.0
+Q01811,2026-06-25,Ganderbal,Car,Phone,0,0,0.0
+Q01812,2026-05-17,Anantnag,Two-Wheeler,Phone,1,900,90.0
+Q01813,2026-10-28,Kulgam,Health,Online,0,0,0.0
+Q01814,2026-11-29,Srinagar,Health,Online,0,0,0.0
+Q01815,2026-06-15,Pulwama,Health,Phone,0,0,0.0
+Q01816,2026-02-12,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01817,2026-06-30,Budgam,Car,Online,1,12800,1536.0
+Q01818,2026-09-11,Kupwara,Car,Online,0,0,0.0
+Q01819,2026-07-10,Srinagar,Car,Online,0,0,0.0
+Q01820,2026-05-19,Anantnag,Health,Phone,1,13500,2025.0
+Q01821,2026-07-10,Budgam,Car,Online,1,4100,492.0
+Q01822,2026-07-13,Srinagar,Term Life,Online,0,0,0.0
+Q01823,2026-02-06,Pulwama,Health,Online,0,0,0.0
+Q01824,2026-03-14,Anantnag,Term Life,Online,0,0,0.0
+Q01825,2026-02-06,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01826,2026-01-11,Bandipora,Health,Online,0,0,0.0
+Q01827,2026-12-24,Srinagar,Health,Agent,0,0,0.0
+Q01828,2026-06-03,Kupwara,Two-Wheeler,Online,1,1200,120.0
+Q01829,2026-12-25,Budgam,Health,Online,0,0,0.0
+Q01830,2026-07-21,Anantnag,Term Life,Online,0,0,0.0
+Q01831,2026-08-15,Baramulla,Home,Agent,0,0,0.0
+Q01832,2026-04-24,Kulgam,Health,Online,0,0,0.0
+Q01833,2026-07-04,Kupwara,Term Life,Phone,0,0,0.0
+Q01834,2026-09-30,Shopian,Two-Wheeler,Online,0,0,0.0
+Q01835,2026-01-01,Srinagar,Term Life,Online,0,0,0.0
+Q01836,2026-07-04,Kupwara,Car,Online,1,21000,2520.0
+Q01837,2026-02-16,Srinagar,Two-Wheeler,Phone,1,3400,340.0
+Q01838,2026-03-24,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01839,2026-09-03,Anantnag,Car,Phone,0,0,0.0
+Q01840,2026-07-13,Srinagar,Term Life,Phone,0,0,0.0
+Q01841,2026-06-29,Kulgam,Two-Wheeler,Agent,1,3900,390.0
+Q01842,2026-05-26,Shopian,Car,Online,0,0,0.0
+Q01843,2026-07-05,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q01844,2026-04-10,Kulgam,Two-Wheeler,Agent,1,1200,120.0
+Q01845,2026-08-25,Baramulla,Two-Wheeler,Online,1,2400,240.0
+Q01846,2026-09-07,Budgam,Car,Agent,0,0,0.0
+Q01847,2026-01-22,Anantnag,Two-Wheeler,Phone,1,3300,330.0
+Q01848,2026-06-03,Budgam,Car,Online,0,0,0.0
+Q01849,2026-10-27,Budgam,Two-Wheeler,Agent,0,0,0.0
+Q01850,2026-01-11,Baramulla,Health,Phone,1,28900,4335.0
+Q01851,2026-07-17,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01852,2026-05-06,Anantnag,Term Life,Online,0,0,0.0
+Q01853,2026-07-30,Srinagar,Term Life,Phone,0,0,0.0
+Q01854,2026-10-14,Baramulla,Health,Phone,1,26200,3930.0
+Q01855,2026-09-13,Kupwara,Travel,Phone,1,2900,348.0
+Q01856,2026-09-14,Baramulla,Health,Phone,0,0,0.0
+Q01857,2026-12-27,Budgam,Health,Online,1,15100,2265.0
+Q01858,2026-11-05,Pulwama,Car,Online,1,9700,1164.0
+Q01859,2026-07-12,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01860,2026-08-01,Pulwama,Health,Phone,0,0,0.0
+Q01861,2026-08-03,Budgam,Two-Wheeler,Online,1,3900,390.0
+Q01862,2026-11-02,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q01863,2026-03-09,Baramulla,Health,Online,0,0,0.0
+Q01864,2026-02-24,Anantnag,Health,Online,1,26300,3945.0
+Q01865,2026-08-20,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q01866,2026-10-01,Srinagar,Car,Online,1,20100,2412.0
+Q01867,2026-03-10,Kulgam,Car,Online,0,0,0.0
+Q01868,2026-03-21,Pulwama,Term Life,Online,0,0,0.0
+Q01869,2026-06-30,Kulgam,Term Life,Online,1,12400,2480.0
+Q01870,2026-08-21,Budgam,Travel,Phone,0,0,0.0
+Q01871,2026-07-23,Shopian,Car,Phone,0,0,0.0
+Q01872,2026-10-01,Ganderbal,Two-Wheeler,Online,0,0,0.0
+Q01873,2026-04-18,Srinagar,Term Life,Agent,0,0,0.0
+Q01874,2026-04-23,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01875,2026-11-26,Srinagar,Two-Wheeler,Phone,1,2400,240.0
+Q01876,2026-10-14,Anantnag,Two-Wheeler,Online,1,1600,160.0
+Q01877,2026-05-24,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q01878,2026-09-08,Srinagar,Health,Online,0,0,0.0
+Q01879,2026-06-04,Baramulla,Health,Phone,0,0,0.0
+Q01880,2026-07-23,Kupwara,Health,Phone,0,0,0.0
+Q01881,2026-05-26,Budgam,Two-Wheeler,Online,1,1700,170.0
+Q01882,2026-09-10,Kulgam,Travel,Agent,0,0,0.0
+Q01883,2026-02-07,Srinagar,Travel,Online,0,0,0.0
+Q01884,2026-08-22,Anantnag,Two-Wheeler,Agent,1,3400,340.0
+Q01885,2026-10-28,Srinagar,Two-Wheeler,Agent,1,2600,260.0
+Q01886,2026-05-10,Baramulla,Travel,Online,1,4700,564.0
+Q01887,2026-04-28,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q01888,2026-10-12,Budgam,Health,Online,0,0,0.0
+Q01889,2026-10-31,Srinagar,Health,Online,0,0,0.0
+Q01890,2026-04-23,Kupwara,Health,Online,0,0,0.0
+Q01891,2026-06-11,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01892,2026-05-10,Anantnag,Health,Agent,0,0,0.0
+Q01893,2026-03-27,Ganderbal,Health,Agent,0,0,0.0
+Q01894,2026-06-15,Budgam,Health,Agent,0,0,0.0
+Q01895,2026-12-13,Baramulla,Home,Agent,1,11600,1740.0
+Q01896,2026-03-01,Bandipora,Health,Agent,0,0,0.0
+Q01897,2026-03-09,Anantnag,Term Life,Online,0,0,0.0
+Q01898,2026-03-28,Anantnag,Health,Online,1,9500,1425.0
+Q01899,2026-08-11,Baramulla,Home,Phone,0,0,0.0
+Q01900,2026-03-15,Anantnag,Health,Agent,0,0,0.0
+Q01901,2026-06-01,Srinagar,Health,Phone,1,29000,4350.0
+Q01902,2026-08-08,Srinagar,Car,Online,1,24300,2916.0
+Q01903,2026-10-12,Pulwama,Health,Phone,1,15600,2340.0
+Q01904,2026-07-23,Kupwara,Car,Online,1,20600,2472.0
+Q01905,2026-02-24,Anantnag,Health,Online,1,19900,2985.0
+Q01906,2026-08-08,Srinagar,Health,Agent,0,0,0.0
+Q01907,2026-06-27,Bandipora,Travel,Online,0,0,0.0
+Q01908,2026-12-18,Srinagar,Health,Phone,0,0,0.0
+Q01909,2026-03-06,Baramulla,Travel,Phone,1,2200,264.0
+Q01910,2026-11-25,Srinagar,Two-Wheeler,Agent,1,3600,360.0
+Q01911,2026-09-15,Baramulla,Car,Online,1,18200,2184.0
+Q01912,2026-09-02,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q01913,2026-10-07,Kulgam,Two-Wheeler,Agent,0,0,0.0
+Q01914,2026-03-19,Budgam,Health,Online,0,0,0.0
+Q01915,2026-02-09,Baramulla,Term Life,Phone,0,0,0.0
+Q01916,2026-11-08,Bandipora,Home,Phone,0,0,0.0
+Q01917,2026-12-04,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q01918,2026-12-08,Budgam,Car,Agent,1,6500,780.0
+Q01919,2026-10-02,Shopian,Two-Wheeler,Phone,1,3500,350.0
+Q01920,2026-12-27,Srinagar,Health,Online,0,0,0.0
+Q01921,2026-10-09,Baramulla,Car,Online,0,0,0.0
+Q01922,2026-02-24,Srinagar,Two-Wheeler,Phone,1,3800,380.0
+Q01923,2026-09-23,Baramulla,Health,Phone,0,0,0.0
+Q01924,2026-11-13,Pulwama,Health,Agent,0,0,0.0
+Q01925,2026-10-29,Baramulla,Term Life,Phone,0,0,0.0
+Q01926,2026-11-14,Kulgam,Term Life,Online,1,13400,2680.0
+Q01927,2026-01-27,Anantnag,Health,Agent,0,0,0.0
+Q01928,2026-06-12,Srinagar,Term Life,Online,0,0,0.0
+Q01929,2026-09-26,Baramulla,Term Life,Agent,0,0,0.0
+Q01930,2026-01-23,Budgam,Home,Phone,0,0,0.0
+Q01931,2026-01-28,Budgam,Car,Phone,1,22300,2676.0
+Q01932,2026-11-02,Anantnag,Health,Online,1,18900,2835.0
+Q01933,2026-06-23,Kupwara,Health,Phone,0,0,0.0
+Q01934,2026-05-12,Srinagar,Health,Online,0,0,0.0
+Q01935,2026-01-13,Anantnag,Car,Phone,0,0,0.0
+Q01936,2026-02-19,Kulgam,Health,Online,0,0,0.0
+Q01937,2026-08-26,Anantnag,Term Life,Online,0,0,0.0
+Q01938,2026-10-16,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01939,2026-03-18,Kupwara,Health,Online,0,0,0.0
+Q01940,2026-10-26,Srinagar,Two-Wheeler,Phone,1,3900,390.0
+Q01941,2026-05-13,Baramulla,Car,Phone,0,0,0.0
+Q01942,2026-04-04,Srinagar,Two-Wheeler,Phone,1,3700,370.0
+Q01943,2026-01-07,Srinagar,Health,Phone,1,13400,2010.0
+Q01944,2026-12-10,Baramulla,Car,Phone,1,23400,2808.0
+Q01945,2026-03-23,Baramulla,Health,Online,1,6500,975.0
+Q01946,2026-12-11,Baramulla,Health,Agent,1,14800,2220.0
+Q01947,2026-04-13,Anantnag,Health,Agent,0,0,0.0
+Q01948,2026-09-26,Baramulla,Two-Wheeler,Online,1,1900,190.0
+Q01949,2026-02-25,Budgam,Health,Online,0,0,0.0
+Q01950,2026-08-16,Baramulla,Term Life,Phone,0,0,0.0
+Q01951,2026-06-22,Shopian,Two-Wheeler,Online,1,900,90.0
+Q01952,2026-01-07,Srinagar,Two-Wheeler,Online,1,1600,160.0
+Q01953,2026-05-28,Srinagar,Home,Agent,1,9300,1395.0
+Q01954,2026-08-02,Budgam,Two-Wheeler,Online,1,1400,140.0
+Q01955,2026-05-02,Kupwara,Car,Online,1,21200,2544.0
+Q01956,2026-06-28,Bandipora,Two-Wheeler,Online,1,1400,140.0
+Q01957,2026-07-06,Srinagar,Two-Wheeler,Phone,1,1000,100.0
+Q01958,2026-02-18,Kupwara,Health,Agent,1,11900,1785.0
+Q01959,2026-04-14,Bandipora,Health,Online,0,0,0.0
+Q01960,2026-11-03,Budgam,Health,Online,1,28400,4260.0
+Q01961,2026-10-18,Srinagar,Car,Online,0,0,0.0
+Q01962,2026-12-02,Baramulla,Term Life,Phone,0,0,0.0
+Q01963,2026-06-18,Baramulla,Health,Online,0,0,0.0
+Q01964,2026-07-24,Pulwama,Car,Agent,1,16400,1968.0
+Q01965,2026-05-12,Budgam,Term Life,Online,1,17000,3400.0
+Q01966,2026-04-27,Srinagar,Term Life,Online,0,0,0.0
+Q01967,2026-10-01,Baramulla,Term Life,Phone,0,0,0.0
+Q01968,2026-08-13,Srinagar,Term Life,Agent,0,0,0.0
+Q01969,2026-05-19,Baramulla,Health,Phone,0,0,0.0
+Q01970,2026-12-08,Kupwara,Two-Wheeler,Phone,1,2300,230.0
+Q01971,2026-04-25,Srinagar,Health,Online,0,0,0.0
+Q01972,2026-06-26,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q01973,2026-02-04,Baramulla,Car,Agent,1,12000,1440.0
+Q01974,2026-04-18,Anantnag,Two-Wheeler,Agent,1,1100,110.0
+Q01975,2026-11-24,Srinagar,Term Life,Agent,0,0,0.0
+Q01976,2026-04-18,Anantnag,Health,Agent,0,0,0.0
+Q01977,2026-06-27,Pulwama,Health,Online,0,0,0.0
+Q01978,2026-11-14,Pulwama,Term Life,Agent,0,0,0.0
+Q01979,2026-07-07,Baramulla,Term Life,Phone,0,0,0.0
+Q01980,2026-08-08,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q01981,2026-03-26,Baramulla,Two-Wheeler,Online,1,3900,390.0
+Q01982,2026-12-22,Srinagar,Car,Online,0,0,0.0
+Q01983,2026-11-27,Budgam,Term Life,Phone,1,12600,2520.0
+Q01984,2026-09-27,Pulwama,Term Life,Online,0,0,0.0
+Q01985,2026-03-04,Kulgam,Car,Phone,0,0,0.0
+Q01986,2026-07-28,Pulwama,Term Life,Online,0,0,0.0
+Q01987,2026-06-27,Budgam,Car,Online,1,8200,984.0
+Q01988,2026-05-09,Anantnag,Two-Wheeler,Phone,1,2100,210.0
+Q01989,2026-07-26,Anantnag,Health,Online,0,0,0.0
+Q01990,2026-08-28,Budgam,Health,Online,0,0,0.0
+Q01991,2026-09-03,Bandipora,Travel,Online,0,0,0.0
+Q01992,2026-10-21,Baramulla,Term Life,Phone,0,0,0.0
+Q01993,2026-02-17,Ganderbal,Health,Phone,1,17000,2550.0
+Q01994,2026-01-16,Pulwama,Term Life,Online,0,0,0.0
+Q01995,2026-03-27,Kupwara,Home,Online,0,0,0.0
+Q01996,2026-11-20,Shopian,Car,Phone,0,0,0.0
+Q01997,2026-06-30,Anantnag,Health,Phone,1,7900,1185.0
+Q01998,2026-02-12,Kulgam,Car,Phone,0,0,0.0
+Q01999,2026-08-25,Srinagar,Health,Phone,0,0,0.0
+Q02000,2026-03-18,Srinagar,Two-Wheeler,Phone,1,1900,190.0
+Q02001,2026-09-26,Srinagar,Health,Phone,0,0,0.0
+Q02002,2026-04-05,Kulgam,Car,Phone,1,11400,1368.0
+Q02003,2026-07-29,Kupwara,Health,Phone,1,11800,1770.0
+Q02004,2026-03-19,Pulwama,Health,Online,1,26900,4035.0
+Q02005,2026-03-05,Kupwara,Two-Wheeler,Online,1,1700,170.0
+Q02006,2026-12-22,Pulwama,Health,Phone,1,23900,3585.0
+Q02007,2026-11-20,Srinagar,Health,Phone,1,20900,3135.0
+Q02008,2026-07-17,Budgam,Car,Agent,0,0,0.0
+Q02009,2026-08-21,Pulwama,Car,Phone,1,4500,540.0
+Q02010,2026-08-22,Anantnag,Car,Agent,0,0,0.0
+Q02011,2026-06-04,Ganderbal,Health,Online,0,0,0.0
+Q02012,2026-09-08,Kupwara,Health,Agent,0,0,0.0
+Q02013,2026-04-19,Srinagar,Health,Online,0,0,0.0
+Q02014,2026-09-18,Anantnag,Car,Online,1,10000,1200.0
+Q02015,2026-07-10,Shopian,Health,Online,0,0,0.0
+Q02016,2026-10-08,Kupwara,Health,Phone,0,0,0.0
+Q02017,2026-10-04,Anantnag,Health,Online,0,0,0.0
+Q02018,2026-06-11,Shopian,Term Life,Agent,0,0,0.0
+Q02019,2026-02-26,Budgam,Car,Online,0,0,0.0
+Q02020,2026-09-22,Baramulla,Health,Agent,0,0,0.0
+Q02021,2026-02-24,Anantnag,Health,Phone,0,0,0.0
+Q02022,2026-07-03,Anantnag,Car,Agent,1,19100,2292.0
+Q02023,2026-10-21,Budgam,Car,Agent,0,0,0.0
+Q02024,2026-06-16,Pulwama,Health,Online,1,17400,2610.0
+Q02025,2026-04-12,Pulwama,Car,Online,0,0,0.0
+Q02026,2026-01-21,Pulwama,Health,Online,0,0,0.0
+Q02027,2026-04-07,Anantnag,Term Life,Online,0,0,0.0
+Q02028,2026-08-25,Budgam,Term Life,Phone,0,0,0.0
+Q02029,2026-07-02,Pulwama,Health,Online,0,0,0.0
+Q02030,2026-10-18,Budgam,Car,Phone,1,24200,2904.0
+Q02031,2026-05-05,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02032,2026-05-24,Budgam,Car,Phone,0,0,0.0
+Q02033,2026-09-26,Budgam,Health,Online,0,0,0.0
+Q02034,2026-04-02,Anantnag,Two-Wheeler,Online,1,2500,250.0
+Q02035,2026-06-01,Pulwama,Two-Wheeler,Online,1,1100,110.0
+Q02036,2026-04-28,Budgam,Car,Online,1,18500,2220.0
+Q02037,2026-10-08,Srinagar,Car,Phone,1,17100,2052.0
+Q02038,2026-11-11,Kulgam,Car,Online,1,8300,996.0
+Q02039,2026-12-05,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02040,2026-04-28,Ganderbal,Two-Wheeler,Online,1,3800,380.0
+Q02041,2026-08-15,Srinagar,Health,Online,1,18500,2775.0
+Q02042,2026-04-20,Anantnag,Two-Wheeler,Phone,1,2800,280.0
+Q02043,2026-04-20,Srinagar,Health,Online,0,0,0.0
+Q02044,2026-08-07,Anantnag,Term Life,Phone,0,0,0.0
+Q02045,2026-12-21,Kupwara,Health,Agent,0,0,0.0
+Q02046,2026-04-26,Srinagar,Two-Wheeler,Phone,1,1000,100.0
+Q02047,2026-01-14,Srinagar,Car,Phone,1,21200,2544.0
+Q02048,2026-04-05,Budgam,Term Life,Online,1,16700,3340.0
+Q02049,2026-01-30,Srinagar,Car,Online,0,0,0.0
+Q02050,2026-01-22,Anantnag,Two-Wheeler,Online,1,2700,270.0
+Q02051,2026-08-10,Budgam,Health,Online,0,0,0.0
+Q02052,2026-03-22,Kulgam,Two-Wheeler,Online,1,1600,160.0
+Q02053,2026-12-26,Baramulla,Health,Online,1,24300,3645.0
+Q02054,2026-05-15,Budgam,Two-Wheeler,Online,1,1400,140.0
+Q02055,2026-12-13,Srinagar,Health,Online,1,22200,3330.0
+Q02056,2026-09-14,Srinagar,Two-Wheeler,Phone,1,1600,160.0
+Q02057,2026-11-21,Srinagar,Car,Online,1,9600,1152.0
+Q02058,2026-03-08,Baramulla,Car,Phone,1,23100,2772.0
+Q02059,2026-10-14,Anantnag,Two-Wheeler,Online,1,3000,300.0
+Q02060,2026-06-30,Budgam,Car,Phone,1,4900,588.0
+Q02061,2026-01-21,Anantnag,Home,Phone,0,0,0.0
+Q02062,2026-07-14,Anantnag,Car,Online,1,6000,720.0
+Q02063,2026-11-17,Srinagar,Car,Online,0,0,0.0
+Q02064,2026-10-24,Shopian,Two-Wheeler,Phone,1,1200,120.0
+Q02065,2026-08-11,Kupwara,Two-Wheeler,Phone,0,0,0.0
+Q02066,2026-08-03,Bandipora,Health,Phone,0,0,0.0
+Q02067,2026-10-17,Anantnag,Travel,Phone,1,600,72.0
+Q02068,2026-08-09,Pulwama,Two-Wheeler,Online,1,900,90.0
+Q02069,2026-03-11,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02070,2026-07-31,Srinagar,Home,Online,0,0,0.0
+Q02071,2026-11-05,Srinagar,Car,Phone,0,0,0.0
+Q02072,2026-06-29,Budgam,Two-Wheeler,Phone,1,3400,340.0
+Q02073,2026-12-21,Budgam,Travel,Online,1,4200,504.0
+Q02074,2026-06-03,Srinagar,Two-Wheeler,Online,1,2400,240.0
+Q02075,2026-03-02,Srinagar,Two-Wheeler,Phone,1,2900,290.0
+Q02076,2026-01-01,Srinagar,Two-Wheeler,Online,1,3200,320.0
+Q02077,2026-12-31,Srinagar,Health,Online,0,0,0.0
+Q02078,2026-08-28,Srinagar,Two-Wheeler,Agent,1,3900,390.0
+Q02079,2026-08-18,Pulwama,Health,Agent,0,0,0.0
+Q02080,2026-03-01,Srinagar,Term Life,Phone,0,0,0.0
+Q02081,2026-08-24,Kupwara,Two-Wheeler,Phone,1,2100,210.0
+Q02082,2026-05-19,Srinagar,Two-Wheeler,Online,1,2300,230.0
+Q02083,2026-02-07,Budgam,Two-Wheeler,Online,1,3700,370.0
+Q02084,2026-08-19,Shopian,Health,Agent,1,27200,4080.0
+Q02085,2026-08-14,Baramulla,Health,Phone,0,0,0.0
+Q02086,2026-06-02,Srinagar,Health,Online,0,0,0.0
+Q02087,2026-10-20,Anantnag,Health,Agent,1,10900,1635.0
+Q02088,2026-10-05,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02089,2026-08-03,Srinagar,Car,Online,1,17200,2064.0
+Q02090,2026-04-21,Baramulla,Car,Online,0,0,0.0
+Q02091,2026-07-08,Srinagar,Health,Online,1,18000,2700.0
+Q02092,2026-04-26,Anantnag,Two-Wheeler,Agent,1,3000,300.0
+Q02093,2026-06-20,Srinagar,Health,Online,0,0,0.0
+Q02094,2026-04-19,Budgam,Two-Wheeler,Agent,1,2500,250.0
+Q02095,2026-03-16,Ganderbal,Term Life,Phone,0,0,0.0
+Q02096,2026-07-04,Pulwama,Term Life,Phone,0,0,0.0
+Q02097,2026-06-30,Anantnag,Term Life,Phone,0,0,0.0
+Q02098,2026-05-25,Srinagar,Health,Online,1,14400,2160.0
+Q02099,2026-09-13,Baramulla,Car,Phone,0,0,0.0
+Q02100,2026-12-04,Baramulla,Term Life,Phone,0,0,0.0
+Q02101,2026-03-09,Srinagar,Term Life,Online,1,18900,3780.0
+Q02102,2026-10-21,Shopian,Health,Online,0,0,0.0
+Q02103,2026-08-09,Shopian,Car,Online,1,3500,420.0
+Q02104,2026-05-16,Srinagar,Car,Online,0,0,0.0
+Q02105,2026-08-18,Srinagar,Two-Wheeler,Online,1,3000,300.0
+Q02106,2026-06-05,Anantnag,Travel,Phone,1,3100,372.0
+Q02107,2026-06-13,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02108,2026-11-15,Budgam,Term Life,Agent,0,0,0.0
+Q02109,2026-10-28,Anantnag,Health,Phone,1,28700,4305.0
+Q02110,2026-11-12,Budgam,Health,Agent,0,0,0.0
+Q02111,2026-05-27,Srinagar,Car,Online,0,0,0.0
+Q02112,2026-12-14,Baramulla,Car,Online,0,0,0.0
+Q02113,2026-10-10,Baramulla,Health,Phone,1,22200,3330.0
+Q02114,2026-09-10,Kulgam,Car,Phone,0,0,0.0
+Q02115,2026-07-03,Baramulla,Health,Agent,0,0,0.0
+Q02116,2026-06-05,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02117,2026-05-12,Kupwara,Travel,Phone,1,1300,156.0
+Q02118,2026-12-30,Kupwara,Health,Phone,0,0,0.0
+Q02119,2026-12-12,Baramulla,Health,Online,1,6900,1035.0
+Q02120,2026-03-12,Srinagar,Health,Phone,0,0,0.0
+Q02121,2026-08-17,Pulwama,Travel,Online,0,0,0.0
+Q02122,2026-11-02,Anantnag,Car,Online,0,0,0.0
+Q02123,2026-01-03,Anantnag,Health,Agent,0,0,0.0
+Q02124,2026-07-19,Bandipora,Term Life,Phone,1,18400,3680.0
+Q02125,2026-09-04,Anantnag,Health,Online,1,16100,2415.0
+Q02126,2026-04-05,Srinagar,Health,Phone,0,0,0.0
+Q02127,2026-10-02,Kulgam,Travel,Phone,0,0,0.0
+Q02128,2026-12-27,Anantnag,Health,Online,1,20800,3120.0
+Q02129,2026-12-08,Budgam,Health,Online,0,0,0.0
+Q02130,2026-01-06,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02131,2026-06-09,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02132,2026-08-12,Ganderbal,Term Life,Agent,0,0,0.0
+Q02133,2026-09-14,Bandipora,Two-Wheeler,Online,1,3000,300.0
+Q02134,2026-05-26,Baramulla,Two-Wheeler,Agent,0,0,0.0
+Q02135,2026-04-10,Srinagar,Home,Phone,1,11900,1785.0
+Q02136,2026-06-13,Baramulla,Health,Phone,0,0,0.0
+Q02137,2026-09-20,Srinagar,Two-Wheeler,Online,1,2500,250.0
+Q02138,2026-12-04,Anantnag,Term Life,Online,0,0,0.0
+Q02139,2026-02-06,Shopian,Term Life,Phone,0,0,0.0
+Q02140,2026-02-26,Kupwara,Health,Online,0,0,0.0
+Q02141,2026-01-06,Baramulla,Car,Online,0,0,0.0
+Q02142,2026-05-22,Budgam,Car,Phone,0,0,0.0
+Q02143,2026-06-04,Anantnag,Term Life,Phone,1,29400,5880.0
+Q02144,2026-04-27,Ganderbal,Two-Wheeler,Online,0,0,0.0
+Q02145,2026-10-20,Pulwama,Travel,Online,0,0,0.0
+Q02146,2026-06-18,Anantnag,Car,Online,1,21700,2604.0
+Q02147,2026-11-25,Anantnag,Health,Online,0,0,0.0
+Q02148,2026-09-30,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q02149,2026-12-22,Baramulla,Car,Online,0,0,0.0
+Q02150,2026-03-12,Anantnag,Home,Phone,0,0,0.0
+Q02151,2026-12-18,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02152,2026-04-28,Shopian,Two-Wheeler,Phone,0,0,0.0
+Q02153,2026-01-24,Bandipora,Term Life,Online,0,0,0.0
+Q02154,2026-09-11,Shopian,Health,Online,1,19500,2925.0
+Q02155,2026-12-05,Anantnag,Health,Online,1,28200,4230.0
+Q02156,2026-10-06,Ganderbal,Health,Phone,0,0,0.0
+Q02157,2026-11-16,Srinagar,Term Life,Online,0,0,0.0
+Q02158,2026-12-01,Kupwara,Term Life,Online,1,31700,6340.0
+Q02159,2026-08-02,Budgam,Car,Online,1,23500,2820.0
+Q02160,2026-05-27,Pulwama,Term Life,Online,1,18700,3740.0
+Q02161,2026-08-20,Srinagar,Health,Online,0,0,0.0
+Q02162,2026-08-11,Pulwama,Car,Online,0,0,0.0
+Q02163,2026-03-20,Baramulla,Term Life,Online,0,0,0.0
+Q02164,2026-02-26,Srinagar,Car,Phone,0,0,0.0
+Q02165,2026-11-11,Anantnag,Term Life,Online,0,0,0.0
+Q02166,2026-06-25,Kupwara,Health,Online,1,21900,3285.0
+Q02167,2026-07-07,Anantnag,Home,Phone,0,0,0.0
+Q02168,2026-08-25,Baramulla,Car,Online,0,0,0.0
+Q02169,2026-07-22,Srinagar,Car,Online,1,15000,1800.0
+Q02170,2026-09-27,Ganderbal,Car,Online,0,0,0.0
+Q02171,2026-04-20,Srinagar,Car,Phone,0,0,0.0
+Q02172,2026-07-04,Anantnag,Home,Online,0,0,0.0
+Q02173,2026-01-21,Srinagar,Health,Phone,0,0,0.0
+Q02174,2026-11-17,Baramulla,Car,Agent,1,21700,2604.0
+Q02175,2026-05-15,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q02176,2026-10-11,Srinagar,Health,Phone,0,0,0.0
+Q02177,2026-06-05,Baramulla,Health,Online,1,28200,4230.0
+Q02178,2026-04-26,Srinagar,Home,Online,0,0,0.0
+Q02179,2026-04-27,Anantnag,Health,Online,0,0,0.0
+Q02180,2026-07-14,Budgam,Travel,Online,1,2300,276.0
+Q02181,2026-09-24,Shopian,Travel,Agent,0,0,0.0
+Q02182,2026-11-25,Pulwama,Term Life,Online,0,0,0.0
+Q02183,2026-01-31,Kulgam,Car,Agent,1,20200,2424.0
+Q02184,2026-01-02,Kulgam,Term Life,Online,0,0,0.0
+Q02185,2026-12-06,Srinagar,Health,Phone,0,0,0.0
+Q02186,2026-10-23,Kupwara,Two-Wheeler,Phone,1,1600,160.0
+Q02187,2026-03-12,Srinagar,Health,Online,1,13000,1950.0
+Q02188,2026-07-17,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02189,2026-11-21,Anantnag,Car,Agent,0,0,0.0
+Q02190,2026-05-26,Srinagar,Car,Online,0,0,0.0
+Q02191,2026-05-20,Budgam,Health,Online,1,20800,3120.0
+Q02192,2026-08-06,Srinagar,Car,Phone,1,17800,2136.0
+Q02193,2026-04-18,Anantnag,Health,Online,0,0,0.0
+Q02194,2026-04-28,Kupwara,Car,Agent,1,19400,2328.0
+Q02195,2026-10-09,Anantnag,Home,Phone,0,0,0.0
+Q02196,2026-01-29,Baramulla,Two-Wheeler,Online,1,3900,390.0
+Q02197,2026-12-31,Pulwama,Health,Online,0,0,0.0
+Q02198,2026-01-03,Kulgam,Term Life,Online,0,0,0.0
+Q02199,2026-12-09,Srinagar,Health,Phone,0,0,0.0
+Q02200,2026-08-11,Budgam,Two-Wheeler,Online,1,3400,340.0
+Q02201,2026-06-12,Kupwara,Health,Phone,0,0,0.0
+Q02202,2026-04-29,Baramulla,Two-Wheeler,Online,1,2200,220.0
+Q02203,2026-02-19,Srinagar,Two-Wheeler,Online,1,2700,270.0
+Q02204,2026-12-24,Budgam,Home,Phone,0,0,0.0
+Q02205,2026-02-23,Srinagar,Two-Wheeler,Phone,1,2100,210.0
+Q02206,2026-04-30,Budgam,Term Life,Online,0,0,0.0
+Q02207,2026-07-11,Srinagar,Car,Phone,0,0,0.0
+Q02208,2026-06-25,Srinagar,Car,Agent,1,9500,1140.0
+Q02209,2026-06-24,Bandipora,Two-Wheeler,Agent,1,1400,140.0
+Q02210,2026-10-24,Srinagar,Health,Online,0,0,0.0
+Q02211,2026-11-15,Pulwama,Travel,Online,1,3200,384.0
+Q02212,2026-07-10,Srinagar,Term Life,Phone,0,0,0.0
+Q02213,2026-05-09,Srinagar,Two-Wheeler,Online,1,2800,280.0
+Q02214,2026-03-03,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02215,2026-10-22,Ganderbal,Health,Agent,1,18700,2805.0
+Q02216,2026-12-19,Budgam,Term Life,Agent,0,0,0.0
+Q02217,2026-03-09,Ganderbal,Health,Agent,0,0,0.0
+Q02218,2026-05-30,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q02219,2026-10-01,Anantnag,Car,Online,0,0,0.0
+Q02220,2026-03-03,Anantnag,Health,Online,0,0,0.0
+Q02221,2026-10-04,Kulgam,Two-Wheeler,Phone,1,2000,200.0
+Q02222,2026-08-01,Baramulla,Car,Online,1,22500,2700.0
+Q02223,2026-08-11,Ganderbal,Health,Phone,1,12300,1845.0
+Q02224,2026-01-01,Ganderbal,Health,Phone,0,0,0.0
+Q02225,2026-12-23,Budgam,Term Life,Online,0,0,0.0
+Q02226,2026-09-16,Srinagar,Two-Wheeler,Phone,1,1400,140.0
+Q02227,2026-02-25,Anantnag,Term Life,Phone,0,0,0.0
+Q02228,2026-07-13,Budgam,Health,Online,1,15600,2340.0
+Q02229,2026-01-05,Anantnag,Car,Online,1,6600,792.0
+Q02230,2026-04-09,Srinagar,Term Life,Phone,0,0,0.0
+Q02231,2026-02-03,Anantnag,Two-Wheeler,Agent,1,2700,270.0
+Q02232,2026-12-06,Srinagar,Two-Wheeler,Online,1,3100,310.0
+Q02233,2026-12-02,Budgam,Health,Agent,0,0,0.0
+Q02234,2026-05-24,Baramulla,Health,Phone,1,29400,4410.0
+Q02235,2026-04-07,Shopian,Two-Wheeler,Phone,0,0,0.0
+Q02236,2026-12-10,Pulwama,Two-Wheeler,Phone,1,1700,170.0
+Q02237,2026-06-19,Shopian,Two-Wheeler,Online,0,0,0.0
+Q02238,2026-09-17,Srinagar,Car,Online,0,0,0.0
+Q02239,2026-11-13,Srinagar,Car,Phone,0,0,0.0
+Q02240,2026-11-10,Shopian,Health,Agent,1,13900,2085.0
+Q02241,2026-02-26,Srinagar,Health,Online,0,0,0.0
+Q02242,2026-07-17,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02243,2026-05-16,Srinagar,Health,Online,0,0,0.0
+Q02244,2026-05-09,Kulgam,Health,Online,0,0,0.0
+Q02245,2026-08-09,Srinagar,Term Life,Agent,0,0,0.0
+Q02246,2026-07-13,Baramulla,Health,Agent,0,0,0.0
+Q02247,2026-05-21,Anantnag,Car,Agent,0,0,0.0
+Q02248,2026-03-19,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q02249,2026-11-04,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02250,2026-05-27,Baramulla,Two-Wheeler,Phone,1,3600,360.0
+Q02251,2026-03-24,Kulgam,Term Life,Phone,0,0,0.0
+Q02252,2026-11-24,Bandipora,Travel,Agent,1,4700,564.0
+Q02253,2026-11-21,Kulgam,Two-Wheeler,Phone,0,0,0.0
+Q02254,2026-06-30,Srinagar,Two-Wheeler,Online,1,1700,170.0
+Q02255,2026-04-04,Baramulla,Health,Online,0,0,0.0
+Q02256,2026-06-22,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02257,2026-02-04,Srinagar,Health,Agent,0,0,0.0
+Q02258,2026-10-10,Budgam,Travel,Online,0,0,0.0
+Q02259,2026-12-04,Srinagar,Travel,Phone,0,0,0.0
+Q02260,2026-06-28,Srinagar,Term Life,Agent,1,8200,1640.0
+Q02261,2026-05-26,Srinagar,Term Life,Online,0,0,0.0
+Q02262,2026-05-23,Anantnag,Two-Wheeler,Phone,1,1700,170.0
+Q02263,2026-07-06,Srinagar,Health,Agent,0,0,0.0
+Q02264,2026-04-06,Srinagar,Travel,Online,0,0,0.0
+Q02265,2026-05-24,Bandipora,Two-Wheeler,Agent,1,2600,260.0
+Q02266,2026-06-24,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q02267,2026-08-09,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02268,2026-10-09,Srinagar,Car,Agent,1,20800,2496.0
+Q02269,2026-01-15,Pulwama,Car,Online,0,0,0.0
+Q02270,2026-12-02,Srinagar,Car,Phone,0,0,0.0
+Q02271,2026-08-20,Srinagar,Health,Agent,0,0,0.0
+Q02272,2026-09-04,Kupwara,Car,Online,1,12300,1476.0
+Q02273,2026-04-02,Srinagar,Travel,Phone,1,4500,540.0
+Q02274,2026-02-23,Kupwara,Health,Online,0,0,0.0
+Q02275,2026-11-01,Pulwama,Health,Phone,1,25600,3840.0
+Q02276,2026-01-03,Pulwama,Two-Wheeler,Phone,1,2400,240.0
+Q02277,2026-06-20,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02278,2026-10-25,Anantnag,Two-Wheeler,Online,1,3000,300.0
+Q02279,2026-03-02,Pulwama,Health,Agent,0,0,0.0
+Q02280,2026-10-31,Budgam,Car,Phone,0,0,0.0
+Q02281,2026-10-13,Srinagar,Health,Online,1,8100,1215.0
+Q02282,2026-06-07,Srinagar,Health,Agent,0,0,0.0
+Q02283,2026-01-06,Srinagar,Two-Wheeler,Online,1,2700,270.0
+Q02284,2026-09-12,Srinagar,Health,Agent,1,6100,915.0
+Q02285,2026-02-07,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02286,2026-02-10,Pulwama,Health,Phone,0,0,0.0
+Q02287,2026-12-31,Srinagar,Term Life,Agent,1,13800,2760.0
+Q02288,2026-06-18,Srinagar,Health,Online,0,0,0.0
+Q02289,2026-12-22,Anantnag,Car,Agent,1,5900,708.0
+Q02290,2026-10-20,Pulwama,Health,Online,0,0,0.0
+Q02291,2026-05-11,Srinagar,Health,Online,0,0,0.0
+Q02292,2026-11-14,Budgam,Car,Agent,0,0,0.0
+Q02293,2026-08-23,Srinagar,Health,Online,0,0,0.0
+Q02294,2026-10-12,Anantnag,Health,Online,1,16000,2400.0
+Q02295,2026-03-05,Anantnag,Home,Online,1,10500,1575.0
+Q02296,2026-01-15,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02297,2026-06-04,Baramulla,Two-Wheeler,Online,1,1500,150.0
+Q02298,2026-06-28,Srinagar,Health,Phone,0,0,0.0
+Q02299,2026-03-28,Kupwara,Health,Phone,0,0,0.0
+Q02300,2026-01-08,Kulgam,Car,Phone,1,15800,1896.0
+Q02301,2026-03-29,Baramulla,Car,Online,0,0,0.0
+Q02302,2026-07-24,Kulgam,Two-Wheeler,Phone,1,1400,140.0
+Q02303,2026-05-20,Anantnag,Health,Phone,1,6500,975.0
+Q02304,2026-10-22,Srinagar,Term Life,Online,1,8700,1740.0
+Q02305,2026-04-17,Kupwara,Term Life,Online,0,0,0.0
+Q02306,2026-05-10,Srinagar,Health,Phone,1,19600,2940.0
+Q02307,2026-04-03,Baramulla,Two-Wheeler,Online,1,1300,130.0
+Q02308,2026-03-26,Baramulla,Term Life,Agent,0,0,0.0
+Q02309,2026-12-02,Budgam,Health,Phone,0,0,0.0
+Q02310,2026-09-30,Bandipora,Health,Online,0,0,0.0
+Q02311,2026-10-13,Anantnag,Health,Agent,0,0,0.0
+Q02312,2026-05-20,Srinagar,Health,Online,0,0,0.0
+Q02313,2026-07-19,Anantnag,Health,Agent,0,0,0.0
+Q02314,2026-08-12,Bandipora,Health,Phone,0,0,0.0
+Q02315,2026-11-22,Budgam,Two-Wheeler,Agent,1,3200,320.0
+Q02316,2026-05-06,Pulwama,Health,Agent,0,0,0.0
+Q02317,2026-06-15,Kulgam,Term Life,Agent,0,0,0.0
+Q02318,2026-04-14,Srinagar,Term Life,Online,0,0,0.0
+Q02319,2026-10-10,Anantnag,Health,Online,0,0,0.0
+Q02320,2026-09-18,Srinagar,Health,Online,0,0,0.0
+Q02321,2026-09-03,Baramulla,Two-Wheeler,Online,1,3800,380.0
+Q02322,2026-06-19,Srinagar,Health,Online,0,0,0.0
+Q02323,2026-03-07,Budgam,Two-Wheeler,Online,1,3400,340.0
+Q02324,2026-02-08,Baramulla,Car,Phone,1,16100,1932.0
+Q02325,2026-05-20,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02326,2026-09-28,Srinagar,Car,Online,1,3400,408.0
+Q02327,2026-10-06,Anantnag,Car,Phone,1,6500,780.0
+Q02328,2026-12-17,Anantnag,Health,Online,0,0,0.0
+Q02329,2026-12-06,Kupwara,Health,Online,0,0,0.0
+Q02330,2026-05-08,Srinagar,Term Life,Agent,0,0,0.0
+Q02331,2026-12-21,Pulwama,Health,Agent,0,0,0.0
+Q02332,2026-11-21,Srinagar,Health,Online,1,9600,1440.0
+Q02333,2026-12-06,Srinagar,Term Life,Online,0,0,0.0
+Q02334,2026-01-27,Anantnag,Term Life,Online,1,25800,5160.0
+Q02335,2026-09-03,Srinagar,Health,Phone,1,13900,2085.0
+Q02336,2026-10-06,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q02337,2026-09-25,Srinagar,Health,Online,1,9600,1440.0
+Q02338,2026-04-13,Srinagar,Health,Online,0,0,0.0
+Q02339,2026-10-27,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02340,2026-07-05,Anantnag,Health,Online,1,23700,3555.0
+Q02341,2026-05-09,Baramulla,Health,Agent,1,28800,4320.0
+Q02342,2026-03-29,Bandipora,Two-Wheeler,Online,1,1600,160.0
+Q02343,2026-08-27,Srinagar,Car,Online,0,0,0.0
+Q02344,2026-12-02,Pulwama,Term Life,Online,0,0,0.0
+Q02345,2026-10-02,Baramulla,Health,Agent,1,29600,4440.0
+Q02346,2026-05-21,Kupwara,Home,Phone,1,7100,1065.0
+Q02347,2026-06-30,Kupwara,Health,Online,0,0,0.0
+Q02348,2026-10-06,Anantnag,Health,Online,0,0,0.0
+Q02349,2026-11-10,Baramulla,Car,Phone,0,0,0.0
+Q02350,2026-10-20,Anantnag,Two-Wheeler,Online,1,1600,160.0
+Q02351,2026-07-15,Pulwama,Term Life,Online,0,0,0.0
+Q02352,2026-07-13,Ganderbal,Car,Online,0,0,0.0
+Q02353,2026-12-20,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02354,2026-12-30,Baramulla,Health,Online,0,0,0.0
+Q02355,2026-05-13,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02356,2026-11-11,Srinagar,Health,Online,0,0,0.0
+Q02357,2026-12-15,Anantnag,Two-Wheeler,Phone,1,3200,320.0
+Q02358,2026-12-10,Srinagar,Car,Online,1,10100,1212.0
+Q02359,2026-05-30,Srinagar,Car,Online,0,0,0.0
+Q02360,2026-09-08,Budgam,Term Life,Online,0,0,0.0
+Q02361,2026-01-19,Budgam,Term Life,Phone,1,22300,4460.0
+Q02362,2026-11-19,Ganderbal,Health,Online,1,28900,4335.0
+Q02363,2026-01-08,Srinagar,Travel,Online,1,2600,312.0
+Q02364,2026-01-18,Pulwama,Two-Wheeler,Online,1,3100,310.0
+Q02365,2026-12-12,Srinagar,Travel,Agent,0,0,0.0
+Q02366,2026-07-22,Baramulla,Term Life,Phone,0,0,0.0
+Q02367,2026-03-31,Kupwara,Car,Agent,0,0,0.0
+Q02368,2026-04-18,Shopian,Health,Phone,0,0,0.0
+Q02369,2026-06-08,Pulwama,Health,Online,1,6600,990.0
+Q02370,2026-04-12,Kupwara,Health,Online,0,0,0.0
+Q02371,2026-06-22,Srinagar,Health,Agent,1,14500,2175.0
+Q02372,2026-09-07,Budgam,Term Life,Online,0,0,0.0
+Q02373,2026-11-04,Shopian,Health,Online,1,6700,1005.0
+Q02374,2026-03-20,Srinagar,Term Life,Agent,0,0,0.0
+Q02375,2026-05-08,Pulwama,Travel,Agent,0,0,0.0
+Q02376,2026-04-14,Srinagar,Health,Online,0,0,0.0
+Q02377,2026-02-05,Baramulla,Home,Phone,0,0,0.0
+Q02378,2026-09-21,Srinagar,Car,Online,0,0,0.0
+Q02379,2026-10-25,Srinagar,Car,Online,0,0,0.0
+Q02380,2026-03-26,Pulwama,Health,Online,0,0,0.0
+Q02381,2026-11-07,Baramulla,Travel,Phone,0,0,0.0
+Q02382,2026-02-19,Anantnag,Term Life,Online,0,0,0.0
+Q02383,2026-03-27,Baramulla,Car,Online,0,0,0.0
+Q02384,2026-11-27,Srinagar,Two-Wheeler,Online,1,900,90.0
+Q02385,2026-08-29,Anantnag,Health,Online,1,21000,3150.0
+Q02386,2026-06-20,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02387,2026-03-17,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02388,2026-07-05,Anantnag,Two-Wheeler,Online,1,1600,160.0
+Q02389,2026-03-16,Budgam,Health,Online,0,0,0.0
+Q02390,2026-01-03,Anantnag,Term Life,Phone,0,0,0.0
+Q02391,2026-02-13,Baramulla,Health,Online,0,0,0.0
+Q02392,2026-10-28,Pulwama,Health,Online,1,28400,4260.0
+Q02393,2026-08-02,Srinagar,Health,Phone,0,0,0.0
+Q02394,2026-08-22,Anantnag,Home,Phone,0,0,0.0
+Q02395,2026-10-16,Srinagar,Travel,Online,0,0,0.0
+Q02396,2026-03-24,Baramulla,Car,Online,1,6800,816.0
+Q02397,2026-02-16,Anantnag,Term Life,Online,1,24500,4900.0
+Q02398,2026-05-20,Pulwama,Car,Online,1,16600,1992.0
+Q02399,2026-07-25,Pulwama,Car,Agent,0,0,0.0
+Q02400,2026-08-27,Kupwara,Car,Online,1,23800,2856.0
+Q02401,2026-07-02,Pulwama,Travel,Agent,1,1800,216.0
+Q02402,2026-01-25,Srinagar,Car,Online,0,0,0.0
+Q02403,2026-11-04,Srinagar,Home,Agent,1,7400,1110.0
+Q02404,2026-05-20,Baramulla,Car,Online,0,0,0.0
+Q02405,2026-07-19,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q02406,2026-01-10,Budgam,Term Life,Online,0,0,0.0
+Q02407,2026-06-15,Shopian,Car,Online,1,9300,1116.0
+Q02408,2026-11-13,Budgam,Car,Online,0,0,0.0
+Q02409,2026-07-29,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02410,2026-06-03,Shopian,Health,Agent,0,0,0.0
+Q02411,2026-11-02,Srinagar,Home,Phone,0,0,0.0
+Q02412,2026-07-03,Srinagar,Car,Agent,1,14700,1764.0
+Q02413,2026-10-06,Kulgam,Health,Phone,0,0,0.0
+Q02414,2026-01-02,Srinagar,Health,Online,0,0,0.0
+Q02415,2026-04-25,Baramulla,Term Life,Online,1,18300,3660.0
+Q02416,2026-09-25,Pulwama,Two-Wheeler,Agent,1,1500,150.0
+Q02417,2026-07-06,Ganderbal,Health,Online,1,14500,2175.0
+Q02418,2026-12-09,Pulwama,Car,Online,0,0,0.0
+Q02419,2026-06-11,Bandipora,Health,Online,0,0,0.0
+Q02420,2026-08-27,Bandipora,Car,Phone,0,0,0.0
+Q02421,2026-04-05,Budgam,Term Life,Agent,0,0,0.0
+Q02422,2026-07-29,Kupwara,Term Life,Phone,0,0,0.0
+Q02423,2026-02-08,Srinagar,Two-Wheeler,Agent,1,3700,370.0
+Q02424,2026-03-24,Srinagar,Health,Phone,0,0,0.0
+Q02425,2026-03-29,Srinagar,Car,Online,0,0,0.0
+Q02426,2026-01-07,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02427,2026-04-13,Shopian,Health,Online,1,19400,2910.0
+Q02428,2026-12-21,Anantnag,Term Life,Online,1,34500,6900.0
+Q02429,2026-06-29,Budgam,Car,Phone,0,0,0.0
+Q02430,2026-09-27,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02431,2026-03-30,Pulwama,Term Life,Online,0,0,0.0
+Q02432,2026-09-11,Baramulla,Car,Online,1,19100,2292.0
+Q02433,2026-04-17,Shopian,Two-Wheeler,Phone,0,0,0.0
+Q02434,2026-02-07,Anantnag,Car,Online,1,21000,2520.0
+Q02435,2026-12-30,Anantnag,Health,Online,0,0,0.0
+Q02436,2026-06-11,Srinagar,Health,Agent,0,0,0.0
+Q02437,2026-05-14,Srinagar,Travel,Online,0,0,0.0
+Q02438,2026-03-18,Budgam,Health,Agent,0,0,0.0
+Q02439,2026-10-07,Shopian,Two-Wheeler,Online,0,0,0.0
+Q02440,2026-02-24,Ganderbal,Car,Online,0,0,0.0
+Q02441,2026-08-13,Bandipora,Car,Online,0,0,0.0
+Q02442,2026-06-15,Srinagar,Health,Phone,0,0,0.0
+Q02443,2026-02-27,Baramulla,Home,Online,1,3300,495.0
+Q02444,2026-08-16,Srinagar,Health,Agent,1,28300,4245.0
+Q02445,2026-01-16,Baramulla,Two-Wheeler,Online,1,3900,390.0
+Q02446,2026-11-04,Srinagar,Car,Agent,1,9300,1116.0
+Q02447,2026-09-18,Anantnag,Health,Agent,0,0,0.0
+Q02448,2026-08-25,Srinagar,Two-Wheeler,Online,1,1700,170.0
+Q02449,2026-04-07,Baramulla,Car,Online,0,0,0.0
+Q02450,2026-03-19,Budgam,Two-Wheeler,Phone,1,900,90.0
+Q02451,2026-04-14,Srinagar,Health,Phone,1,9200,1380.0
+Q02452,2026-12-21,Srinagar,Health,Online,0,0,0.0
+Q02453,2026-08-30,Kupwara,Term Life,Online,0,0,0.0
+Q02454,2026-07-19,Baramulla,Two-Wheeler,Online,1,2600,260.0
+Q02455,2026-11-25,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q02456,2026-04-28,Baramulla,Health,Phone,0,0,0.0
+Q02457,2026-12-25,Srinagar,Car,Online,1,3200,384.0
+Q02458,2026-02-07,Pulwama,Health,Agent,1,25300,3795.0
+Q02459,2026-07-14,Baramulla,Health,Phone,0,0,0.0
+Q02460,2026-04-25,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02461,2026-08-02,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02462,2026-10-31,Anantnag,Car,Phone,0,0,0.0
+Q02463,2026-08-17,Kupwara,Two-Wheeler,Online,1,3700,370.0
+Q02464,2026-12-04,Anantnag,Health,Online,0,0,0.0
+Q02465,2026-09-15,Srinagar,Health,Phone,0,0,0.0
+Q02466,2026-10-01,Srinagar,Car,Agent,1,10600,1272.0
+Q02467,2026-08-07,Budgam,Health,Online,0,0,0.0
+Q02468,2026-02-09,Budgam,Car,Phone,0,0,0.0
+Q02469,2026-12-22,Anantnag,Two-Wheeler,Phone,1,3100,310.0
+Q02470,2026-11-05,Shopian,Two-Wheeler,Agent,0,0,0.0
+Q02471,2026-08-14,Bandipora,Health,Online,1,21200,3180.0
+Q02472,2026-03-04,Budgam,Home,Phone,1,4400,660.0
+Q02473,2026-07-24,Pulwama,Car,Phone,0,0,0.0
+Q02474,2026-12-03,Srinagar,Car,Agent,1,8100,972.0
+Q02475,2026-09-15,Bandipora,Health,Online,0,0,0.0
+Q02476,2026-10-05,Baramulla,Car,Agent,0,0,0.0
+Q02477,2026-04-26,Srinagar,Two-Wheeler,Agent,1,1900,190.0
+Q02478,2026-07-06,Kulgam,Car,Online,1,15500,1860.0
+Q02479,2026-07-04,Srinagar,Two-Wheeler,Phone,1,1400,140.0
+Q02480,2026-10-10,Srinagar,Health,Online,1,15400,2310.0
+Q02481,2026-10-23,Pulwama,Two-Wheeler,Phone,1,3300,330.0
+Q02482,2026-03-10,Kupwara,Two-Wheeler,Phone,1,1900,190.0
+Q02483,2026-07-04,Anantnag,Travel,Phone,0,0,0.0
+Q02484,2026-06-12,Kupwara,Two-Wheeler,Phone,1,1000,100.0
+Q02485,2026-03-23,Anantnag,Health,Phone,0,0,0.0
+Q02486,2026-04-13,Anantnag,Car,Online,1,23700,2844.0
+Q02487,2026-12-31,Anantnag,Health,Agent,1,9300,1395.0
+Q02488,2026-03-02,Srinagar,Term Life,Online,0,0,0.0
+Q02489,2026-09-20,Srinagar,Two-Wheeler,Phone,1,1400,140.0
+Q02490,2026-12-31,Anantnag,Home,Phone,0,0,0.0
+Q02491,2026-12-13,Kupwara,Car,Online,1,9400,1128.0
+Q02492,2026-01-17,Ganderbal,Term Life,Phone,0,0,0.0
+Q02493,2026-04-15,Anantnag,Travel,Online,0,0,0.0
+Q02494,2026-01-27,Srinagar,Health,Online,0,0,0.0
+Q02495,2026-12-13,Kulgam,Car,Online,1,24500,2940.0
+Q02496,2026-01-20,Baramulla,Health,Online,0,0,0.0
+Q02497,2026-02-11,Srinagar,Travel,Agent,1,4500,540.0
+Q02498,2026-06-22,Baramulla,Health,Phone,0,0,0.0
+Q02499,2026-10-08,Shopian,Term Life,Agent,0,0,0.0
+Q02500,2026-06-06,Anantnag,Health,Online,0,0,0.0
+Q02501,2026-02-14,Pulwama,Two-Wheeler,Agent,0,0,0.0
+Q02502,2026-09-11,Baramulla,Two-Wheeler,Online,1,1000,100.0
+Q02503,2026-10-03,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q02504,2026-09-27,Kupwara,Car,Phone,1,10900,1308.0
+Q02505,2026-10-09,Kupwara,Home,Online,1,11800,1770.0
+Q02506,2026-03-31,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02507,2026-06-13,Baramulla,Health,Online,0,0,0.0
+Q02508,2026-05-16,Baramulla,Health,Online,1,29700,4455.0
+Q02509,2026-10-25,Anantnag,Health,Online,0,0,0.0
+Q02510,2026-12-03,Ganderbal,Health,Online,0,0,0.0
+Q02511,2026-04-16,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02512,2026-06-28,Srinagar,Car,Phone,0,0,0.0
+Q02513,2026-07-24,Ganderbal,Home,Online,0,0,0.0
+Q02514,2026-12-10,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02515,2026-01-08,Anantnag,Health,Online,0,0,0.0
+Q02516,2026-09-28,Baramulla,Two-Wheeler,Agent,1,3000,300.0
+Q02517,2026-01-28,Anantnag,Two-Wheeler,Online,1,3600,360.0
+Q02518,2026-01-10,Srinagar,Car,Online,0,0,0.0
+Q02519,2026-05-08,Budgam,Health,Phone,1,16700,2505.0
+Q02520,2026-03-18,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02521,2026-08-26,Srinagar,Two-Wheeler,Agent,1,3800,380.0
+Q02522,2026-10-01,Kupwara,Health,Phone,0,0,0.0
+Q02523,2026-10-19,Srinagar,Two-Wheeler,Online,1,3500,350.0
+Q02524,2026-08-30,Pulwama,Health,Online,0,0,0.0
+Q02525,2026-03-31,Pulwama,Car,Phone,1,11000,1320.0
+Q02526,2026-02-20,Baramulla,Health,Online,0,0,0.0
+Q02527,2026-06-30,Pulwama,Term Life,Online,0,0,0.0
+Q02528,2026-04-01,Baramulla,Travel,Online,1,1900,228.0
+Q02529,2026-10-10,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02530,2026-09-29,Srinagar,Term Life,Agent,0,0,0.0
+Q02531,2026-02-16,Kupwara,Term Life,Agent,0,0,0.0
+Q02532,2026-09-21,Shopian,Term Life,Online,0,0,0.0
+Q02533,2026-06-04,Baramulla,Health,Agent,0,0,0.0
+Q02534,2026-10-31,Anantnag,Health,Agent,1,15500,2325.0
+Q02535,2026-08-25,Budgam,Health,Agent,1,19700,2955.0
+Q02536,2026-04-12,Baramulla,Health,Agent,0,0,0.0
+Q02537,2026-01-09,Shopian,Car,Online,1,13100,1572.0
+Q02538,2026-11-20,Kulgam,Car,Agent,1,3400,408.0
+Q02539,2026-10-10,Shopian,Health,Agent,1,11300,1695.0
+Q02540,2026-10-19,Srinagar,Home,Online,0,0,0.0
+Q02541,2026-06-30,Anantnag,Term Life,Online,0,0,0.0
+Q02542,2026-05-08,Shopian,Car,Phone,1,23700,2844.0
+Q02543,2026-03-07,Ganderbal,Health,Online,0,0,0.0
+Q02544,2026-03-22,Anantnag,Two-Wheeler,Phone,1,1500,150.0
+Q02545,2026-12-13,Baramulla,Car,Online,1,11900,1428.0
+Q02546,2026-12-31,Srinagar,Car,Phone,0,0,0.0
+Q02547,2026-11-22,Baramulla,Car,Online,1,22200,2664.0
+Q02548,2026-12-08,Bandipora,Health,Online,0,0,0.0
+Q02549,2026-07-12,Budgam,Term Life,Online,0,0,0.0
+Q02550,2026-09-05,Shopian,Health,Agent,0,0,0.0
+Q02551,2026-05-06,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02552,2026-10-09,Srinagar,Two-Wheeler,Phone,1,2700,270.0
+Q02553,2026-02-14,Anantnag,Health,Online,1,21700,3255.0
+Q02554,2026-10-28,Baramulla,Car,Online,1,19000,2280.0
+Q02555,2026-09-24,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q02556,2026-09-26,Anantnag,Travel,Online,1,3400,408.0
+Q02557,2026-09-25,Baramulla,Health,Phone,1,28200,4230.0
+Q02558,2026-06-27,Pulwama,Term Life,Phone,0,0,0.0
+Q02559,2026-11-18,Srinagar,Health,Phone,1,25300,3795.0
+Q02560,2026-05-06,Budgam,Health,Online,0,0,0.0
+Q02561,2026-02-05,Pulwama,Health,Online,0,0,0.0
+Q02562,2026-11-02,Srinagar,Car,Phone,0,0,0.0
+Q02563,2026-02-10,Srinagar,Two-Wheeler,Online,1,1300,130.0
+Q02564,2026-02-23,Srinagar,Term Life,Online,1,39100,7820.0
+Q02565,2026-04-11,Pulwama,Two-Wheeler,Phone,1,3300,330.0
+Q02566,2026-10-09,Pulwama,Home,Phone,1,2200,330.0
+Q02567,2026-07-24,Kupwara,Two-Wheeler,Online,1,2100,210.0
+Q02568,2026-12-28,Srinagar,Car,Online,0,0,0.0
+Q02569,2026-12-24,Ganderbal,Car,Online,1,4600,552.0
+Q02570,2026-12-16,Bandipora,Health,Online,1,6300,945.0
+Q02571,2026-10-30,Pulwama,Car,Online,0,0,0.0
+Q02572,2026-09-20,Srinagar,Health,Online,0,0,0.0
+Q02573,2026-10-30,Bandipora,Car,Agent,0,0,0.0
+Q02574,2026-08-06,Srinagar,Health,Phone,0,0,0.0
+Q02575,2026-10-11,Shopian,Car,Agent,0,0,0.0
+Q02576,2026-09-13,Budgam,Health,Phone,0,0,0.0
+Q02577,2026-04-21,Baramulla,Term Life,Online,0,0,0.0
+Q02578,2026-08-15,Srinagar,Health,Agent,1,15800,2370.0
+Q02579,2026-02-06,Ganderbal,Term Life,Phone,0,0,0.0
+Q02580,2026-11-13,Srinagar,Term Life,Agent,1,32100,6420.0
+Q02581,2026-03-13,Budgam,Two-Wheeler,Online,1,3000,300.0
+Q02582,2026-11-18,Budgam,Car,Phone,1,8500,1020.0
+Q02583,2026-02-01,Budgam,Term Life,Online,0,0,0.0
+Q02584,2026-10-22,Anantnag,Term Life,Online,0,0,0.0
+Q02585,2026-08-02,Pulwama,Two-Wheeler,Online,1,2400,240.0
+Q02586,2026-03-27,Srinagar,Health,Online,0,0,0.0
+Q02587,2026-07-24,Baramulla,Two-Wheeler,Agent,1,3800,380.0
+Q02588,2026-01-18,Baramulla,Health,Agent,0,0,0.0
+Q02589,2026-12-13,Ganderbal,Term Life,Online,0,0,0.0
+Q02590,2026-08-08,Baramulla,Term Life,Phone,1,37400,7480.0
+Q02591,2026-02-25,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q02592,2026-05-18,Budgam,Health,Online,0,0,0.0
+Q02593,2026-08-08,Srinagar,Health,Phone,0,0,0.0
+Q02594,2026-09-08,Anantnag,Car,Phone,1,7100,852.0
+Q02595,2026-11-14,Srinagar,Health,Online,0,0,0.0
+Q02596,2026-12-02,Baramulla,Health,Phone,0,0,0.0
+Q02597,2026-07-16,Anantnag,Car,Agent,0,0,0.0
+Q02598,2026-12-03,Shopian,Travel,Agent,1,4300,516.0
+Q02599,2026-12-01,Bandipora,Health,Phone,0,0,0.0
+Q02600,2026-07-21,Srinagar,Car,Online,0,0,0.0
+Q02601,2026-01-04,Baramulla,Car,Agent,0,0,0.0
+Q02602,2026-08-21,Anantnag,Two-Wheeler,Online,1,2800,280.0
+Q02603,2026-03-27,Kulgam,Car,Agent,1,10600,1272.0
+Q02604,2026-08-19,Budgam,Health,Online,1,15000,2250.0
+Q02605,2026-05-20,Srinagar,Term Life,Online,1,8000,1600.0
+Q02606,2026-04-04,Srinagar,Home,Online,0,0,0.0
+Q02607,2026-12-10,Kulgam,Health,Online,0,0,0.0
+Q02608,2026-04-08,Budgam,Home,Online,0,0,0.0
+Q02609,2026-04-24,Anantnag,Health,Online,1,16200,2430.0
+Q02610,2026-12-10,Kupwara,Car,Phone,1,5100,612.0
+Q02611,2026-10-12,Srinagar,Two-Wheeler,Phone,1,3200,320.0
+Q02612,2026-08-20,Kupwara,Term Life,Online,0,0,0.0
+Q02613,2026-04-26,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02614,2026-01-26,Budgam,Term Life,Online,0,0,0.0
+Q02615,2026-10-11,Anantnag,Health,Phone,0,0,0.0
+Q02616,2026-03-28,Anantnag,Term Life,Agent,0,0,0.0
+Q02617,2026-01-05,Baramulla,Car,Agent,1,23100,2772.0
+Q02618,2026-01-14,Anantnag,Car,Online,1,4400,528.0
+Q02619,2026-11-07,Baramulla,Home,Phone,0,0,0.0
+Q02620,2026-10-01,Budgam,Two-Wheeler,Phone,1,1500,150.0
+Q02621,2026-02-16,Bandipora,Health,Phone,1,17000,2550.0
+Q02622,2026-02-04,Shopian,Term Life,Online,1,36300,7260.0
+Q02623,2026-04-30,Budgam,Two-Wheeler,Agent,1,3700,370.0
+Q02624,2026-05-11,Srinagar,Car,Agent,1,12900,1548.0
+Q02625,2026-06-14,Kupwara,Term Life,Phone,0,0,0.0
+Q02626,2026-03-10,Bandipora,Health,Online,1,28000,4200.0
+Q02627,2026-02-09,Kulgam,Term Life,Online,1,29700,5940.0
+Q02628,2026-01-27,Srinagar,Health,Online,1,9500,1425.0
+Q02629,2026-07-15,Srinagar,Term Life,Phone,1,23100,4620.0
+Q02630,2026-12-30,Baramulla,Two-Wheeler,Online,1,3200,320.0
+Q02631,2026-02-21,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02632,2026-05-30,Srinagar,Car,Phone,0,0,0.0
+Q02633,2026-08-27,Budgam,Two-Wheeler,Online,1,1000,100.0
+Q02634,2026-10-17,Pulwama,Term Life,Phone,0,0,0.0
+Q02635,2026-03-26,Baramulla,Two-Wheeler,Phone,1,1100,110.0
+Q02636,2026-08-09,Pulwama,Health,Phone,1,13600,2040.0
+Q02637,2026-05-10,Srinagar,Home,Online,1,7100,1065.0
+Q02638,2026-09-21,Pulwama,Term Life,Online,0,0,0.0
+Q02639,2026-11-21,Srinagar,Health,Online,0,0,0.0
+Q02640,2026-04-14,Srinagar,Car,Online,0,0,0.0
+Q02641,2026-12-16,Kupwara,Two-Wheeler,Online,1,2400,240.0
+Q02642,2026-02-17,Budgam,Term Life,Online,0,0,0.0
+Q02643,2026-11-05,Pulwama,Two-Wheeler,Online,1,2900,290.0
+Q02644,2026-12-11,Budgam,Home,Phone,0,0,0.0
+Q02645,2026-07-31,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q02646,2026-08-31,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02647,2026-10-01,Kupwara,Car,Online,0,0,0.0
+Q02648,2026-02-11,Baramulla,Car,Online,1,3100,372.0
+Q02649,2026-10-13,Baramulla,Two-Wheeler,Online,1,3900,390.0
+Q02650,2026-08-24,Srinagar,Health,Phone,0,0,0.0
+Q02651,2026-04-17,Budgam,Term Life,Phone,0,0,0.0
+Q02652,2026-04-08,Ganderbal,Health,Online,1,17700,2655.0
+Q02653,2026-01-31,Srinagar,Health,Phone,0,0,0.0
+Q02654,2026-08-14,Baramulla,Health,Online,0,0,0.0
+Q02655,2026-11-21,Srinagar,Health,Online,1,7500,1125.0
+Q02656,2026-11-04,Srinagar,Term Life,Agent,0,0,0.0
+Q02657,2026-01-14,Srinagar,Term Life,Phone,0,0,0.0
+Q02658,2026-11-11,Shopian,Two-Wheeler,Online,0,0,0.0
+Q02659,2026-12-26,Srinagar,Two-Wheeler,Agent,1,2700,270.0
+Q02660,2026-06-09,Baramulla,Car,Online,0,0,0.0
+Q02661,2026-06-07,Srinagar,Two-Wheeler,Online,1,2700,270.0
+Q02662,2026-10-30,Pulwama,Health,Phone,0,0,0.0
+Q02663,2026-09-23,Ganderbal,Health,Agent,0,0,0.0
+Q02664,2026-03-31,Shopian,Health,Online,0,0,0.0
+Q02665,2026-05-17,Kupwara,Car,Online,0,0,0.0
+Q02666,2026-06-15,Kupwara,Two-Wheeler,Phone,0,0,0.0
+Q02667,2026-08-16,Srinagar,Term Life,Online,0,0,0.0
+Q02668,2026-01-17,Budgam,Term Life,Online,0,0,0.0
+Q02669,2026-10-08,Srinagar,Health,Agent,0,0,0.0
+Q02670,2026-04-05,Budgam,Two-Wheeler,Agent,1,1200,120.0
+Q02671,2026-04-23,Kulgam,Two-Wheeler,Online,1,2000,200.0
+Q02672,2026-05-19,Srinagar,Health,Agent,0,0,0.0
+Q02673,2026-03-06,Shopian,Home,Phone,0,0,0.0
+Q02674,2026-01-18,Anantnag,Term Life,Online,0,0,0.0
+Q02675,2026-02-16,Anantnag,Health,Phone,1,26300,3945.0
+Q02676,2026-05-27,Srinagar,Term Life,Agent,0,0,0.0
+Q02677,2026-11-12,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02678,2026-08-11,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02679,2026-07-05,Budgam,Travel,Agent,0,0,0.0
+Q02680,2026-09-06,Srinagar,Car,Online,1,17600,2112.0
+Q02681,2026-04-22,Srinagar,Health,Online,0,0,0.0
+Q02682,2026-01-27,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02683,2026-06-20,Kupwara,Car,Online,1,16200,1944.0
+Q02684,2026-03-19,Pulwama,Term Life,Online,0,0,0.0
+Q02685,2026-09-14,Srinagar,Term Life,Agent,0,0,0.0
+Q02686,2026-04-04,Anantnag,Two-Wheeler,Online,1,2700,270.0
+Q02687,2026-01-10,Srinagar,Health,Online,0,0,0.0
+Q02688,2026-11-19,Srinagar,Term Life,Online,0,0,0.0
+Q02689,2026-03-13,Budgam,Car,Agent,1,11100,1332.0
+Q02690,2026-06-15,Kulgam,Term Life,Online,1,27000,5400.0
+Q02691,2026-03-07,Anantnag,Health,Online,1,11800,1770.0
+Q02692,2026-01-23,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02693,2026-04-27,Srinagar,Home,Phone,0,0,0.0
+Q02694,2026-04-24,Kupwara,Health,Phone,0,0,0.0
+Q02695,2026-07-21,Bandipora,Term Life,Phone,1,19800,3960.0
+Q02696,2026-06-27,Srinagar,Car,Online,1,20400,2448.0
+Q02697,2026-12-07,Anantnag,Health,Online,1,23000,3450.0
+Q02698,2026-09-09,Baramulla,Travel,Agent,1,3900,468.0
+Q02699,2026-07-11,Srinagar,Car,Agent,0,0,0.0
+Q02700,2026-04-02,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02701,2026-11-21,Srinagar,Term Life,Online,0,0,0.0
+Q02702,2026-01-24,Srinagar,Term Life,Online,0,0,0.0
+Q02703,2026-10-05,Anantnag,Term Life,Agent,1,17800,3560.0
+Q02704,2026-08-10,Srinagar,Home,Phone,1,8000,1200.0
+Q02705,2026-12-14,Ganderbal,Term Life,Agent,0,0,0.0
+Q02706,2026-02-27,Kulgam,Two-Wheeler,Agent,1,3000,300.0
+Q02707,2026-09-11,Baramulla,Health,Phone,1,29000,4350.0
+Q02708,2026-01-15,Kulgam,Health,Online,0,0,0.0
+Q02709,2026-07-25,Baramulla,Two-Wheeler,Phone,0,0,0.0
+Q02710,2026-01-22,Kupwara,Two-Wheeler,Phone,1,1000,100.0
+Q02711,2026-04-13,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02712,2026-11-06,Kulgam,Health,Online,0,0,0.0
+Q02713,2026-12-08,Srinagar,Health,Online,0,0,0.0
+Q02714,2026-10-13,Bandipora,Health,Online,0,0,0.0
+Q02715,2026-05-01,Pulwama,Two-Wheeler,Online,0,0,0.0
+Q02716,2026-10-06,Budgam,Health,Online,1,20500,3075.0
+Q02717,2026-02-01,Anantnag,Two-Wheeler,Online,1,2200,220.0
+Q02718,2026-07-09,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02719,2026-02-20,Srinagar,Health,Online,0,0,0.0
+Q02720,2026-05-27,Shopian,Car,Online,0,0,0.0
+Q02721,2026-10-06,Budgam,Travel,Online,1,4900,588.0
+Q02722,2026-11-04,Baramulla,Car,Online,0,0,0.0
+Q02723,2026-10-23,Anantnag,Two-Wheeler,Phone,1,2700,270.0
+Q02724,2026-08-06,Kupwara,Health,Online,0,0,0.0
+Q02725,2026-06-17,Anantnag,Health,Online,0,0,0.0
+Q02726,2026-02-15,Ganderbal,Car,Agent,1,8100,972.0
+Q02727,2026-12-09,Srinagar,Car,Agent,0,0,0.0
+Q02728,2026-02-09,Kupwara,Car,Phone,0,0,0.0
+Q02729,2026-09-03,Anantnag,Health,Online,0,0,0.0
+Q02730,2026-06-30,Anantnag,Term Life,Agent,1,15900,3180.0
+Q02731,2026-11-06,Srinagar,Car,Online,1,12800,1536.0
+Q02732,2026-07-21,Anantnag,Two-Wheeler,Agent,1,1600,160.0
+Q02733,2026-07-08,Pulwama,Health,Online,1,23900,3585.0
+Q02734,2026-07-16,Baramulla,Travel,Phone,0,0,0.0
+Q02735,2026-07-01,Ganderbal,Health,Phone,0,0,0.0
+Q02736,2026-09-21,Kupwara,Term Life,Online,0,0,0.0
+Q02737,2026-05-23,Srinagar,Car,Agent,1,16900,2028.0
+Q02738,2026-05-15,Kulgam,Term Life,Agent,0,0,0.0
+Q02739,2026-05-11,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q02740,2026-02-14,Shopian,Term Life,Online,1,31200,6240.0
+Q02741,2026-04-03,Srinagar,Two-Wheeler,Agent,1,1200,120.0
+Q02742,2026-03-14,Anantnag,Two-Wheeler,Phone,1,3100,310.0
+Q02743,2026-03-29,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02744,2026-07-31,Baramulla,Term Life,Phone,0,0,0.0
+Q02745,2026-10-01,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02746,2026-12-07,Kulgam,Two-Wheeler,Online,0,0,0.0
+Q02747,2026-07-24,Anantnag,Car,Agent,1,5100,612.0
+Q02748,2026-02-10,Srinagar,Two-Wheeler,Phone,1,2300,230.0
+Q02749,2026-07-23,Budgam,Term Life,Phone,0,0,0.0
+Q02750,2026-09-02,Srinagar,Two-Wheeler,Online,1,1400,140.0
+Q02751,2026-11-15,Baramulla,Health,Agent,0,0,0.0
+Q02752,2026-02-07,Srinagar,Two-Wheeler,Agent,1,2000,200.0
+Q02753,2026-04-14,Kulgam,Term Life,Phone,0,0,0.0
+Q02754,2026-04-14,Anantnag,Two-Wheeler,Online,1,1200,120.0
+Q02755,2026-01-01,Srinagar,Health,Online,0,0,0.0
+Q02756,2026-08-03,Srinagar,Travel,Online,0,0,0.0
+Q02757,2026-06-08,Budgam,Home,Online,0,0,0.0
+Q02758,2026-10-02,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02759,2026-12-21,Budgam,Health,Phone,0,0,0.0
+Q02760,2026-01-19,Budgam,Two-Wheeler,Online,0,0,0.0
+Q02761,2026-01-16,Shopian,Two-Wheeler,Online,0,0,0.0
+Q02762,2026-10-06,Baramulla,Home,Agent,1,2600,390.0
+Q02763,2026-08-29,Baramulla,Health,Online,1,15800,2370.0
+Q02764,2026-05-28,Budgam,Travel,Online,0,0,0.0
+Q02765,2026-03-07,Shopian,Term Life,Online,1,11300,2260.0
+Q02766,2026-04-20,Baramulla,Health,Phone,0,0,0.0
+Q02767,2026-02-10,Kupwara,Two-Wheeler,Phone,1,2100,210.0
+Q02768,2026-03-07,Baramulla,Home,Agent,0,0,0.0
+Q02769,2026-04-01,Srinagar,Car,Online,0,0,0.0
+Q02770,2026-04-06,Budgam,Car,Online,0,0,0.0
+Q02771,2026-12-06,Baramulla,Two-Wheeler,Agent,1,2900,290.0
+Q02772,2026-12-11,Anantnag,Two-Wheeler,Agent,1,2500,250.0
+Q02773,2026-04-18,Srinagar,Term Life,Agent,1,20500,4100.0
+Q02774,2026-09-24,Bandipora,Two-Wheeler,Agent,1,2200,220.0
+Q02775,2026-01-30,Srinagar,Health,Online,0,0,0.0
+Q02776,2026-12-19,Budgam,Term Life,Phone,0,0,0.0
+Q02777,2026-05-02,Pulwama,Car,Phone,1,17900,2148.0
+Q02778,2026-11-11,Anantnag,Car,Online,1,18600,2232.0
+Q02779,2026-06-16,Anantnag,Two-Wheeler,Online,1,2900,290.0
+Q02780,2026-01-31,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02781,2026-01-01,Pulwama,Two-Wheeler,Agent,1,1600,160.0
+Q02782,2026-02-14,Budgam,Car,Online,0,0,0.0
+Q02783,2026-10-19,Kupwara,Two-Wheeler,Phone,1,3700,370.0
+Q02784,2026-10-02,Kupwara,Home,Phone,0,0,0.0
+Q02785,2026-05-15,Srinagar,Term Life,Agent,0,0,0.0
+Q02786,2026-04-13,Srinagar,Health,Online,0,0,0.0
+Q02787,2026-09-17,Srinagar,Term Life,Online,0,0,0.0
+Q02788,2026-08-20,Srinagar,Health,Agent,0,0,0.0
+Q02789,2026-11-15,Anantnag,Two-Wheeler,Online,0,0,0.0
+Q02790,2026-02-12,Srinagar,Health,Online,0,0,0.0
+Q02791,2026-10-02,Budgam,Health,Agent,1,20100,3015.0
+Q02792,2026-02-01,Pulwama,Term Life,Online,0,0,0.0
+Q02793,2026-10-02,Anantnag,Term Life,Phone,1,8900,1780.0
+Q02794,2026-03-16,Shopian,Car,Phone,1,10400,1248.0
+Q02795,2026-09-06,Anantnag,Term Life,Online,0,0,0.0
+Q02796,2026-03-21,Ganderbal,Term Life,Online,0,0,0.0
+Q02797,2026-04-05,Anantnag,Car,Phone,0,0,0.0
+Q02798,2026-02-19,Anantnag,Health,Phone,1,6000,900.0
+Q02799,2026-10-04,Ganderbal,Car,Online,1,15300,1836.0
+Q02800,2026-11-24,Ganderbal,Car,Phone,0,0,0.0
+Q02801,2026-12-21,Pulwama,Health,Phone,0,0,0.0
+Q02802,2026-05-22,Baramulla,Home,Online,0,0,0.0
+Q02803,2026-11-03,Srinagar,Term Life,Online,0,0,0.0
+Q02804,2026-05-26,Anantnag,Two-Wheeler,Agent,1,1200,120.0
+Q02805,2026-09-08,Srinagar,Health,Online,1,11300,1695.0
+Q02806,2026-05-29,Kupwara,Health,Agent,0,0,0.0
+Q02807,2026-08-18,Budgam,Health,Agent,1,18200,2730.0
+Q02808,2026-01-15,Srinagar,Health,Agent,1,18400,2760.0
+Q02809,2026-02-06,Pulwama,Health,Online,1,12300,1845.0
+Q02810,2026-08-25,Anantnag,Home,Online,1,11900,1785.0
+Q02811,2026-05-20,Baramulla,Two-Wheeler,Phone,1,3300,330.0
+Q02812,2026-06-05,Srinagar,Health,Online,0,0,0.0
+Q02813,2026-01-26,Bandipora,Two-Wheeler,Online,1,2400,240.0
+Q02814,2026-09-15,Budgam,Term Life,Agent,0,0,0.0
+Q02815,2026-12-29,Budgam,Term Life,Online,0,0,0.0
+Q02816,2026-12-11,Budgam,Health,Agent,0,0,0.0
+Q02817,2026-12-23,Srinagar,Car,Online,0,0,0.0
+Q02818,2026-01-04,Baramulla,Travel,Online,0,0,0.0
+Q02819,2026-10-05,Srinagar,Car,Phone,1,14400,1728.0
+Q02820,2026-01-10,Shopian,Health,Agent,0,0,0.0
+Q02821,2026-03-16,Anantnag,Two-Wheeler,Online,1,2000,200.0
+Q02822,2026-05-17,Srinagar,Car,Phone,1,4100,492.0
+Q02823,2026-05-02,Kupwara,Home,Online,0,0,0.0
+Q02824,2026-11-01,Srinagar,Two-Wheeler,Online,1,2600,260.0
+Q02825,2026-05-11,Srinagar,Health,Online,0,0,0.0
+Q02826,2026-08-04,Anantnag,Health,Agent,0,0,0.0
+Q02827,2026-11-20,Anantnag,Car,Online,0,0,0.0
+Q02828,2026-08-28,Srinagar,Term Life,Phone,0,0,0.0
+Q02829,2026-08-29,Anantnag,Health,Phone,0,0,0.0
+Q02830,2026-09-12,Kupwara,Two-Wheeler,Phone,0,0,0.0
+Q02831,2026-01-29,Bandipora,Health,Online,0,0,0.0
+Q02832,2026-07-06,Baramulla,Health,Online,0,0,0.0
+Q02833,2026-02-21,Srinagar,Health,Phone,1,17700,2655.0
+Q02834,2026-05-09,Bandipora,Term Life,Agent,0,0,0.0
+Q02835,2026-03-11,Pulwama,Health,Phone,0,0,0.0
+Q02836,2026-07-26,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02837,2026-03-25,Budgam,Health,Phone,0,0,0.0
+Q02838,2026-04-05,Baramulla,Health,Phone,0,0,0.0
+Q02839,2026-09-21,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q02840,2026-08-07,Srinagar,Home,Phone,0,0,0.0
+Q02841,2026-12-23,Srinagar,Two-Wheeler,Agent,1,900,90.0
+Q02842,2026-12-23,Anantnag,Car,Online,0,0,0.0
+Q02843,2026-01-21,Srinagar,Term Life,Agent,0,0,0.0
+Q02844,2026-11-03,Baramulla,Car,Online,0,0,0.0
+Q02845,2026-03-26,Pulwama,Health,Online,0,0,0.0
+Q02846,2026-03-12,Kupwara,Car,Phone,0,0,0.0
+Q02847,2026-09-11,Pulwama,Term Life,Phone,0,0,0.0
+Q02848,2026-03-24,Pulwama,Term Life,Phone,0,0,0.0
+Q02849,2026-12-25,Srinagar,Two-Wheeler,Online,1,3600,360.0
+Q02850,2026-02-19,Baramulla,Term Life,Phone,0,0,0.0
+Q02851,2026-02-28,Srinagar,Two-Wheeler,Agent,0,0,0.0
+Q02852,2026-07-27,Srinagar,Two-Wheeler,Online,1,2400,240.0
+Q02853,2026-10-11,Ganderbal,Car,Online,1,13300,1596.0
+Q02854,2026-10-10,Kulgam,Two-Wheeler,Agent,1,2000,200.0
+Q02855,2026-07-24,Baramulla,Health,Online,0,0,0.0
+Q02856,2026-11-19,Srinagar,Two-Wheeler,Agent,1,2400,240.0
+Q02857,2026-11-25,Baramulla,Two-Wheeler,Phone,1,3400,340.0
+Q02858,2026-11-29,Anantnag,Health,Phone,0,0,0.0
+Q02859,2026-05-13,Baramulla,Two-Wheeler,Agent,1,3300,330.0
+Q02860,2026-05-29,Srinagar,Health,Online,1,13000,1950.0
+Q02861,2026-07-16,Srinagar,Health,Phone,1,14300,2145.0
+Q02862,2026-01-03,Baramulla,Term Life,Phone,0,0,0.0
+Q02863,2026-01-19,Pulwama,Two-Wheeler,Online,1,2300,230.0
+Q02864,2026-08-18,Srinagar,Term Life,Online,0,0,0.0
+Q02865,2026-05-25,Budgam,Car,Phone,0,0,0.0
+Q02866,2026-03-28,Srinagar,Health,Online,1,8200,1230.0
+Q02867,2026-08-16,Srinagar,Health,Phone,1,22200,3330.0
+Q02868,2026-07-10,Srinagar,Two-Wheeler,Phone,1,2900,290.0
+Q02869,2026-11-07,Anantnag,Two-Wheeler,Agent,1,3100,310.0
+Q02870,2026-02-01,Shopian,Travel,Online,0,0,0.0
+Q02871,2026-02-19,Budgam,Home,Online,0,0,0.0
+Q02872,2026-01-03,Anantnag,Health,Agent,0,0,0.0
+Q02873,2026-03-16,Budgam,Two-Wheeler,Phone,0,0,0.0
+Q02874,2026-12-21,Srinagar,Car,Agent,0,0,0.0
+Q02875,2026-02-07,Anantnag,Health,Online,0,0,0.0
+Q02876,2026-08-27,Srinagar,Term Life,Agent,0,0,0.0
+Q02877,2026-08-16,Kupwara,Term Life,Online,0,0,0.0
+Q02878,2026-06-22,Anantnag,Car,Online,0,0,0.0
+Q02879,2026-11-04,Srinagar,Health,Online,1,23600,3540.0
+Q02880,2026-02-13,Budgam,Home,Phone,0,0,0.0
+Q02881,2026-10-01,Anantnag,Health,Agent,1,14200,2130.0
+Q02882,2026-05-01,Baramulla,Home,Agent,0,0,0.0
+Q02883,2026-03-17,Anantnag,Health,Agent,1,8400,1260.0
+Q02884,2026-05-24,Srinagar,Two-Wheeler,Online,1,2700,270.0
+Q02885,2026-06-01,Anantnag,Term Life,Phone,0,0,0.0
+Q02886,2026-10-12,Pulwama,Term Life,Online,0,0,0.0
+Q02887,2026-06-10,Baramulla,Health,Online,0,0,0.0
+Q02888,2026-11-09,Pulwama,Travel,Online,0,0,0.0
+Q02889,2026-08-11,Kupwara,Car,Online,0,0,0.0
+Q02890,2026-02-28,Baramulla,Home,Agent,1,11800,1770.0
+Q02891,2026-02-12,Srinagar,Travel,Phone,0,0,0.0
+Q02892,2026-06-04,Pulwama,Health,Agent,1,18600,2790.0
+Q02893,2026-11-01,Kupwara,Term Life,Online,0,0,0.0
+Q02894,2026-11-22,Ganderbal,Car,Online,0,0,0.0
+Q02895,2026-09-03,Ganderbal,Two-Wheeler,Agent,0,0,0.0
+Q02896,2026-02-14,Kulgam,Term Life,Phone,0,0,0.0
+Q02897,2026-04-25,Anantnag,Car,Online,1,24600,2952.0
+Q02898,2026-10-13,Kupwara,Two-Wheeler,Agent,1,1400,140.0
+Q02899,2026-09-17,Baramulla,Health,Online,0,0,0.0
+Q02900,2026-04-07,Kupwara,Two-Wheeler,Phone,1,1700,170.0
+Q02901,2026-05-09,Srinagar,Two-Wheeler,Phone,1,900,90.0
+Q02902,2026-03-10,Ganderbal,Health,Online,0,0,0.0
+Q02903,2026-04-19,Ganderbal,Health,Online,0,0,0.0
+Q02904,2026-05-26,Ganderbal,Car,Online,0,0,0.0
+Q02905,2026-08-02,Anantnag,Car,Phone,0,0,0.0
+Q02906,2026-04-15,Ganderbal,Health,Online,0,0,0.0
+Q02907,2026-04-02,Anantnag,Two-Wheeler,Agent,0,0,0.0
+Q02908,2026-05-10,Srinagar,Health,Online,0,0,0.0
+Q02909,2026-11-05,Srinagar,Health,Phone,0,0,0.0
+Q02910,2026-10-22,Anantnag,Term Life,Online,1,24400,4880.0
+Q02911,2026-12-24,Anantnag,Car,Agent,1,8500,1020.0
+Q02912,2026-07-09,Anantnag,Two-Wheeler,Phone,1,3600,360.0
+Q02913,2026-11-21,Pulwama,Car,Phone,0,0,0.0
+Q02914,2026-02-23,Srinagar,Travel,Online,0,0,0.0
+Q02915,2026-01-18,Ganderbal,Two-Wheeler,Online,0,0,0.0
+Q02916,2026-01-11,Kupwara,Health,Online,0,0,0.0
+Q02917,2026-04-11,Anantnag,Two-Wheeler,Phone,0,0,0.0
+Q02918,2026-08-31,Kupwara,Home,Phone,0,0,0.0
+Q02919,2026-03-12,Srinagar,Term Life,Online,0,0,0.0
+Q02920,2026-02-28,Shopian,Health,Agent,0,0,0.0
+Q02921,2026-06-18,Pulwama,Health,Phone,1,15900,2385.0
+Q02922,2026-08-24,Budgam,Term Life,Agent,0,0,0.0
+Q02923,2026-05-19,Srinagar,Health,Agent,0,0,0.0
+Q02924,2026-01-11,Anantnag,Health,Online,0,0,0.0
+Q02925,2026-09-22,Bandipora,Health,Phone,1,15500,2325.0
+Q02926,2026-04-01,Pulwama,Car,Online,0,0,0.0
+Q02927,2026-10-20,Kupwara,Car,Online,1,21200,2544.0
+Q02928,2026-03-21,Anantnag,Car,Online,1,6400,768.0
+Q02929,2026-02-07,Anantnag,Term Life,Phone,0,0,0.0
+Q02930,2026-01-18,Pulwama,Two-Wheeler,Phone,0,0,0.0
+Q02931,2026-04-06,Ganderbal,Health,Phone,1,19900,2985.0
+Q02932,2026-09-05,Srinagar,Two-Wheeler,Online,0,0,0.0
+Q02933,2026-04-26,Budgam,Two-Wheeler,Online,1,2500,250.0
+Q02934,2026-05-03,Srinagar,Car,Online,0,0,0.0
+Q02935,2026-09-19,Srinagar,Car,Phone,1,15700,1884.0
+Q02936,2026-08-14,Kupwara,Term Life,Online,0,0,0.0
+Q02937,2026-07-22,Baramulla,Health,Online,1,13500,2025.0
+Q02938,2026-04-13,Bandipora,Term Life,Online,1,35400,7080.0
+Q02939,2026-04-16,Kulgam,Car,Online,0,0,0.0
+Q02940,2026-10-16,Budgam,Travel,Online,0,0,0.0
+Q02941,2026-11-29,Srinagar,Health,Online,0,0,0.0
+Q02942,2026-01-29,Anantnag,Health,Agent,1,24100,3615.0
+Q02943,2026-12-03,Budgam,Health,Online,0,0,0.0
+Q02944,2026-05-05,Pulwama,Term Life,Phone,0,0,0.0
+Q02945,2026-08-14,Srinagar,Car,Online,1,6200,744.0
+Q02946,2026-12-22,Budgam,Term Life,Online,0,0,0.0
+Q02947,2026-05-23,Srinagar,Car,Phone,1,15700,1884.0
+Q02948,2026-01-15,Srinagar,Home,Agent,1,3700,555.0
+Q02949,2026-01-23,Anantnag,Travel,Online,1,3700,444.0
+Q02950,2026-12-31,Baramulla,Two-Wheeler,Online,0,0,0.0
+Q02951,2026-10-28,Budgam,Health,Phone,0,0,0.0
+Q02952,2026-06-14,Ganderbal,Health,Online,1,12500,1875.0
+Q02953,2026-08-01,Baramulla,Health,Online,1,27700,4155.0
+Q02954,2026-04-04,Baramulla,Car,Phone,0,0,0.0
+Q02955,2026-08-29,Kupwara,Term Life,Online,0,0,0.0
+Q02956,2026-01-09,Srinagar,Health,Agent,0,0,0.0
+Q02957,2026-05-14,Budgam,Car,Online,1,12100,1452.0
+Q02958,2026-01-02,Anantnag,Car,Online,0,0,0.0
+Q02959,2026-01-09,Budgam,Health,Phone,1,6300,945.0
+Q02960,2026-10-06,Pulwama,Health,Online,1,17100,2565.0
+Q02961,2026-03-13,Srinagar,Home,Online,0,0,0.0
+Q02962,2026-12-10,Budgam,Health,Phone,0,0,0.0
+Q02963,2026-07-15,Anantnag,Car,Online,0,0,0.0
+Q02964,2026-01-04,Bandipora,Car,Agent,1,21500,2580.0
+Q02965,2026-07-04,Budgam,Health,Agent,0,0,0.0
+Q02966,2026-04-04,Pulwama,Health,Online,1,12600,1890.0
+Q02967,2026-08-21,Baramulla,Health,Agent,0,0,0.0
+Q02968,2026-02-22,Srinagar,Health,Phone,0,0,0.0
+Q02969,2026-11-15,Anantnag,Two-Wheeler,Online,1,1600,160.0
+Q02970,2026-04-06,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02971,2026-12-13,Kulgam,Health,Phone,0,0,0.0
+Q02972,2026-09-19,Bandipora,Two-Wheeler,Online,1,1300,130.0
+Q02973,2026-09-26,Anantnag,Travel,Agent,0,0,0.0
+Q02974,2026-08-15,Ganderbal,Two-Wheeler,Online,1,3500,350.0
+Q02975,2026-11-12,Bandipora,Two-Wheeler,Phone,0,0,0.0
+Q02976,2026-10-30,Kupwara,Two-Wheeler,Agent,0,0,0.0
+Q02977,2026-07-05,Kupwara,Two-Wheeler,Agent,0,0,0.0
+Q02978,2026-06-14,Pulwama,Two-Wheeler,Agent,0,0,0.0
+Q02979,2026-10-08,Baramulla,Two-Wheeler,Online,1,2900,290.0
+Q02980,2026-08-31,Bandipora,Car,Agent,0,0,0.0
+Q02981,2026-01-19,Srinagar,Term Life,Online,0,0,0.0
+Q02982,2026-12-22,Baramulla,Term Life,Online,0,0,0.0
+Q02983,2026-03-11,Anantnag,Two-Wheeler,Online,1,3400,340.0
+Q02984,2026-05-19,Kupwara,Two-Wheeler,Online,0,0,0.0
+Q02985,2026-03-31,Budgam,Term Life,Online,0,0,0.0
+Q02986,2026-10-15,Shopian,Two-Wheeler,Online,0,0,0.0
+Q02987,2026-06-10,Baramulla,Car,Phone,1,8300,996.0
+Q02988,2026-02-11,Kupwara,Health,Agent,0,0,0.0
+Q02989,2026-09-28,Baramulla,Car,Phone,0,0,0.0
+Q02990,2026-09-18,Kulgam,Two-Wheeler,Phone,0,0,0.0
+Q02991,2026-10-26,Baramulla,Car,Agent,0,0,0.0
+Q02992,2026-02-05,Baramulla,Car,Online,0,0,0.0
+Q02993,2026-02-08,Kulgam,Health,Agent,0,0,0.0
+Q02994,2026-10-02,Anantnag,Car,Phone,1,4100,492.0
+Q02995,2026-10-13,Budgam,Term Life,Online,0,0,0.0
+Q02996,2026-01-02,Srinagar,Two-Wheeler,Phone,0,0,0.0
+Q02997,2026-01-25,Pulwama,Health,Online,1,19300,2895.0
+Q02998,2026-08-24,Shopian,Term Life,Phone,0,0,0.0
+Q02999,2026-07-01,Srinagar,Health,Agent,0,0,0.0
+Q03000,2026-12-14,Srinagar,Car,Agent,1,13800,1656.0

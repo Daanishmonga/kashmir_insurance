@@ -1,0 +1,258 @@
+{
+  "monthly": [
+    {
+      "month": "2026-01",
+      "quotes": 243,
+      "policies": 90,
+      "conversion_pct": 37.0,
+      "premium_inr": 1105600.0,
+      "commission_inr": 159172.0
+    },
+    {
+      "month": "2026-02",
+      "quotes": 230,
+      "policies": 94,
+      "conversion_pct": 40.9,
+      "premium_inr": 1214100.0,
+      "commission_inr": 189272.0
+    },
+    {
+      "month": "2026-03",
+      "quotes": 246,
+      "policies": 87,
+      "conversion_pct": 35.4,
+      "premium_inr": 860800.0,
+      "commission_inr": 119401.0
+    },
+    {
+      "month": "2026-04",
+      "quotes": 254,
+      "policies": 100,
+      "conversion_pct": 39.4,
+      "premium_inr": 1034900.0,
+      "commission_inr": 152757.0
+    },
+    {
+      "month": "2026-05",
+      "quotes": 237,
+      "policies": 96,
+      "conversion_pct": 40.5,
+      "premium_inr": 1055400.0,
+      "commission_inr": 145148.0
+    },
+    {
+      "month": "2026-06",
+      "quotes": 247,
+      "policies": 105,
+      "conversion_pct": 42.5,
+      "premium_inr": 1025900.0,
+      "commission_inr": 151997.0
+    },
+    {
+      "month": "2026-07",
+      "quotes": 252,
+      "policies": 91,
+      "conversion_pct": 36.1,
+      "premium_inr": 1054000.0,
+      "commission_inr": 150300.0
+    },
+    {
+      "month": "2026-08",
+      "quotes": 273,
+      "policies": 112,
+      "conversion_pct": 41.0,
+      "premium_inr": 1337000.0,
+      "commission_inr": 197198.0
+    },
+    {
+      "month": "2026-09",
+      "quotes": 241,
+      "policies": 99,
+      "conversion_pct": 41.1,
+      "premium_inr": 1111300.0,
+      "commission_inr": 156322.0
+    },
+    {
+      "month": "2026-10",
+      "quotes": 273,
+      "policies": 120,
+      "conversion_pct": 44.0,
+      "premium_inr": 1460200.0,
+      "commission_inr": 212122.0
+    },
+    {
+      "month": "2026-11",
+      "quotes": 239,
+      "policies": 100,
+      "conversion_pct": 41.8,
+      "premium_inr": 1085600.0,
+      "commission_inr": 157592.0
+    },
+    {
+      "month": "2026-12",
+      "quotes": 265,
+      "policies": 99,
+      "conversion_pct": 37.4,
+      "premium_inr": 1206800.0,
+      "commission_inr": 178825.0
+    }
+  ],
+  "districts": [
+    {
+      "district": "Srinagar",
+      "quotes": 909,
+      "policies": 350,
+      "conversion_pct": 38.5,
+      "premium_inr": 3854600.0,
+      "commission_inr": 556086.0
+    },
+    {
+      "district": "Anantnag",
+      "quotes": 426,
+      "policies": 188,
+      "conversion_pct": 44.1,
+      "premium_inr": 2197200.0,
+      "commission_inr": 326059.0
+    },
+    {
+      "district": "Baramulla",
+      "quotes": 401,
+      "policies": 162,
+      "conversion_pct": 40.4,
+      "premium_inr": 2095800.0,
+      "commission_inr": 303651.0
+    },
+    {
+      "district": "Budgam",
+      "quotes": 303,
+      "policies": 106,
+      "conversion_pct": 35.0,
+      "premium_inr": 1181400.0,
+      "commission_inr": 167132.0
+    },
+    {
+      "district": "Pulwama",
+      "quotes": 230,
+      "policies": 100,
+      "conversion_pct": 43.5,
+      "premium_inr": 1120300.0,
+      "commission_inr": 163523.0
+    },
+    {
+      "district": "Kupwara",
+      "quotes": 247,
+      "policies": 95,
+      "conversion_pct": 38.5,
+      "premium_inr": 986000.0,
+      "commission_inr": 144883.0
+    },
+    {
+      "district": "Kulgam",
+      "quotes": 142,
+      "policies": 64,
+      "conversion_pct": 45.1,
+      "premium_inr": 650000.0,
+      "commission_inr": 91872.0
+    },
+    {
+      "district": "Ganderbal",
+      "quotes": 117,
+      "policies": 45,
+      "conversion_pct": 38.5,
+      "premium_inr": 529500.0,
+      "commission_inr": 75925.0
+    },
+    {
+      "district": "Bandipora",
+      "quotes": 107,
+      "policies": 45,
+      "conversion_pct": 42.1,
+      "premium_inr": 489600.0,
+      "commission_inr": 71938.0
+    },
+    {
+      "district": "Shopian",
+      "quotes": 118,
+      "policies": 38,
+      "conversion_pct": 32.2,
+      "premium_inr": 447200.0,
+      "commission_inr": 69037.0
+    }
+  ],
+  "products": [
+    {
+      "product": "Health",
+      "quotes": 908,
+      "policies": 324,
+      "conversion_pct": 35.7,
+      "premium_inr": 5801800.0,
+      "commission_inr": 870270.0
+    },
+    {
+      "product": "Car",
+      "quotes": 655,
+      "policies": 297,
+      "conversion_pct": 45.3,
+      "premium_inr": 4118900.0,
+      "commission_inr": 494268.0
+    },
+    {
+      "product": "Term Life",
+      "quotes": 459,
+      "policies": 91,
+      "conversion_pct": 19.8,
+      "premium_inr": 2268900.0,
+      "commission_inr": 453780.0
+    },
+    {
+      "product": "Two-Wheeler",
+      "quotes": 721,
+      "policies": 403,
+      "conversion_pct": 55.9,
+      "premium_inr": 972600.0,
+      "commission_inr": 97260.0
+    },
+    {
+      "product": "Home",
+      "quotes": 147,
+      "policies": 34,
+      "conversion_pct": 23.1,
+      "premium_inr": 260000.0,
+      "commission_inr": 39000.0
+    },
+    {
+      "product": "Travel",
+      "quotes": 110,
+      "policies": 44,
+      "conversion_pct": 40.0,
+      "premium_inr": 129400.0,
+      "commission_inr": 15528.0
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Online",
+      "quotes": 1531,
+      "policies": 612,
+      "conversion_pct": 40.0,
+      "premium_inr": 7115200.0,
+      "commission_inr": 1041482.0
+    },
+    {
+      "channel": "Phone",
+      "quotes": 893,
+      "policies": 351,
+      "conversion_pct": 39.3,
+      "premium_inr": 3958200.0,
+      "commission_inr": 574517.0
+    },
+    {
+      "channel": "Agent",
+      "quotes": 576,
+      "policies": 230,
+      "conversion_pct": 39.9,
+      "premium_inr": 2478200.0,
+      "commission_inr": 354107.0
+    }
+  ]
+}

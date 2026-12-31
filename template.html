@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kashmir Insurance Sales 2026</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef3f4;--ink:#12303a;--line:#c5d5d9;--bar:#1d6f86;--accent:#a6431f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f2229;--ink:#e4eff1;--line:#2d4a54;--bar:#5bb6cc;--accent:#e58a63}}
+body{margin:0 auto;max-width:960px;padding:24px 16px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+h1{font:600 2rem/1.2 Georgia,serif;margin:0;border-bottom:4px solid var(--accent);padding-bottom:12px}
+h2{font:600 1.2rem Georgia,serif;margin:32px 0 8px}select{font:inherit;padding:6px;margin:0 8px 8px 0}
+#k{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:16px}#k b{display:block;font-size:1.7rem;color:var(--accent)}
+.r{display:grid;grid-template-columns:100px 1fr 150px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)}
+.r i{display:block;height:12px;background:var(--bar)}.r span:last-child{text-align:right}
+</style>
+<h1>Kashmir insurance sales, 2026</h1>
+<p>Portfolio demo with synthetic data. Not affiliated with Policybazaar.</p>
+<div id="f"></div><div id="k"></div><div id="c"></div>
+<script>
+const D=__DATA__, F=[['District',1],['Product',2],['Channel',3]], $=id=>document.getElementById(id);
+const rs=n=>'₹'+Math.round(n).toLocaleString('en-IN'), sum=(a,i)=>a.reduce((s,r)=>s+r[i],0);
+for(const [n,i] of F){const s=document.createElement('select');s.id=n;s.setAttribute('aria-label',n);
+s.add(new Option('All '+n.toLowerCase()+'s',''));[...new Set(D.map(r=>r[i]))].sort().forEach(v=>s.add(new Option(v)));s.onchange=draw;$('f').append(s)}
+function draw(){const a=D.filter(r=>F.every(([n,i])=>!$(n).value||r[i]===$(n).value));
+$('k').innerHTML=[['Premium',rs(sum(a,5))],['Commission',rs(sum(a,6))],['Policies sold',sum(a,4).toLocaleString('en-IN')],['Conversion',(a.length?100*sum(a,4)/a.length:0).toFixed(1)+'%']].map(([l,v])=>`<div>${l}<b>${v}</b></div>`).join('');
+const M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+$('c').innerHTML=[['Month',0],...F].map(([n,i])=>{let g=[...new Set(D.map(r=>r[i]))].map(v=>[v,sum(a.filter(r=>r[i]===v),5)]);
+g.sort((x,y)=>i?y[1]-x[1]:x[0].localeCompare(y[0]));const m=Math.max(1,...g.map(x=>x[1]));
+return `<h2>Premium by ${n.toLowerCase()}</h2>`+g.map(([v,t])=>`<div class="r"><span>${i?v:M[v-1]}</span><span><i style="width:${100*t/m}%"></i></span><span>${rs(t)}</span></div>`).join('')}).join('')}
+draw();
+</script></html>
